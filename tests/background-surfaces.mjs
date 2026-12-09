@@ -30,8 +30,23 @@ export async function verifyBackgroundSurfaces(page, output) {
   const choices = page.getByRole('group', { name: '미니 모드 디자인', exact: true });
   await expect(choices).not.toContainText(/원안|1안|2안|380 × 72/);
   await expect(choices.locator('.mini[data-background="custom"] > .workspace-background')).toHaveCount(3);
+  await expect.poll(() => page.evaluate(() => new Promise((resolve, reject) => {
+    const open = indexedDB.open('molliplog-background');
+    open.onerror = () => reject(open.error);
+    open.onsuccess = () => {
+      const db = open.result;
+      const read = db.transaction('appearance').objectStore('appearance').get('prefs');
+      read.onsuccess = () => {
+        db.close();
+        const p = read.result;
+        resolve(p ? { brightness: p.brightness, imageStrength: p.imageStrength, shade: p.shade } : null);
+      };
+      read.onerror = () => { db.close(); reject(read.error); };
+    };
+  }))).toEqual({ brightness: 100, imageStrength: 100, shade: 60 });
   await page.reload();
   await expect(panel.getByRole('button', { name: '내 이미지', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(panel.getByLabel('이미지 선명도', { exact: true })).toHaveValue('100');
   await expect(choices.locator('.mini[data-background="custom"] > .workspace-background')).toHaveCount(3);
 
   await page.locator('.rail').getByRole('button', { name: '타이머', exact: true }).click();
