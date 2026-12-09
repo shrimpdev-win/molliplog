@@ -50,6 +50,16 @@ test('uploaded screenshots share rounded clipping and image treatment across the
   await panel.getByRole('button', { name: '이미지 전체 보기' }).click();
   await panel.getByRole('slider', { name: '이미지 선명도', exact: true }).fill('45');
   await expect.poll(() => page.locator('.app > .workspace-background').evaluate(el => getComputedStyle(el, '::before').opacity)).toBe('0.45');
+  await expect.poll(() => page.evaluate(() => new Promise<number | undefined>((resolve, reject) => {
+    const open = indexedDB.open('molliplog-background');
+    open.onerror = () => reject(open.error);
+    open.onsuccess = () => {
+      const db = open.result;
+      const read = db.transaction('appearance').objectStore('appearance').get('prefs');
+      read.onsuccess = () => { db.close(); resolve(read.result?.imageStrength); };
+      read.onerror = () => { db.close(); reject(read.error); };
+    };
+  }))).toBe(45);
   await page.reload();
   await expect(panel.getByRole('button', { name: '이미지 전체 보기' })).toHaveAttribute('aria-pressed', 'true');
   await expect(panel.getByRole('slider', { name: '이미지 선명도', exact: true })).toHaveValue('45');
