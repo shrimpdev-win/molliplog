@@ -1,0 +1,7 @@
+{
+  "dailyDays": 7,
+  "checkpointCopies": 24,
+  "beforeRestoreCopies": 3,
+  "intervalMinutes": 60,
+  "browserBackupBudgetBytes": 134217728
+}

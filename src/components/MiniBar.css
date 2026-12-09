@@ -1,0 +1,159 @@
+.mini.companion-mini {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  min-height: 176px;
+  background: var(--surface);
+}
+.mini.companion-mini.preview {
+  width: min(320px, calc(100% - 16px));
+  height: 176px;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  box-shadow: 0 10px 32px #00000014;
+}
+.mini-character-stage { display: grid; place-items: center; min-width: 0; height: 144px; }
+.mini-character-stage .mini-molly { width: 128px; height: 128px; flex: none; }
+.mini-main { min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+.mini { --mini-corner: 24px; }
+/* 50~70%로 줄인 미니 창에서도 모서리 버튼이 손가락·포인터로 누를 만큼 남도록 축소 비율을 되돌린다.
+   하단 조작 버튼(.mini-actions)과 겹치지 않게 가로 카드 32px · 슬림 바 26px(캐릭터 카드 36px)에서 멈추고,
+   축소 시 히트 영역은 상·좌·우 방향으로만 제한 확장한다. */
+.mini.mini-proportional { --mini-corner: clamp(24px, calc(24px / var(--mini-scale, 1)), 32px); }
+.mini.companion-mini:not(.balanced-mini).mini-proportional { --mini-corner: clamp(24px, calc(24px / var(--mini-scale, 1)), 36px); }
+.mini.classic-mini.mini-proportional { --mini-corner: clamp(24px, calc(24px / var(--mini-scale, 1)), 26px); }
+.mini-expand { position: absolute; z-index: 3; top: 6px; right: 8px; width: var(--mini-corner); height: var(--mini-corner); padding: 0; display: grid; place-items: center; border: 0; border-radius: 8px; background: color-mix(in srgb, var(--surface) 55%, transparent); color: var(--sub); transition: transform .12s ease-out; }
+.mini.mini-proportional .mini-expand::before {
+  content: '';
+  position: absolute;
+  inset: calc(max(-6px, min(0px, var(--mini-corner) - 24px / var(--mini-scale, 1))))
+    calc(max(-2px, min(0px, var(--mini-corner) - 24px / var(--mini-scale, 1))))
+    0
+    calc(max(-2px, min(0px, var(--mini-corner) - 24px / var(--mini-scale, 1))));
+}
+.mini-expand:hover, .mini-expand:focus-visible { background: var(--surface); color: var(--ink); }
+.mini-expand:focus-visible { outline: var(--focus-width, 3px) solid var(--focus); outline-offset: 0; }
+.mini-expand:active { transform: scale(var(--press-scale, .96)); }
+.mini-settings { right: calc(12px + var(--mini-corner)); }
+/* 실제 미니 창은 바탕화면 위에 뜨므로 밝은 배경에서도 창 가장자리가 보이게 안쪽 경계를 그린다.
+   배경 그림(자식 요소) 위에도 보이도록 box-shadow 대신 안쪽 outline을 쓴다. */
+.mini:not(.mini-embedded):not(.preview) { outline: 1px solid var(--line); outline-offset: -1px; }
+.companion-mini:not(.balanced-mini) .mini-main { padding-top: 16px; gap: 6px; }
+.mini-status-row { display: flex; align-items: center; gap: 5px; min-height: 22px; min-width: 0; }
+.mini-status { flex: 0 1 auto; min-width: 0; padding: 3px 9px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-text); font-size: 12px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-untracked { flex: none; font-size: 10px; color: var(--sub); white-space: nowrap; }
+.mini-project-name { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; color: var(--sub); }
+.mini-save-status { flex: none; font-size: 10px; color: var(--accent-text); white-space: nowrap; }
+.mini-save-status.is-classic { position: absolute; z-index: 3; top: 4px; right: calc(18px + var(--mini-corner) * 2); line-height: 1.2; pointer-events: none; }
+.mini-save-status.is-classic.has-update { right: calc(22px + var(--mini-corner) * 3); }
+.companion-mini .mini-clock { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -1.5px; line-height: 1.1; }
+.companion-mini .mini-clock.long { font-size: 25px; letter-spacing: -1px; }
+.companion-mini .mini-clock.extra-long { font-size: 21px; }
+.companion-mini .mini-clock > span { pointer-events: none; }
+button.mini-clock-toggle { appearance: none; background: none; border: 0; padding: 0; margin: 0; color: inherit; cursor: pointer; display: inline-flex; align-items: baseline; gap: 3px; max-width: 100%; border-radius: 8px; -webkit-app-region: no-drag; }
+button.mini-clock-toggle:focus-visible { outline: var(--focus-width, 3px) solid var(--focus); outline-offset: 2px; }
+.mini-clock-tag { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0; line-height: 1; opacity: .7; white-space: nowrap; }
+.classic-mini .mini-clock-tag { font-size: 8px; }
+/* 칸이 좁아도 숫자 폭을 줄이지 않는다. 줄어들면 숫자끼리, 또 '누적' 표시와 겹친다 */
+button.mini-clock-toggle > span, .mini-clock-digits > span { flex: none; }
+.mini-clock-digits { white-space: nowrap; line-height: 1; }
+/* 가로 카드와 슬림 바는 시계 칸이 좁아 '2:14:51 누적'이 한 줄에 들어가지 않는다. 표시를 시계 아래로 내린다 */
+:is(.balanced-mini, .classic-mini) button.mini-clock-toggle { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; }
+:is(.balanced-mini, .classic-mini) .mini-clock-tag { padding-left: 1px; }
+.mini-progress-track { height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; margin: 0 0 4px; }
+.mini-progress-track > span { display: block; height: 100%; border-radius: inherit; background: var(--accent); transition: width .3s linear; }
+/* 슬림 바 진행 막대: 창의 둥근 모서리에 가려지지 않도록 좌우를 띄우고 양끝을 둥글린다 */
+.classic-mini .mini-progress { left: 12px; bottom: 3px; height: 3px; border-radius: 3px; }
+.mini-actions { display: flex; gap: 8px; }
+.companion-mini .mini-btn { box-sizing: border-box; width: 40px; height: 40px; min-width: 40px; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); box-shadow: none; }
+/* 기본 토마토색 위 흰 글자는 3.3:1이라 진한 강조색과 그 위 글자색을 쓴다(4.5:1 이상) */
+.mini .mini-btn.primary { background: var(--accent-strong); color: var(--on-strong); }
+.companion-mini .mini-btn.primary { border-color: transparent; }
+.mini .mini-btn { transition: transform .12s ease-out; }
+.mini .mini-btn:active:not(:disabled) { transform: scale(var(--press-scale, .96)); }
+.mini .mini-btn:focus-visible { outline: var(--focus-width, 3px) solid var(--focus); outline-offset: 2px; }
+.mini-btn.mini-labelled { flex-direction: column; gap: 2px; }
+/* 일본어처럼 긴 라벨이 버튼 밖으로 나가 옆 버튼을 덮지 않게 자른다 */
+.mini-labelled > span { max-width: 100%; overflow: hidden; text-overflow: clip; font-size: 9px; line-height: 1; white-space: nowrap; }
+/* 스톱워치는 랩 버튼이 하나 더 붙는다. 같은 칸 안에 네 개가 들어가도록 버튼을 좁힌다 */
+.companion-mini .mini-actions.has-lap { gap: 4px; }
+.companion-mini .mini-actions.has-lap .mini-btn { width: 34px; min-width: 34px; }
+.mini-actions.has-lap .mini-labelled > span { letter-spacing: -.4px; }
+.companion-mini .mini-btn:hover { background: var(--accent-soft); color: var(--accent-text); }
+.companion-mini .mini-btn.primary:hover { background: var(--accent-strong); color: var(--on-strong); filter: brightness(1.08); }
+.mini-more { position: absolute; z-index: 50; inset: 0; padding: 12px; display: flex; flex-direction: column; gap: 6px; background: var(--surface); border-radius: inherit; outline-offset: -3px; }
+.mini-more:focus { outline: none; }
+.mini-more-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.mini-more-head > div { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.mini-more-head strong { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-more-head small { color: var(--sub); font-size: 11px; overflow-wrap: anywhere; }
+.mini-more-body { overflow-y: auto; min-height: 0; }
+.mini-resize-handle { position: absolute; z-index: 4; right: 2px; bottom: 2px; width: calc(18px / var(--mini-scale, 1)); height: calc(18px / var(--mini-scale, 1)); cursor: nwse-resize; touch-action: none; color: var(--sub); opacity: .65; }
+.mini-resize-handle.horizontal { right: 0; top: 50%; bottom: auto; width: calc(10px / var(--mini-scale, 1)); height: calc(28px / var(--mini-scale, 1)); transform: translateY(-50%); cursor: ew-resize; }
+.mini-resize-handle svg { width: 100%; height: 100%; pointer-events: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
+.mini-resize-handle:hover, .mini-resize-handle:focus-visible { opacity: 1; color: var(--accent-text); }
+.mini-resize-handle:focus-visible { outline: var(--focus-width, 3px) solid var(--focus); outline-offset: -3px; border-radius: 5px; }
+.mini-more-body p { margin: 0 0 8px; font-size: 11px; color: var(--sub); }
+.mini-layout-picker { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; padding: 2px; margin: 0 0 6px; }
+.mini-layout-picker > button { min-width: 0; min-height: 32px; padding: 5px 3px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink-2); font: inherit; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-layout-picker > button:hover { background: var(--soft); }
+.mini-layout-picker > button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-text); }
+.mini-layout-picker > button:focus-visible { outline: var(--focus-width, 3px) solid var(--focus); outline-offset: 0; }
+.mini-more-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.mini-more-actions > button { display: flex; align-items: center; justify-content: center; flex: 1; gap: 6px; min-width: 0; min-height: 40px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--ink); font-size: 12px; white-space: nowrap; }
+.mini-more-actions > button > svg { flex: none; }
+.mini-more-actions > button > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.mini-more-actions > button:focus-visible { outline: var(--focus-width, 3px) solid var(--focus); outline-offset: 0; }
+.mini-notice-slot { display: flex; align-items: center; gap: 5px; width: 100%; min-width: 0; height: 22px; }
+.mini-inline-notice { display: flex; align-items: center; gap: 4px; min-width: 0; max-width: 100%; height: 22px; padding: 0 6px; border-radius: 7px; background: var(--accent-soft); color: var(--accent-text); font-size: 11px; line-height: 22px; }
+.mini-inline-notice > svg { flex: none; }
+.mini-notice-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-inline-notice button { flex: none; height: 22px; padding: 0 3px; border: 0; border-radius: 4px; background: transparent; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; }
+.mini-inline-notice button:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.mini.companion-mini.balanced-mini { grid-template-columns: 80px minmax(0, 1fr); min-height: 112px; padding: 12px; gap: 8px; }
+.mini.companion-mini.balanced-mini.preview { width: min(348px, calc(100% - 16px)); height: 112px; }
+.balanced-mini .mini-character-stage { height: 80px; }
+.balanced-mini .mini-character-stage .mini-molly { width: 80px; height: 80px; }
+.balanced-mini .mini-main { display: grid; grid-template-columns: minmax(0, 1fr) 128px; grid-template-rows: 22px 38px 4px; gap: 5px 8px; align-items: center; }
+.balanced-mini .mini-status-row { grid-column: 1 / -1; grid-row: 1; padding-right: calc(var(--mini-corner) * 2 + 12px); }
+.balanced-mini .mini-clock { grid-column: 1; grid-row: 2; font-size: 34px; }
+.balanced-mini .mini-clock.long { font-size: 22px; }
+.balanced-mini .mini-clock.extra-long { font-size: 18px; }
+.balanced-mini .mini-progress-track { grid-column: 1; grid-row: 3; margin: 0; }
+.balanced-mini .mini-actions { grid-column: 2; grid-row: 2 / 4; gap: 4px; }
+/* 가로 카드는 시계 칸을 줄일 수 없어 랩 버튼이 붙으면 아이콘만 남기고 원래 칸 너비를 지킨다 */
+.balanced-mini .mini-actions.has-lap .mini-btn { width: 29px; min-width: 29px; }
+.balanced-mini .mini-actions.has-lap .mini-labelled > span { display: none; }
+.mini.classic-mini { gap: 8px; padding: 7px 12px 7px 8px; }
+.classic-mini .mini-actions { align-self: flex-end; gap: 6px; }
+/* 슬림 바(72px) 설정: 머리줄 아래에 디자인 선택과 단계 이동을 한 줄로 놓아 스크롤 없이 모두 보이게 한다 */
+.classic-mini .mini-more { padding: 6px 10px; gap: 4px; }
+.classic-mini .mini-more-head { height: 24px; flex-shrink: 0; }
+.classic-mini .mini-more-head small { display: none; }
+.classic-mini .mini-more-head .mini-btn { width: 24px; height: 24px; border-width: 1px; }
+.classic-mini .mini-more-body { display: flex; align-items: center; gap: 6px; overflow: visible; }
+.classic-mini .mini-more-body p { display: none; }
+.classic-mini .mini-layout-picker { flex: 1 1 auto; min-width: 0; margin: 0; padding: 0; gap: 4px; }
+.classic-mini .mini-layout-picker > button { min-height: 28px; padding: 3px; }
+.classic-mini .mini-more-actions { flex: none; flex-wrap: nowrap; gap: 4px; }
+.classic-mini .mini-more-actions > button { flex: none; width: 32px; min-height: 28px; padding: 3px; }
+.classic-mini .mini-more-actions > button > span { display: none; }
+.classic-mini .mini-clock-row { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.classic-mini .mini-clock { font-size: 22px; }
+.classic-mini .mini-clock.long { font-size: 18px; }
+.classic-mini .mini-clock.extra-long { font-size: 16px; }
+.classic-mini .mini-meta { flex: none; line-height: 14px; }
+.classic-mini .mini-btn { width: 32px; height: 32px; padding: 0; }
+.classic-mini .mini-actions.has-lap { gap: 4px; }
+.classic-mini .mini-actions.has-lap .mini-btn { width: 28px; min-width: 28px; }
+.classic-mini .mini-molly { width: 40px; height: 40px; flex-shrink: 0; }
+.mini.classic-mini.preview { width: min(280px, calc(100% - 16px)); }
+
+/* Keep the design's original layout while scaling every child together. */
+.mini.mini-proportional { transform: scale(var(--mini-scale, 1)); transform-origin: top left; }
+/* 웹 미리보기는 좁은 화면(300px)에서도 창 밖으로 잘리지 않게 --mini-fit만큼 더 줄인다.
+   실제 미니 창(.preview 없음)은 이 값을 쓰지 않으므로 창 크기·배치는 그대로다. */
+.mini.mini-proportional.preview { transform: translateX(-50%) scale(calc(var(--mini-scale, 1) * var(--mini-fit, 1))); transform-origin: top center; }

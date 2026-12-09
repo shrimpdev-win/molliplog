@@ -1,0 +1,15 @@
+.history-panel { margin: 20px 0; padding: 12px; border: 1px solid var(--line); border-radius: var(--r-md, 14px); }
+.history-panel > summary { cursor: pointer; font-weight: 600; }
+.history-panel label { margin-right: 12px; }
+.history-list { padding: 0; list-style: none; }
+.history-list > li { border-top: 1px solid var(--line); padding: 12px 0; }
+.history-list time { font-size: 11px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.history-list details { margin-top: 6px; }
+.history-values { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.history-values pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 260px; overflow: auto; font-size: 11px; }
+.diagnostic-values { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; font-size: 12px; }
+.diagnostic-values dd { margin: 0; }
+.sync-diff { font-size: 12px; overflow-wrap: anywhere; white-space: pre-wrap; }
+.sync-diff dt { font-weight: 600; }
+.sync-diff dd { margin: 2px 0 8px; }
+@media (max-width: 480px) { .history-values { grid-template-columns: minmax(0, 1fr); } }

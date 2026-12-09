@@ -1,0 +1,7202 @@
+{
+  "프로그램 감시": {
+    "en": "Monitor programs",
+    "ja": "プログラムの監視",
+    "zh": "监测程序"
+  },
+  "프로그램 실행 시 자동 시작": {
+    "en": "Start timer when a program opens",
+    "ja": "プログラム起動時に自動開始",
+    "zh": "程序启动时自动计时"
+  },
+  "감시를 켜면 등록한 프로그램의 창이 맨 앞에 있을 때만 시간을 재요. 다른 창에서는 기다리고, 뽀모도로 휴식은 계속 흘러요.": {
+    "en": "With monitoring on, time is counted while a listed program is in front. Switching to another window pauses counting. Pomodoro breaks keep running.",
+    "ja": "監視をオンにすると、登録したプログラムのウィンドウが最前面にある間だけ計測します。他のウィンドウでは計測を待機し、ポモドーロの休憩はそのまま進みます。",
+    "zh": "开启监测后，仅在已添加程序的窗口位于最前方时计时。切换到其他窗口时会等待，番茄钟的休息时间会继续倒计时。"
+  },
+  "몰입로그가 켜져 있으면 등록한 프로그램을 열 때 이 프로젝트의 타이머가 시작돼요. 직접 멈춘 뒤에는 프로그램을 다시 열 때까지 기다려요.": {
+    "en": "While Molliplog is running, opening a listed program starts this project’s timer. If you stop it yourself, it waits until the next launch.",
+    "ja": "Molliplog の起動中に登録したプログラムを開くと、このプロジェクトのタイマーが始まります。手動で止めた場合は、次にプログラムを起動するまで待機します。",
+    "zh": "Molliplog 运行时，打开已添加的程序就会启动此项目的计时器。手动停止后，会等到下次启动程序时再自动计时。"
+  },
+  "프로그램 감시와 자동 시작은 Windows 앱에서 쓸 수 있어요. 여기서 시간을 재려면 프로그램 감시를 꺼 주세요.": {
+    "en": "Program monitoring and automatic starts are available in the Windows app. To time your work here, turn off program monitoring.",
+    "ja": "プログラムの監視と自動開始は Windows アプリで使えます。ここで計測するには、プログラムの監視をオフにしてください。",
+    "zh": "程序监测和自动开始功能可在 Windows 应用中使用。要在此处计时，请关闭程序监测。"
+  },
+  "프로그램 실행 여부를 확인하지 못했어요. 잠시 뒤 다시 확인해요.": {
+    "en": "Couldn’t check which programs are running. Molliplog will try again shortly.",
+    "ja": "起動中のプログラムを確認できませんでした。しばらくしてからもう一度確認します。",
+    "zh": "未能确认哪些程序正在运行，稍后会自动重试。"
+  },
+  "몰입로그로 돌아가 주세요": {
+    "en": "Return to Molliplog",
+    "ja": "Molliplog に戻ってください",
+    "zh": "请返回 Molliplog"
+  },
+  "이 창을 닫고 앱에서 구글 연결 결과를 확인해 주세요.": {
+    "en": "Close this window and check the status of your Google connection in the app.",
+    "ja": "このウィンドウを閉じて、アプリで Google の接続結果を確認してください。",
+    "zh": "请关闭此窗口，在应用中查看 Google 连接结果。"
+  },
+  "기록": {
+    "en": "Records",
+    "ja": "記録",
+    "zh": "记录"
+  },
+  "배경 꾸미기": {
+    "en": "Background",
+    "ja": "背景設定",
+    "zh": "背景外观"
+  },
+  "고른 배경은 타이머·기록·설정 화면과 모든 미니 모드에 적용됩니다.": {
+    "en": "Applies to Timer, Records, Settings, and all mini layouts.",
+    "ja": "選んだ背景はタイマー・記録・設定画面とすべてのミニモードに適用されます。",
+    "zh": "所选背景将应用于计时器、记录、设置和所有迷你模式。"
+  },
+  "기본 배경과 패턴": {
+    "en": "Basic background and pattern",
+    "ja": "基本背景とパターン",
+    "zh": "基本背景和图案"
+  },
+  "내 이미지": {
+    "en": "My image",
+    "ja": "マイ画像",
+    "zh": "我的图片"
+  },
+  "다른 이미지로 바꾸기": {
+    "en": "Replace with another image",
+    "ja": "別の画像に置き換える",
+    "zh": "替换为其他图像"
+  },
+  "이미지 올리기": {
+    "en": "Upload image",
+    "ja": "画像をアップロードする",
+    "zh": "上传图片"
+  },
+  "내 이미지 삭제": {
+    "en": "Delete image",
+    "ja": "マイ画像を削除",
+    "zh": "删除我的图片"
+  },
+  "배경 이미지 파일": {
+    "en": "Background image file",
+    "ja": "背景画像ファイル",
+    "zh": "背景图像文件"
+  },
+  "PNG · JPG · WebP, 최대 10MB.": {
+    "en": "PNG · JPG · WebP, maximum 10MB.",
+    "ja": "PNG・JPG・WebP、最大10MB。",
+    "zh": "PNG·JPG·WebP，最大10MB。"
+  },
+  "이미지 배치": {
+    "en": "Image placement",
+    "ja": "画像の配置",
+    "zh": "图像放置"
+  },
+  "화면 채우기": {
+    "en": "Fill screen",
+    "ja": "画面に合わせる",
+    "zh": "填满画面"
+  },
+  "이미지 전체 보기": {
+    "en": "Fit whole image",
+    "ja": "画像全体を表示",
+    "zh": "完整显示图片"
+  },
+  "이미지 선명도": {
+    "en": "Image clarity",
+    "ja": "画像鮮明度",
+    "zh": "图像清晰度"
+  },
+  "낮추면 배경이 은은해져 글자가 잘 보여요.": {
+    "en": "Lower it to soften the background and keep text crisp.",
+    "ja": "下げると背景がやわらぎ、文字が見やすくなります。",
+    "zh": "调低后背景更柔和，文字更清晰。"
+  },
+  "배경 밝기": {
+    "en": "Background brightness",
+    "ja": "背景の明るさ",
+    "zh": "背景亮度"
+  },
+  "배경 음영": {
+    "en": "Background shading",
+    "ja": "背景シェーディング",
+    "zh": "背景底纹"
+  },
+  "기본 배경으로": {
+    "en": "Reset background",
+    "ja": "デフォルトに戻す",
+    "zh": "恢复默认背景"
+  },
+  "이미지를 준비하고 있어요…": {
+    "en": "Preparing images…",
+    "ja": "イメージを準備しています…",
+    "zh": "准备图像..."
+  },
+  "배경은 이 기기에만 저장되며, 기록 백업에는 포함되지 않아요.": {
+    "en": "Backgrounds are only saved on this device and are not included in historical backups.",
+    "ja": "背景はこのデバイスにのみ保存され、履歴バックアップには含まれていません。",
+    "zh": "背景仅保存在此设备上，不包含在历史备份中。"
+  },
+  "사진 저장 설정을 확인하지 못했어요.": {
+    "en": "Failed to check photo storage settings.",
+    "ja": "写真の保存設定を確認できませんでした。",
+    "zh": "无法检查照片存储设置。"
+  },
+  "사진 저장": {
+    "en": "Image saving",
+    "ja": "画像の保存",
+    "zh": "图片保存"
+  },
+  "타임 인증에 랩 시간 포함": {
+    "en": "Include laps in the time image",
+    "ja": "記録画像にラップタイムを含める",
+    "zh": "在计时图片中包含计圈时间"
+  },
+  "타임 인증과 미니 모드 캡처를 저장할 폴더예요. 기본값은 사진 폴더의 스크린샷 폴더이며, Windows에서 위치를 옮겼다면 그 위치를 사용해요.": {
+    "en": "This is the folder where time authentication and mini mode capture will be saved. The default is the Screenshots folder in the Pictures folder, and if you change the location in Windows, that location is used.",
+    "ja": "タイム認証とミニモードキャプチャを保存するフォルダです。デフォルトは写真フォルダのスクリーンショットフォルダで、Windowsから場所を移動した場合はその場所を使用します。",
+    "zh": "这是保存时间验证和迷你模式捕获的文件夹。默认位置是“图片”文件夹中的“屏幕截图”文件夹，如果您在 Windows 中更改位置，则会使用该位置。"
+  },
+  "현재 저장 폴더": {
+    "en": "Current save folder",
+    "ja": "現在の保存フォルダ",
+    "zh": "当前保存文件夹"
+  },
+  "저장 위치를 확인하고 있어요…": {
+    "en": "Checking the storage location…",
+    "ja": "保存場所を確認しています…",
+    "zh": "检查存储位置..."
+  },
+  "직접 선택한 폴더": {
+    "en": "Directly selected folder",
+    "ja": "自分で選択したフォルダ",
+    "zh": "直接选择文件夹"
+  },
+  "기본 스크린샷 폴더": {
+    "en": "Default screenshot folder",
+    "ja": "デフォルトのスクリーンショットフォルダ",
+    "zh": "默认截图文件夹"
+  },
+  "저장 폴더 변경": {
+    "en": "Change save folder",
+    "ja": "保存フォルダの変更",
+    "zh": "更改保存文件夹"
+  },
+  "이제 선택한 폴더에 사진을 저장해요.": {
+    "en": "Now save the photo in the selected folder.",
+    "ja": "選択したフォルダに写真を保存します。",
+    "zh": "现在将照片保存在所选文件夹中。"
+  },
+  "저장 폴더 열기": {
+    "en": "Open save folder",
+    "ja": "保存フォルダを開く",
+    "zh": "打开保存文件夹"
+  },
+  "기본 폴더로 되돌리기": {
+    "en": "Revert to default folder",
+    "ja": "デフォルトフォルダに戻す",
+    "zh": "恢复默认文件夹"
+  },
+  "기본 스크린샷 폴더로 변경했어요.": {
+    "en": "Changed to the default screenshot folder.",
+    "ja": "デフォルトのスクリーンショットフォルダに変更しました。",
+    "zh": "更改为默认屏幕截图文件夹。"
+  },
+  "이 컴퓨터에만 적용돼요. 이미 저장한 사진은 원래 폴더에 남아요.": {
+    "en": "Applies only to this computer. Photos that have already been saved remain in their original folder.",
+    "ja": "このコンピュータにのみ適用されます。すでに保存した写真は元のフォルダに残ります。",
+    "zh": "仅适用于本计算机。已保存的照片保留在其原始文件夹中。"
+  },
+  "저장 위치 다시 확인": {
+    "en": "Recheck the save location",
+    "ja": "保存場所を再確認",
+    "zh": "重新检查保存位置"
+  },
+  "웹에서는 브라우저의 다운로드 설정에 따라 사진을 저장해요. Windows 앱에서는 스크린샷 폴더를 기본으로 사용하고 저장 폴더를 직접 고를 수 있어요.": {
+    "en": "On the web, photos are saved according to the browser’s download settings. Windows apps use the screenshot folder as the default, and you can choose the save folder yourself.",
+    "ja": "Webでは、ブラウザのダウンロード設定に従って写真を保存します。 Windowsアプリでは、スクリーンショットフォルダをデフォルトで使用し、保存フォルダを直接選択できます。",
+    "zh": "在网络上，照片是根据浏览器的下载设置保存的。 Windows应用程序默认使用屏幕截图文件夹，您可以自行选择保存文件夹。"
+  },
+  "그림 넣기": {
+    "en": "Inserting a picture",
+    "ja": "絵を入れる",
+    "zh": "插入图片"
+  },
+  "상태 연결": {
+    "en": "State connection",
+    "ja": "ステータス接続",
+    "zh": "状态连接"
+  },
+  "맞추기": {
+    "en": "Fit",
+    "ja": "フィット",
+    "zh": "适合"
+  },
+  "캐릭터를 처리하지 못했어요. 다시 시도해 주세요.": {
+    "en": "Could not process the character. Please try again.",
+    "ja": "キャラクターを処理できませんでした。もう一度お試しください。",
+    "zh": "无法处理该角色，请重试。"
+  },
+  "이름을 보고 연결했어요: {0}. 다른 모션을 쓰려면 2단계에서 바꾸세요.": {
+    "en": "I connected after seeing the name: {0}. If you want to use a different motion, change it in step 2.",
+    "ja": "名前を見てリンクしました：{0}。別のモーションを書きたい場合は、手順2で切り替えてください。",
+    "zh": "我在看到名称后连接：{0}。如果您想使用不同的动作，请在步骤 2 中进行更改。"
+  },
+  "캐릭터는 {0}개까지 보관할 수 있어요. 먼저 하나를 지워 주세요.": {
+    "en": "You can store up to {0} characters. Please delete one first.",
+    "ja": "キャラクターは{0}個まで保管できます。先に1つ削除してください。",
+    "zh": "最多可保存 {0} 个角色，请先删除一个。"
+  },
+  "{0}: 캐릭터는 {1}개까지 보관할 수 있어요.": {
+    "en": "{0}: You can store up to {1} characters.",
+    "ja": "{0}：キャラクターは{1}個まで保管できます。",
+    "zh": "{0}：最多可保存 {1} 个角色。"
+  },
+  "{0}: 저장하지 못했어요. 아래 오류를 확인해 주세요.": {
+    "en": "{0}: Failed to save. Please check the error below.",
+    "ja": "{0}：保存できませんでした。以下のエラーを確認してください。",
+    "zh": "{0}：保存失败。请检查下面的错误。"
+  },
+  "캐릭터 {0}개를 보관함에 넣었어요: {1}. 쓰려면 목록에서 고르세요.": {
+    "en": "Added {0} characters to the library: {1}. Select one from the list to use it.",
+    "ja": "キャラクター{0}個をライブラリに追加しました：{1}。使うにはリストから選んでください。",
+    "zh": "已将 {0} 个角色添加到角色库：{1}。要使用请从列表中选择。"
+  },
+  "{0}개는 넣지 못했어요.\n{1}": {
+    "en": "{0} could not be added.\n{1}",
+    "ja": "{0}個は入れませんでした。\n{1}",
+    "zh": "{0} 个未能添加。\n{1}"
+  },
+  "캐릭터": {
+    "en": "Character",
+    "ja": "キャラクター",
+    "zh": "角色"
+  },
+  "직접 만들었거나 쓸 권한이 있는 그림으로 꾸며 보세요. 캐릭터는 이 기기에만 보관하며, 기록 백업과 동기화에는 포함되지 않아요.": {
+    "en": "Decorate it with an image you created yourself or for which you have permission to use it. Characters are stored only on this device and are not included in history backups and synchronization.",
+    "ja": "自分で作成したり、書く権限のある絵で飾ってみてください。キャラクターはこの機器にのみ保管し、履歴バックアップと同期には含まれません。",
+    "zh": "用您自己创建的图像或您有权使用它的图像来装饰它。角色仅存储在本设备上，不包含在历史备份和同步中。"
+  },
+  "캐릭터를 불러오는 중이에요…": {
+    "en": "Loading characters...",
+    "ja": "キャラクターを呼んでいます…",
+    "zh": "正在加载角色..."
+  },
+  "사용할 캐릭터": {
+    "en": "Character to use",
+    "ja": "使用するキャラクター",
+    "zh": "要使用的角色"
+  },
+  "몰리(기본)": {
+    "en": "Molly (default)",
+    "ja": "モリー（基本）",
+    "zh": "莫莉（默认）"
+  },
+  "✓ 사용 중": {
+    "en": "✓ In use",
+    "ja": "✓使用中",
+    "zh": "✓ 使用中"
+  },
+  "고치기": {
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑"
+  },
+  "{0} 캐릭터 고치기": {
+    "en": "Edit {0} character",
+    "ja": "{0}キャラクターを編集",
+    "zh": "编辑{0}角色"
+  },
+  "내보내기": {
+    "en": "Export",
+    "ja": "エクスポート",
+    "zh": "导出"
+  },
+  "{0} 캐릭터 내보내기": {
+    "en": "Export {0} character",
+    "ja": "{0}キャラクターをエクスポート",
+    "zh": "导出{0}角色"
+  },
+  "지우기": {
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除"
+  },
+  "{0} 캐릭터 지우기": {
+    "en": "Delete {0} character",
+    "ja": "{0}キャラクターを削除",
+    "zh": "删除{0}角色"
+  },
+  "'{0}' 캐릭터를 지울까요?": {
+    "en": "Delete character '{0}'?",
+    "ja": "'{0}'キャラクターを削除しますか？",
+    "zh": "要删除角色“{0}”吗？"
+  },
+  "지금 쓰는 캐릭터예요. 지우면 몰리로 돌아가요.": {
+    "en": "This character is currently active. Deleting it switches back to Molly.",
+    "ja": "現在使用中のキャラクターです。削除するとモリーに戻ります。",
+    "zh": "当前正在使用该角色。删除后将切换回莫莉。"
+  },
+  "이 기기에 저장한 캐릭터와 그림이 지워져요.": {
+    "en": "The character and images saved on this device will be deleted.",
+    "ja": "この端末に保存したキャラクターと画像が削除されます。",
+    "zh": "此设备上保存的角色和图片将被删除。"
+  },
+  "새 캐릭터 만들기": {
+    "en": "Create character",
+    "ja": "新しいキャラを作成",
+    "zh": "创建新角色"
+  },
+  "캐릭터 팩 가져오기": {
+    "en": "Import Character Pack",
+    "ja": "キャラクターパックのインポート",
+    "zh": "导入角色包"
+  },
+  "캐릭터 팩 파일": {
+    "en": "Character pack file",
+    "ja": "キャラクターパックファイル",
+    "zh": "角色包文件"
+  },
+  " · 최대 {0}개를 보관하고 있어요": {
+    "en": " · Storing max {0}",
+    "ja": " · 最大{0}個を保管中",
+    "zh": " · 已达上限 {0} 个"
+  },
+  "캐릭터 {0}개 · {1}MB / {2}MB{3}": {
+    "en": "{0} characters · {1}MB / {2}MB{3}",
+    "ja": "キャラクター{0}個・{1}MB / {2}MB{3}",
+    "zh": "{0} 个角色 · {1}MB / {2}MB{3}"
+  },
+  "캐릭터 다시 불러오기": {
+    "en": "Reload character",
+    "ja": "キャラクターを再ロードする",
+    "zh": "重新加载角色"
+  },
+  "캐릭터 편집을 닫을까요?": {
+    "en": "Should I close character editing?",
+    "ja": "キャラクター編集を閉じますか？",
+    "zh": "我应该关闭角色编辑吗？"
+  },
+  "아직 저장하지 않은 그림과 변경 내용이 사라져요.": {
+    "en": "Pictures and changes that have not been saved yet are lost.",
+    "ja": "まだ保存していない画像と変更内容が消えます。",
+    "zh": "尚未保存的图片和更改将丢失。"
+  },
+  "편집 닫기": {
+    "en": "Close Edit",
+    "ja": "編集を閉じる",
+    "zh": "关闭编辑"
+  },
+  "{0}: 캐릭터 팩 파일이에요. 편집 창을 닫고 '캐릭터 팩 가져오기'로 넣어 주세요.": {
+    "en": "{0}: This is a character pack file. Close the editor and use 'Import character pack'.",
+    "ja": "{0}：キャラクターパックファイルです。編集画面を閉じて「キャラクターパックを取り込む」から追加してください。",
+    "zh": "{0}：这是角色包文件。请关闭编辑窗口，然后通过“导入角色包”添加。"
+  },
+  "캐릭터 하나에는 300장까지 넣을 수 있어요.": {
+    "en": "One character can have up to 300 frames.",
+    "ja": "1つのキャラクターには300フレームまで入れられます。",
+    "zh": "单个角色最多可包含 300 帧。"
+  },
+  "캐릭터 저장 공간은 30MB까지예요. 더 작은 그림을 넣어 주세요.": {
+    "en": "Each character can use up to 30MB. Please use smaller images.",
+    "ja": "キャラクター1体の保存容量は30MBまでです。より小さい画像を選んでください。",
+    "zh": "单个角色的存储空间上限为 30MB，请使用更小的图片。"
+  },
+  "{0}: 길쭉한 그림이라 여러 칸짜리 시트 같아요. 아래 '시트 자르기'에서 칸을 나눠 주세요. 한 장짜리 그림이면 그대로 두면 돼요.": {
+    "en": "{0}: It's a long picture, so it's like a multi-column sheet. Please divide the space in ‘Cut Sheet’ below. If it's a one-page picture, you can leave it as is.",
+    "ja": "{0}: 細長い絵なので、数枚のシートがあると思います。下の「シートの切り抜き」でスペースを分けてください。一枚の絵であればそのままにしておけばいいです。",
+    "zh": "{0}：这是一张很长的图片，所以它就像一个多列工作表。请在下面的“单页纸”中划分空间。如果是一页图片，您可以保留原样。"
+  },
+  "{0}: {1}줄로 나눴어요. 2단계에서 상태마다 줄을 모션으로 고르세요. 한 모션이 여러 줄로 이어지면 '전체'를 고른 뒤 필요 없는 칸을 빼면 돼요.": {
+    "en": "{0}: Split into {1} lines. In step 2, select a line for each state through motion. If one motion spans multiple lines, select ‘All’ and remove unnecessary fields.",
+    "ja": "{0}：{1}行に分割しました。ステップ2で、状態ごとに行をモーションで選びます。 1つのモーションが複数行につながれば「全体」を選んだ後、必要のないマスを抜くだけです。",
+    "zh": "{0}：分成 {1} 行。在步骤 2 中，通过运动为每个状态选择一条线。如果一个动作跨越多行，请选择“全部”并删除不必要的字段。"
+  },
+  "적어도 한 칸은 골라 주세요.": {
+    "en": "Please select at least one box.",
+    "ja": "少なくとも一マスは選んでください。",
+    "zh": "请至少选择一项。"
+  },
+  "이름에서 찾은 모션이 이미 모두 연결돼 있어요.": {
+    "en": "All motions found in the name are already connected.",
+    "ja": "名前で見つけたモーションが既にすべて接続されています。",
+    "zh": "名称中找到的所有动作均已连接。"
+  },
+  "이름으로 알아볼 수 있는 모션이 없어요. 파일 · 행 · 태그 이름에 idle, walk, rest, done, 대기, 집중, 휴식, 완료 같은 낱말이 있으면 자동으로 연결돼요.": {
+    "en": "No motions matched by name. Include words like idle, walk, rest, done, 대기, 집중, 휴식, or 완료 in file, row, or tag names to auto-assign.",
+    "ja": "名前で判別できるモーションがありません。ファイル・行・タグ名に idle、walk、rest、done、待機、集中、休憩、完了などの語があると自動で割り当てられます。",
+    "zh": "没有可按名称识别的动作。如果文件、行或标签名包含 idle、walk、rest、done、대기、집중、휴식、완료 等关键词，将自动关联。"
+  },
+  "그림을 모두 읽지 못했어요. 편집 창을 닫고 다시 열어 주세요.": {
+    "en": "Could not load all images. Please close the editor and open it again.",
+    "ja": "画像をすべて読み込めませんでした。編集画面を閉じて開き直してください。",
+    "zh": "无法加载所有图片。请关闭编辑窗口后重新打开。"
+  },
+  "캐릭터 보관함은 128MB까지예요. 다른 캐릭터를 지우거나 그림을 줄여 주세요.": {
+    "en": "The character library is limited to 128MB. Delete other characters or use smaller images.",
+    "ja": "キャラクターライブラリは128MBまでです。他のキャラクターを削除するか画像を小さくしてください。",
+    "zh": "角色库容量上限为 128MB，请删除其他角色或减小图片体积。"
+  },
+  "캐릭터 고치기": {
+    "en": "Edit character",
+    "ja": "キャラクターを直す",
+    "zh": "编辑角色"
+  },
+  "캐릭터 만들기 단계": {
+    "en": "Character creation steps",
+    "ja": "キャラクター作成フェーズ",
+    "zh": "角色创建步骤"
+  },
+  "그림을 처리하는 중이에요…": {
+    "en": "Processing the picture...",
+    "ja": "絵を処理しています…",
+    "zh": "正在处理图片..."
+  },
+  "이미 만든 GIF · 스프라이트 시트 · PNG · WebP를 골라 주세요.": {
+    "en": "Please select an already created GIF, Sprite Sheet, PNG, or WebP.",
+    "ja": "既に作ったGIF・スプライトシート・PNG・WebPを選んでください。",
+    "zh": "请选择已创建的 GIF、Sprite Sheet、PNG 或 WebP。"
+  },
+  "아틀라스(JSON)는 짝이 되는 그림과 함께 고르면 돼요. 여기로 끌어와도 돼요.": {
+    "en": "You can choose an atlas (JSON) with a matching picture. You can drag it here.",
+    "ja": "アトラス(JSON)はペアになる絵と一緒に選べばいいです。ここにドラッグしてもいいです。",
+    "zh": "您可以选择带有匹配图片的图集（JSON）。您可以将其拖到此处。"
+  },
+  "그림 파일 고르기": {
+    "en": "Select picture file",
+    "ja": "画像ファイルを選ぶ",
+    "zh": "选择图片文件"
+  },
+  "캐릭터 그림 파일": {
+    "en": "Character picture file",
+    "ja": "キャラクターイラストファイル",
+    "zh": "人物图片文件"
+  },
+  "파일당 8MB · 가로세로 4096px 이하 · 그림당 120장 · 캐릭터당 300장 (남은 ": {
+    "en": "8MB/file · up to 4096×4096px · 120 frames/image · 300 frames/character (remaining ",
+    "ja": "1ファイル8MB · 縦横4096px以下 · 1画像120フレーム · 1キャラクター300フレーム（残り ",
+    "zh": "单文件 8MB · 宽高不超过 4096px · 单图 120 帧 · 单角色 300 帧（剩余 "
+  },
+  "장)": {
+    "en": " frames)",
+    "ja": "フレーム）",
+    "zh": " 帧）"
+  },
+  "긴 움직임은 남은 장수에 맞춰 고르게 줄이고 전체 시간은 유지해요.": {
+    "en": "Long movements are reduced evenly according to the remaining moves and the overall time is maintained.",
+    "ja": "長い動きは残りの長寿に合わせて均等に減少し、全体の時間は維持します。",
+    "zh": "长动作根据剩余动作均匀减少，维持整体时间。"
+  },
+  "새 정지 그림의 투명한 테두리 잘라내기": {
+    "en": "Cut transparent border of new still picture",
+    "ja": "新しい静止画の透明な枠線を切り取る",
+    "zh": "剪切新静态图片的透明边框"
+  },
+  "움직임": {
+    "en": "Movement",
+    "ja": "動き",
+    "zh": "运动"
+  },
+  "그림": {
+    "en": "Picture",
+    "ja": "図",
+    "zh": "图片"
+  },
+  " · 모션 {0}개": {
+    "en": " · {0} motions",
+    "ja": " · モーション{0}個",
+    "zh": " · {0} 个动作"
+  },
+  "{0} × {1}px · {2} {3}장{4}": {
+    "en": "{0} × {1}px · {2} {3} frames{4}",
+    "ja": "{0} × {1}px · {2} {3}フレーム{4}",
+    "zh": "{0} × {1}px · {2} {3} 帧{4}"
+  },
+  "시트 자르기": {
+    "en": "Cut Sheet",
+    "ja": "シートの切り抜き",
+    "zh": "单页纸"
+  },
+  "{0} 시트 자르기": {
+    "en": "Cut {0} sheet",
+    "ja": "{0}シートの切り抜き",
+    "zh": "切{0}张"
+  },
+  "빼기": {
+    "en": "Remove",
+    "ja": "外す",
+    "zh": "移除"
+  },
+  "{0} 그림 빼기": {
+    "en": "Subtract {0} picture",
+    "ja": "{0}画像を減算",
+    "zh": "减去{0}张图片"
+  },
+  "미리보기 바탕": {
+    "en": "Preview background",
+    "ja": "プレビューデスク",
+    "zh": "预览背景"
+  },
+  "캐릭터 미리보기 바탕": {
+    "en": "Character preview background",
+    "ja": "キャラクタープレビューの背景",
+    "zh": "角色预览背景"
+  },
+  "라이트": {
+    "en": "Light",
+    "ja": "ライト",
+    "zh": "浅色"
+  },
+  "다크": {
+    "en": "Dark",
+    "ja": "ダーク",
+    "zh": "深色"
+  },
+  "타이머 링": {
+    "en": "Timer Ring",
+    "ja": "タイマーリング",
+    "zh": "计时器环"
+  },
+  "알림": {
+    "en": "Notification",
+    "ja": "通知",
+    "zh": "通知"
+  },
+  "미니 막대": {
+    "en": "Mini bar",
+    "ja": "ミニバー",
+    "zh": "迷你条"
+  },
+  "미리보기 상태": {
+    "en": "Preview state",
+    "ja": "プレビューステータス",
+    "zh": "预览状态"
+  },
+  "그림 크기 (%)": {
+    "en": "Picture size (%)",
+    "ja": "画像サイズ（％）",
+    "zh": "图片尺寸（%）"
+  },
+  "좌우 위치": {
+    "en": "Left and right position",
+    "ja": "左右位置",
+    "zh": "左右位置"
+  },
+  "위아래 위치": {
+    "en": "Up and down position",
+    "ja": "上下の位置",
+    "zh": "上下位置"
+  },
+  "그림자 켜기": {
+    "en": "Turn on shadows",
+    "ja": "シャドウオン",
+    "zh": "打开阴影"
+  },
+  "통통 튀는 움직임": {
+    "en": "Bouncing movements",
+    "ja": "ぽっちゃり跳ねる動き",
+    "zh": "弹跳动作"
+  },
+  "도트 그림 선명하게": {
+    "en": "Sharpen dot pictures",
+    "ja": "ドット絵鮮やかに",
+    "zh": "锐化点图片"
+  },
+  "프레임이 64px 이하인 도트 그림이라 흐려지지 않게 선명하게 켜 두었어요.": {
+    "en": "Since it is a dot picture with a frame of 64px or less, I turned it on to make it clear so it is not blurred.",
+    "ja": "フレームが64px以下のドット絵だからぼやけないように鮮明に点灯させました。",
+    "zh": "由于是64px以下的点阵图片，所以我将其打开以使其清晰，因此不会模糊。"
+  },
+  "캐릭터 이름": {
+    "en": "Character name",
+    "ja": "キャラクター名",
+    "zh": "角色名称"
+  },
+  "나만의 캐릭터 이름": {
+    "en": "My own character name",
+    "ja": "自分だけのキャラクター名",
+    "zh": "我自己的角色名"
+  },
+  "이전": {
+    "en": "Previous",
+    "ja": "前",
+    "zh": "上一页"
+  },
+  "취소": {
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消"
+  },
+  "다음": {
+    "en": "Next",
+    "ja": "次へ",
+    "zh": "下一步"
+  },
+  "저장만": {
+    "en": "Save only",
+    "ja": "保存のみ",
+    "zh": "仅保存"
+  },
+  "저장하고 쓰기": {
+    "en": "Save and use",
+    "ja": "保存して使う",
+    "zh": "保存并使用"
+  },
+  "{0}열 × {1}행 · {2}장": {
+    "en": "{0} cols × {1} rows · {2} frames",
+    "ja": "{0}列 × {1}行 · {2}フレーム",
+    "zh": "{0} 列 × {1} 行 · {2} 帧"
+  },
+  "원본 {0} × {1}px. 칸 수로 똑같이 나누거나, 칸 크기 · 바깥 여백 · 칸 사이 간격(px)으로 자르세요. 투명한 빈 칸은 자동으로 빼요.": {
+    "en": "Original {0} × {1}px. Divide it equally by the number of columns, or cut it by column size, outer margin, and space between columns (px). Transparent blank spaces are automatically removed.",
+    "ja": "オリジナル{0}×{1}ピクセル。カンス数で同じように分けたり、カンスサイズ・外マージン・カンス間の間隔（px）で切りましょう。透明な空白は自動的に抜きます。",
+    "zh": "原始 {0} × {1} 像素。将其除以列数，或按列大小、外边距和列间距 (px) 进行剪切。透明的空白区域会自动删除。"
+  },
+  "자르는 방법": {
+    "en": "How to cut",
+    "ja": "カット方法",
+    "zh": "如何切割"
+  },
+  "칸 수로": {
+    "en": "By grid",
+    "ja": "マス数で",
+    "zh": "按网格"
+  },
+  "칸 크기로": {
+    "en": "By cell size",
+    "ja": "マスサイズで",
+    "zh": "按格尺寸"
+  },
+  "정사각 칸 추천": {
+    "en": "Square space recommendation",
+    "ja": "正方形のマスのおすすめ",
+    "zh": "方形空间推荐"
+  },
+  "정사각 칸 조합 고르기": {
+    "en": "Choosing a combination of square cells",
+    "ja": "正方形のマスの組み合わせを選ぶ",
+    "zh": "选择方形单元格的组合"
+  },
+  "격자 열 수": {
+    "en": "Number of grid columns",
+    "ja": "グリッド列数",
+    "zh": "网格列数"
+  },
+  "격자 행 수": {
+    "en": "Number of grid rows",
+    "ja": "グリッド行数",
+    "zh": "网格行数"
+  },
+  "칸 너비 (px)": {
+    "en": "Cell width (px)",
+    "ja": "マスの幅 (px)",
+    "zh": "格宽 (px)"
+  },
+  "칸 높이 (px)": {
+    "en": "Cell height (px)",
+    "ja": "マス高さ（px）",
+    "zh": "单元格高度（像素）"
+  },
+  "왼쪽 여백 (px)": {
+    "en": "Left margin (px)",
+    "ja": "左マージン(px)",
+    "zh": "左边距（像素）"
+  },
+  "위 여백 (px)": {
+    "en": "Top margin (px)",
+    "ja": "上記の余白（px）",
+    "zh": "上边距（像素）"
+  },
+  "가로 간격 (px)": {
+    "en": "Horizontal spacing (px)",
+    "ja": "水平間隔（px）",
+    "zh": "水平间距（px）"
+  },
+  "세로 간격 (px)": {
+    "en": "Vertical spacing (px)",
+    "ja": "縦間隔（px）",
+    "zh": "垂直间距（像素）"
+  },
+  " · 남는 오른쪽 {0}px · 아래 {1}px는 쓰지 않아요": {
+    "en": " · Remaining {0}px right · {1}px bottom unused",
+    "ja": " · 残りの右{0}px · 下{1}pxは使いません",
+    "zh": " · 右侧剩余 {0}px · 下方 {1}px 不会使用"
+  },
+  "{0}열 × {1}행 = {2}칸 · 칸 {3} × {4}px{5}": {
+    "en": "{0} cols × {1} rows = {2} cells · cell {3} × {4}px{5}",
+    "ja": "{0}列 × {1}行 = {2}マス · マス {3} × {4}px{5}",
+    "zh": "{0} 列 × {1} 行 = {2} 格 · 每格 {3} × {4}px{5}"
+  },
+  "격자 적용": {
+    "en": "Apply grid",
+    "ja": "グリッドの適用",
+    "zh": "应用网格"
+  },
+  "자를 원본 그림": {
+    "en": "Original picture to crop",
+    "ja": "トリミング元の写真",
+    "zh": "要裁剪的原始图片"
+  },
+  "적용 전 격자 미리보기": {
+    "en": "Preview grid before applying",
+    "ja": "適用前のグリッドのプレビュー",
+    "zh": "应用前预览网格"
+  },
+  "사용할 격자 칸": {
+    "en": "Grid cells to use",
+    "ja": "使用する格子の区切り",
+    "zh": "要使用的网格单元"
+  },
+  "{0}번 칸": {
+    "en": "Space {0}",
+    "ja": "{0}番の行",
+    "zh": "空间{0}"
+  },
+  "바꾼 격자는 \"격자 적용\"을 눌러야 반영돼요. ": {
+    "en": "Click \"Apply grid\" to apply the updated grid. ",
+    "ja": "変更したグリッドは「グリッドの適用」を押すと反映されます。 ",
+    "zh": "点击“应用网格”后，更改的网格才会生效。 "
+  },
+  "{0}{1}칸 중 {2}칸 선택": {
+    "en": "{0}{2} of {1} cells selected",
+    "ja": "{0}{1}マス中{2}マス選択",
+    "zh": "{0}已选 {2} / {1} 格"
+  },
+  "대기": {
+    "en": "Standby",
+    "ja": "待機",
+    "zh": "待机"
+  },
+  "시작 전, 그리고 따로 정하지 않은 상태 모두": {
+    "en": "Before starting and in all other states",
+    "ja": "開始前、そして別途定められていない状態の両方",
+    "zh": "开始之前和所有其他状态"
+  },
+  "집중": {
+    "en": "Focus",
+    "ja": "集中",
+    "zh": "专注"
+  },
+  "타이머가 도는 동안 (집중 · 스톱워치 · 타이머)": {
+    "en": "While a timer is running (focus, stopwatch or countdown)",
+    "ja": "タイマーの実行中（集中・ストップウォッチ・カウントダウン）",
+    "zh": "计时运行时（专注、秒表或倒计时）"
+  },
+  "휴식": {
+    "en": "Break",
+    "ja": "休憩",
+    "zh": "休息"
+  },
+  "뽀모도로 휴식이 도는 동안": {
+    "en": "While Pomodoro rests",
+    "ja": "ポモドで休憩中",
+    "zh": "番茄休息时"
+  },
+  "멈춤": {
+    "en": "Stop",
+    "ja": "停止",
+    "zh": "停止"
+  },
+  "타이머를 잠시 멈췄을 때, 확인 창": {
+    "en": "Confirmation window when the timer is paused",
+    "ja": "タイマーをしばらく停止すると、確認ウィンドウ",
+    "zh": "计时器暂停时的确认窗口"
+  },
+  "완료": {
+    "en": "Done",
+    "ja": "完了",
+    "zh": "完成"
+  },
+  "집중 · 타이머가 끝난 순간 (링 · 미니 막대 · 알림)": {
+    "en": "Concentration / The moment the timer ends (ring, mini bar, notification)",
+    "ja": "集中・タイマーが終わった瞬間（リング・ミニバー・お知らせ）",
+    "zh": "注意力/计时器结束的那一刻（铃声、迷你栏、通知）"
+  },
+  "빈 화면": {
+    "en": "Blank screen",
+    "ja": "空画面",
+    "zh": "黑屏"
+  },
+  "기록이 비어 있는 화면": {
+    "en": "Screen with empty records",
+    "ja": "記録が空の画面",
+    "zh": "记录为空的屏幕"
+  },
+  "{0} 고른 칸": {
+    "en": "{0} selected cells",
+    "ja": "{0} 選んだマス",
+    "zh": "{0} 已选格"
+  },
+  "{0} · 정지 그림": {
+    "en": "{0} · Still picture",
+    "ja": "{0}・静止画",
+    "zh": "{0} · 静态图片"
+  },
+  "원본 시간": {
+    "en": "Original time",
+    "ja": "オリジナルタイム",
+    "zh": "原始时间"
+  },
+  "반복": {
+    "en": "Repeat",
+    "ja": "繰り返し",
+    "zh": "重复"
+  },
+  "한 번": {
+    "en": "Once",
+    "ja": "一度",
+    "zh": "一次"
+  },
+  "{0} · {1}장 · {2} · {3}": {
+    "en": "{0} · {1} frames · {2} · {3}",
+    "ja": "{0} · {1}フレーム · {2} · {3}",
+    "zh": "{0} · {1} 帧 · {2} · {3}"
+  },
+  "적어도 한 칸은 남겨 주세요.": {
+    "en": "Please leave at least one space.",
+    "ja": "少なくとも一マスは残してください。",
+    "zh": "请至少留出一个空格。"
+  },
+  "상태마다 이미 만든 모션을 골라 연결하세요. 고른 모션은 그 상태에서 그대로 재생되고, 정하지 않은 상태는 대기 모션을 써요.": {
+    "en": "Select and connect already created motions for each state. The selected motion is played as is, and the unselected motion uses standby motion.",
+    "ja": "ステータスごとにすでに作成したモーションを選択して接続します。選んだモーションはその状態でそのまま再生され、決めていない状態は待機モーションを使っています。",
+    "zh": "选择并连接已为每个状态创建的动作。选定的动作按原样播放，未选定的动作使用待机动作。"
+  },
+  "이름으로 다시 연결": {
+    "en": "Reconnect by name",
+    "ja": "名前で再接続",
+    "zh": "按名称重新连接"
+  },
+  "캐릭터 상태": {
+    "en": "Character status",
+    "ja": "キャラクターステータス",
+    "zh": "角色状态"
+  },
+  "대기 모션 사용": {
+    "en": "Use waiting motion",
+    "ja": "スタンバイモーションの使用",
+    "zh": "使用等待动作"
+  },
+  "처음부터 재생": {
+    "en": "Play from beginning",
+    "ja": "最初から再生",
+    "zh": "从头开始播放"
+  },
+  "{0} 모션": {
+    "en": "{0} motion",
+    "ja": "{0}モーション",
+    "zh": "{0} 动作"
+  },
+  "보이는 때: {0}": {
+    "en": "Visible when: {0}",
+    "ja": "表示されるとき: {0}",
+    "zh": "在以下时间可见：{0}"
+  },
+  "따로 정하지 않아 대기 모션을 그대로 써요.": {
+    "en": "I didn’t decide anything, so I just use the standby motion.",
+    "ja": "別に決めておらず、待機モーションをそのまま使います。",
+    "zh": "我没有决定任何事情，所以我只是使用待机动作。"
+  },
+  "원본 시간 유지": {
+    "en": "Maintain original time",
+    "ja": "元の時間を維持",
+    "zh": "维持原来的时间"
+  },
+  "초당 프레임": {
+    "en": "Frames per second",
+    "ja": "1秒あたりのフレーム",
+    "zh": "每秒帧数"
+  },
+  "반복 재생": {
+    "en": "Repeat play",
+    "ja": "繰り返し再生",
+    "zh": "重复播放"
+  },
+  " '반복 재생'을 끄면 모션을 한 번 끝까지 보여 준 뒤 원래 상태로 돌아가요.": {
+    "en": " Turn off 'Repeat play' to play the motion once and return to the previous state.",
+    "ja": " 「繰り返し再生」をオフにすると、モーションを1回最後まで再生してから元の状態に戻ります。",
+    "zh": " 关闭“重复播放”后，动作会完整播放一次再回到原状态。"
+  },
+  "끝난 순간 링 · 미니 막대에서 {0}초 동안 보여요.{1}": {
+    "en": "The moment it ends, it is visible in the ring/mini bar for {0} seconds.{1}",
+    "ja": "終わった瞬間リング・ミニバーで{0}秒間見せます。{1}",
+    "zh": "结束后，它会在环形/迷你栏中显示 {0} 秒。{1}"
+  },
+  " · 적용 중": {
+    "en": " · Applied",
+    "ja": " · 適用中",
+    "zh": " · 已应用"
+  },
+  "이 상태만 크기 · 위치 보정{0}": {
+    "en": "Size & position for this state only{0}",
+    "ja": "この状態のみサイズ · 位置補正{0}",
+    "zh": "仅调整此状态的大小和位置{0}"
+  },
+  "전체 맞추기(3단계) 위에 더해져요. 모션마다 그림 크기가 다를 때 쓰세요.": {
+    "en": "This is added on top of the overall fit (level 3). Use this when the picture size is different for each motion.",
+    "ja": "全体合わせ(3段階)の上に加わります。モーションごとに絵の大きさが異なるときに使います。",
+    "zh": "这是添加到整体贴合度之上的（3 级）。当每个动作的图像尺寸不同时使用此选项。"
+  },
+  "이 상태 크기 (%)": {
+    "en": "State size (%)",
+    "ja": "この状態のサイズ（%）",
+    "zh": "此状态大小（%）"
+  },
+  "이 상태 좌우": {
+    "en": "State horizontal",
+    "ja": "この状態の左右",
+    "zh": "此状态左右"
+  },
+  "이 상태 위아래": {
+    "en": "State vertical",
+    "ja": "この状態の上下",
+    "zh": "此状态上下"
+  },
+  "보정 없애기": {
+    "en": "Remove correction",
+    "ja": "補正を取り除く",
+    "zh": "删除修正"
+  },
+  "{0} 모션 고르기": {
+    "en": "{0} Select motion",
+    "ja": "{0}モーションを選ぶ",
+    "zh": "{0} 选择动作"
+  },
+  "대기 모션 그대로": {
+    "en": "Standby motion intact",
+    "ja": "待機モーションのまま",
+    "zh": "待机动作完好"
+  },
+  "따로 정하지 않아요": {
+    "en": "I don’t decide separately.",
+    "ja": "別に決めない",
+    "zh": "我不会单独决定。"
+  },
+  " · 원본 시간": {
+    "en": " · Original timing",
+    "ja": " · 元のタイミング",
+    "zh": " · 原始时长"
+  },
+  "{0}장{1}{2}": {
+    "en": "{0} frames{1}{2}",
+    "ja": "{0}フレーム{1}{2}",
+    "zh": "{0} 帧{1}{2}"
+  },
+  "칸 번호는 1단계 격자의 번호와 같아요. 눌러서 넣고 빼면 아래 순서대로 재생해요.": {
+    "en": "Cell numbers match the grid from step 1. Click to add or remove cells; they play in the order shown below.",
+    "ja": "マス番号はステップ1のグリッド番号と同じです。クリックして追加・除外すると、下の順番で再生されます。",
+    "zh": "格号与第 1 步的网格编号一致。点击添加或移除后，将按下方顺序播放。"
+  },
+  "재생할 칸": {
+    "en": "Space to play",
+    "ja": "再生するマス",
+    "zh": "玩耍的空间"
+  },
+  "재생 순서: ": {
+    "en": "Playback order: ",
+    "ja": "再生順序: ",
+    "zh": "播放顺序： "
+  },
+  "({0}장)": {
+    "en": "({0} frames)",
+    "ja": "（{0}フレーム）",
+    "zh": "（{0} 帧）"
+  },
+  "한 행 전체 고르기": {
+    "en": "Select entire row",
+    "ja": "一行全体を選ぶ",
+    "zh": "选择整行"
+  },
+  "{0}행 ({1}장)": {
+    "en": "Row {0} ({1} frames)",
+    "ja": "{0}行目（{1}フレーム）",
+    "zh": "第 {0} 行（{1} 帧）"
+  },
+  "모든 칸": {
+    "en": "All cells",
+    "ja": "すべてのマス",
+    "zh": "全部格"
+  },
+  "거꾸로": {
+    "en": "Reverse",
+    "ja": "逆順",
+    "zh": "倒序"
+  },
+  "왕복": {
+    "en": "Round trip",
+    "ja": "往復",
+    "zh": "往返"
+  },
+  "왕복하면 {0}장이 되어 한 상태의 한도 {1}장을 넘어요. 칸을 {2}장 이하로 줄이면 쓸 수 있어요.": {
+    "en": "Ping-pong playback produces {0} frames, exceeding the {1}-frame limit per state. Reduce selected cells to {2} or fewer.",
+    "ja": "往復再生すると{0}フレームになり、1状態の上限{1}フレームを超えます。マスを{2}個以下に減らすと使えます。",
+    "zh": "往返播放将产生 {0} 帧，超出单个状态 {1} 帧的上限。请将所选格数减少至 {2} 格或以下。"
+  },
+  "첫 칸": {
+    "en": "First cell",
+    "ja": "最初のマス",
+    "zh": "第一格"
+  },
+  "마지막 칸": {
+    "en": "Last cell",
+    "ja": "最後のマス",
+    "zh": "最后一格"
+  },
+  "타이머": {
+    "en": "Timer",
+    "ja": "タイマー",
+    "zh": "计时器"
+  },
+  "설정": {
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置"
+  },
+  "몰입로그": {
+    "en": "Molliplog",
+    "ja": "Molliplog",
+    "zh": "Molliplog"
+  },
+  "외 {0}개": {
+    "en": "and {0} more",
+    "ja": "他{0}個",
+    "zh": "以及另外 {0} 个"
+  },
+  "항상 위 고정 풀기": {
+    "en": "Unpin from top",
+    "ja": "最前面固定を解除",
+    "zh": "取消置顶"
+  },
+  "항상 위에 고정": {
+    "en": "Always stick on top",
+    "ja": "常に上に固定",
+    "zh": "始终贴在上面"
+  },
+  "미니 모드": {
+    "en": "Mini mode",
+    "ja": "ミニモード",
+    "zh": "迷你模式"
+  },
+  "작은 창으로 (M)": {
+    "en": "To the small window (M)",
+    "ja": "小さなウィンドウで（M）",
+    "zh": "到小窗(M)"
+  },
+  "최소화": {
+    "en": "Minimize",
+    "ja": "最小化",
+    "zh": "最小化"
+  },
+  "닫기": {
+    "en": "Close",
+    "ja": "閉じる",
+    "zh": "关闭"
+  },
+  "메뉴": {
+    "en": "Menu",
+    "ja": "メニュー",
+    "zh": "菜单"
+  },
+  "기록 꺼짐": {
+    "en": "Recording off",
+    "ja": "記録オフ",
+    "zh": "记录已关闭"
+  },
+  "토마토": {
+    "en": "Tomato",
+    "ja": "トマト",
+    "zh": "番茄"
+  },
+  "산호": {
+    "en": "Coral",
+    "ja": "サンゴ",
+    "zh": "珊瑚"
+  },
+  "복숭아": {
+    "en": "Peach",
+    "ja": "桃",
+    "zh": "桃子"
+  },
+  "귤": {
+    "en": "Tangerine",
+    "ja": "みかん",
+    "zh": "橘子"
+  },
+  "레몬": {
+    "en": "Lemon",
+    "ja": "レモン",
+    "zh": "柠檬"
+  },
+  "연두": {
+    "en": "Lime",
+    "ja": "黄緑",
+    "zh": "浅绿"
+  },
+  "말차": {
+    "en": "Matcha",
+    "ja": "抹茶",
+    "zh": "抹茶"
+  },
+  "민트": {
+    "en": "Mint",
+    "ja": "ミント",
+    "zh": "薄荷色"
+  },
+  "청록": {
+    "en": "Teal",
+    "ja": "ターコイズ",
+    "zh": "青色"
+  },
+  "하늘": {
+    "en": "Sky",
+    "ja": "空",
+    "zh": "天空"
+  },
+  "소다": {
+    "en": "Soda",
+    "ja": "ソーダ",
+    "zh": "苏打"
+  },
+  "남색": {
+    "en": "Navy Blue",
+    "ja": "藍色",
+    "zh": "海军蓝"
+  },
+  "라벤더": {
+    "en": "Lavender",
+    "ja": "ラベンダー",
+    "zh": "薰衣草"
+  },
+  "보라": {
+    "en": "Purple",
+    "ja": "紫",
+    "zh": "紫色"
+  },
+  "자두": {
+    "en": "Plum",
+    "ja": "プラム",
+    "zh": "梅子"
+  },
+  "분홍": {
+    "en": "Pink",
+    "ja": "ピンク",
+    "zh": "粉色"
+  },
+  "딸기우유": {
+    "en": "Strawberry",
+    "ja": "いちごミルク",
+    "zh": "草莓牛奶"
+  },
+  "코코아": {
+    "en": "Cocoa",
+    "ja": "ココア",
+    "zh": "可可"
+  },
+  "모래": {
+    "en": "Sand",
+    "ja": "砂",
+    "zh": "沙子"
+  },
+  "먹구름": {
+    "en": "Storm",
+    "ja": "濃いグレー",
+    "zh": "深灰"
+  },
+  "추천 색": {
+    "en": "Recommended color",
+    "ja": "おすすめ色",
+    "zh": "推荐颜色"
+  },
+  "무지개에서 고르기": {
+    "en": "Choosing from the rainbow",
+    "ja": "虹から選ぶ",
+    "zh": "从彩虹中选择"
+  },
+  "색 코드": {
+    "en": "Color code",
+    "ja": "カラーコード",
+    "zh": "颜色代码"
+  },
+  "확인": {
+    "en": "OK",
+    "ja": "確認",
+    "zh": "确定"
+  },
+  "병합 자료를 처리하지 못했어요.": {
+    "en": "Failed to process merge data.",
+    "ja": "マージデータを処理できませんでした。",
+    "zh": "无法处理合并数据。"
+  },
+  "작업을 취소했어요. 업로드를 시작했다면 새 원본이 드라이브에 남을 수 있어요. 다시 상태를 확인해 주세요. 이 기기의 기록은 바꾸지 않았어요.": {
+    "en": "The operation was cancelled. If you start uploading, a new original may remain on your drive. Please check the status again. The records on this device have not been changed.",
+    "ja": "仕事をキャンセルしました。アップロードを開始した場合は、新しいソースがドライブに残ることができます。また状態を確認してください。この機器の記録は変わりませんでした。",
+    "zh": "操作被取消。如果您开始上传，新的原件可能会保留在您的驱动器上。请再次检查状态。该设备上的记录未被更改。"
+  },
+  "구글 드라이브에 연결하지 못했어요. 네트워크를 확인해 주세요.": {
+    "en": "Failed to connect to Google Drive. Please check your network.",
+    "ja": "Googleドライブに接続できませんでした。ネットワークを確認してください。",
+    "zh": "无法连接到 Google 云端硬盘。请检查您的网络。"
+  },
+  "구글 드라이브에 연결했어요.": {
+    "en": "Connected to Google Drive.",
+    "ja": "Googleドライブに接続しました。",
+    "zh": "连接到 Google 云端硬盘。"
+  },
+  "구글 드라이브 연결을 끊을까요?": {
+    "en": "Should I disconnect from Google Drive?",
+    "ja": "Googleドライブの接続を解除しますか？",
+    "zh": "我应该断开与 Google 云端硬盘的连接吗？"
+  },
+  "드라이브에 올린 백업은 그대로 남아요. 이 기기의 기록도 그대로예요.": {
+    "en": "Backups uploaded to the drive remain as is. The records of this device are also the same.",
+    "ja": "ドライブにアップロードしたバックアップはそのまま残ります。この機器の記録もそのままです。",
+    "zh": "上传到驱动器的备份保持原样。该设备的记录也相同。"
+  },
+  "연결 끊기": {
+    "en": "Disconnect",
+    "ja": "切断",
+    "zh": "断开连接"
+  },
+  "연결을 끊었어요.": {
+    "en": "I disconnected.",
+    "ja": "接続を切断しました。",
+    "zh": "我断开了连接。"
+  },
+  "변경 상태 확인 중": {
+    "en": "Checking change status",
+    "ja": "変更状況確認中",
+    "zh": "检查变更状态"
+  },
+  "변경 상태를 확인하지 못했어요": {
+    "en": "Could not confirm change status",
+    "ja": "変更ステータスを確認できませんでした",
+    "zh": "无法确认更改状态"
+  },
+  "확인된 변경까지 전송됨": {
+    "en": "Confirmed changes sent",
+    "ja": "確認された変更まで送信されました",
+    "zh": "已发送确认的更改"
+  },
+  "전송할 변경 있음": {
+    "en": "There are changes to send",
+    "ja": "送信する変更があります",
+    "zh": "有更改需要发送"
+  },
+  "구글 드라이브 동기화": {
+    "en": "Google Drive Sync",
+    "ja": "Google ドライブの同期",
+    "zh": "谷歌云端硬盘同步"
+  },
+  "마지막 업로드 확인 {0} · {1}": {
+    "en": "Confirm last upload {0} · {1}",
+    "ja": "最後のアップロードを確認{0}・{1}",
+    "zh": "确认上次上传 {0} · {1}"
+  },
+  "아직 동기화한 기록이 없어요": {
+    "en": "There are no synchronization records yet",
+    "ja": "まだ同期した履歴がありません",
+    "zh": "尚无同步记录"
+  },
+  "내 구글 드라이브에 프로젝트와 기록을 올리고 다른 기기의 기록과 합칩니다. 이 기기의 설정과 실행 중인 타이머는 유지됩니다.": {
+    "en": "Upload projects and records to my Google Drive and combine them with records from other devices. This device's settings and running timers will be retained.",
+    "ja": "私のGoogleドライブにプロジェクトと記録をアップロードし、他のデバイスの記録と統合します。本機の設定と実行中のタイマーは保持されます。",
+    "zh": "将项目和记录上传到我的 Google 云端硬盘，并将它们与其他设备中的记录合并。该设备的设置和正在运行的计时器将被保留。"
+  },
+  "휴대폰 앱의 구글 드라이브 연결은 아직 지원하지 않아요.": {
+    "en": "Connecting to Google Drive in the mobile phone app is not yet supported.",
+    "ja": "携帯アプリのGoogleドライブ接続はまだサポートされていません。",
+    "zh": "尚不支持在手机应用程序中连接到 Google Drive。"
+  },
+  "이 빌드에는 구글 연결 설정이 없어 로그인을 사용할 수 없어요.": {
+    "en": "Login is not available in this build as there is no Google connection setup.",
+    "ja": "このビルドにはGoogle接続設定がないため、ログインできません。",
+    "zh": "登录在此版本中不可用，因为没有 Google 连接设置。"
+  },
+  "{0} 지금은 백업 파일을 내보내 다른 기기에서 불러올 수 있어요.": {
+    "en": "{0} Now you can export the backup file and load it on another device.",
+    "ja": "{0}今はバックアップファイルをエクスポートして他のデバイスから読み込むことができます。",
+    "zh": "{0} 现在您可以导出备份文件并将其加载到另一台设备上。"
+  },
+  "백업 내보내기·불러오기 찾기": {
+    "en": "Find backup export/import",
+    "ja": "バックアップ入出力へ",
+    "zh": "查找备份导出/导入"
+  },
+  "구글 계정": {
+    "en": "Google account",
+    "ja": "Googleアカウント",
+    "zh": "谷歌帐户"
+  },
+  "드라이브의 앱 전용 공간에만 접근해요": {
+    "en": "Access only the app-only space on the drive",
+    "ja": "ドライブのアプリ専用スペースにのみアクセスします。",
+    "zh": "仅访问驱动器上的应用程序专用空间"
+  },
+  "드라이브 상태 확인": {
+    "en": "Check drive status",
+    "ja": "ドライブの状態を確認する",
+    "zh": "检查驱动器状态"
+  },
+  "읽지 못한 백업 {0}개가 있어요. 아래 원본과 복구할 정상 백업을 확인해 주세요.": {
+    "en": "There are {0} backups that have not been read. Please check the original and normal backup to restore below.",
+    "ja": "読めなかったバックアップ{0}個があります。以下のソースと復元する通常のバックアップを確認してください。",
+    "zh": "有 {0} 个备份尚未读取。请检查下面的原始备份和正常备份来恢复。"
+  },
+  "드라이브 기록 {0}개를 확인했어요.": {
+    "en": "Checked {0} drive records.",
+    "ja": "ドライブ履歴{0}個を確認しました。",
+    "zh": "检查了 {0} 条驱动器记录。"
+  },
+  "드라이브에 아직 백업이 없어요. 동기화하면 새로 만들어요.": {
+    "en": "There are no backups on the drive yet. When you sync, a new one is created.",
+    "ja": "ドライブにまだバックアップがありません。同期すると新しくなります。",
+    "zh": "驱动器上尚无备份。同步时，会创建一个新的。"
+  },
+  "병합할 기록을 확인하고 있어요…": {
+    "en": "Checking records to merge...",
+    "ja": "マージする記録を確認しています…",
+    "zh": "检查要合并的记录..."
+  },
+  "현재 {0}개 · 합친 기록 {1}개 · 서로 다른 항목 {2}개": {
+    "en": "{0} current · {1} combined records · {2} different items",
+    "ja": "現在{0}個、合計記録{1}個、異なる項目{2}個",
+    "zh": "{0} 当前 · {1} 合并记录 · {2} 不同项目"
+  },
+  "선택한 기록에 연결된 백업 항목 {0}개를 유지합니다.": {
+    "en": "Keep {0} backup items associated with the selected records.",
+    "ja": "選択した履歴に関連付けられているバックアップ項目{0}を保持します。",
+    "zh": "保留与所选记录关联的 {0} 个备份项目。"
+  },
+  "삭제 이력도 함께 반영해요. 동시에 수정·삭제한 항목은 내용을 보고 하나씩 선택해 주세요. 선택하지 않은 원격 버전은 기존 업로드 파일에 남아요.": {
+    "en": "Deletion history is also applied. For items edited or deleted concurrently, review the differences and choose one by one. Unselected remote versions remain in existing upload files.",
+    "ja": "削除履歴もあわせて反映します。同時に変更・削除された項目は内容を確認して1つずつ選んでください。選ばれなかったリモート版は既存のアップロードファイルに残ります。",
+    "zh": "删除记录也会一并同步。对于同时修改或删除的项目，请查看内容后逐项选择。未选择的远程版本会保留在原有上传文件中。"
+  },
+  "기록 합쳐 동기화": {
+    "en": "Combine records and sync",
+    "ja": "記録を合わせて同期",
+    "zh": "合并记录并同步"
+  },
+  "기록을 합쳐 동기화할까요?": {
+    "en": "Should I merge the records and sync them?",
+    "ja": "記録を合わせて同期しますか？",
+    "zh": "我应该合并记录并同步它们吗？"
+  },
+  "읽지 못한 원본 {0}개를 남겨 두고 선택한 정상 백업 {1}개만 합쳐 저장해요. 선택하지 않은 파일의 수정·삭제는 반영되지 않을 수 있어요.": {
+    "en": "Only {1} selected normal backups are combined and saved, leaving {0} unreadable originals. Edits and deletions of unselected files may not be reflected.",
+    "ja": "読み込めなかった元 {0} 個を残しておき、選択した通常のバックアップ {1} 個だけを合わせて保存します。選択していないファイルの修正・削除は反映されない場合があります。",
+    "zh": "仅合并并保存 {1} 个选定的正常备份，留下 {0} 个无法读取的原始备份。可能不会反映对未选定文件的编辑和删除。"
+  },
+  "표시된 기록을 합쳐 구글 드라이브와 이 기기에 저장해요.": {
+    "en": "Combine the displayed records and save them on Google Drive and this device.",
+    "ja": "表示された記録を合わせてGoogleドライブと本機に保存します。",
+    "zh": "合并显示的记录并将其保存在Google Drive和本设备上。"
+  },
+  "동기화": {
+    "en": "Sync",
+    "ja": "同期",
+    "zh": "同步"
+  },
+  "업로드를 보존했어요. 원격 상태를 다시 확인해 주세요.": {
+    "en": "The upload was preserved. Please check the remote status again.",
+    "ja": "アップロードを保存しました。リモート状態を再確認してください。",
+    "zh": "上传已保留。请再次检查远程状态。"
+  },
+  "기록을 동기화했어요": {
+    "en": "Synchronized records",
+    "ja": "履歴を同期しました",
+    "zh": "同步记录"
+  },
+  "선택한 정상 백업을 합쳐 저장했어요. 읽지 못했거나 선택하지 않은 원본은 그대로 남겨 두었어요.": {
+    "en": "The selected normal backups were combined and saved. I left the original text unread or unselected.",
+    "ja": "選択した通常のバックアップをまとめて保存しました。読んでいないか選択していない原稿はそのまま残しておきました。",
+    "zh": "合并并保存所选的正常备份。我没有阅读或未选择原文。"
+  },
+  "전송 중 추가된 원격 변경이나 읽지 못한 파일이 있어요. 아래 내용을 확인한 뒤 다시 동기화해 주세요.": {
+    "en": "There are remote changes or unreadable files added during transmission. Please check the information below and sync again.",
+    "ja": "転送中に追加されたリモート変更や読み込めなかったファイルがあります。以下の内容を確認してから再同期してください。",
+    "zh": "传输过程中存在远程更改或添加了不可读的文件。请检查以下信息并再次同步。"
+  },
+  "업로드한 파일을 다시 읽어 확인했어요. 전송 중 생긴 변경은 다음 동기화에 포함돼요.": {
+    "en": "I checked by re-reading the uploaded file. Any changes made during transfer will be included in the next synchronization.",
+    "ja": "アップロードしたファイルをもう一度読んで確認しました。転送中に発生した変更は、次の同期に含まれます。",
+    "zh": "我通过重新读取上传的文件进行了检查。传输期间所做的任何更改都将包含在下一次同步中。"
+  },
+  "드라이브에는 저장했지만 이 기기에 저장하지 못했어요. 저장 안내에서 다시 시도해 주세요.": {
+    "en": "It was saved to the drive, but could not be saved to this device. Please try again from the save instructions.",
+    "ja": "ドライブに保存しましたが、本機に保存できませんでした。保存ガイドでもう一度お試しください。",
+    "zh": "已保存至驱动器，但无法保存至该设备。请按照保存说明重试。"
+  },
+  "구글로 로그인": {
+    "en": "Log in with Google",
+    "ja": "Google でログイン",
+    "zh": "使用 Google 登录"
+  },
+  "열린 브라우저에서 구글 계정을 고르고 허용해 주세요. ": {
+    "en": "Select and allow your Google account in the open browser. ",
+    "ja": "開いたブラウザでGoogleアカウントを選択して許可してください。 ",
+    "zh": "请在打开的浏览器中选择并允许您的 Google 账号。 "
+  },
+  "그만 기다리기": {
+    "en": "Stop waiting",
+    "ja": "待機を中止",
+    "zh": "停止等待"
+  },
+  "몰입로그 전용 숨은 폴더에 업로드별 백업을 남겨요. 기존 파일을 덮어쓰거나 자동 삭제하지 않아요.": {
+    "en": "Leave a backup for each upload in a hidden folder dedicated to the Molliplog. It does not overwrite or automatically delete existing files.",
+    "ja": "Molliplog専用の隠しフォルダにアップロード別のバックアップを残します。既存のファイルを上書きしたり自動削除したりしません。",
+    "zh": "在专用于Molliplog的隐藏文件夹中为每次上传保留备份。它不会覆盖或自动删除现有文件。"
+  },
+  "드라이브 목록 확인 중 · 원본 {0}개 찾음": {
+    "en": "Checking Drive · {0} sources found",
+    "ja": "ドライブを確認中・{0}件を検出",
+    "zh": "正在检查云端硬盘 · 已找到{0}份源文件"
+  },
+  "백업 검사 {0} / {1}개 · 받은 본문 {2} MiB · 캐시 {3} MiB": {
+    "en": "Backup scans {0} / {1} · Body {2} MiB received · Cache {3} MiB",
+    "ja": "バックアップチェック {0} / {1}個 · 受信した本文 {2} MiB · キャッシュ {3} MiB",
+    "zh": "备份扫描 {0} / {1} · 收到正文 {2} MiB · 缓存 {3} MiB"
+  },
+  "검사를 통과한 백업을 비교하고 있어요…": {
+    "en": "Comparing backups that passed the inspection…",
+    "ja": "検査に合格したバックアップを比較しています…",
+    "zh": "比较通过检查的备份..."
+  },
+  "업로드할 백업을 검사하고 만들고 있어요…": {
+    "en": "Checking and creating a backup to upload...",
+    "ja": "アップロードするバックアップをスキャンして作成しています…",
+    "zh": "检查并创建备份以上传..."
+  },
+  "업로드 확인 {0} / {1} MiB": {
+    "en": "Confirm upload {0} / {1} MiB",
+    "ja": "アップロード確認{0}/{1}MiB",
+    "zh": "确认上传 {0} / {1} MiB"
+  },
+  "업로드한 원본을 다시 읽어 확인하고 있어요…": {
+    "en": "I am re-reading and checking the uploaded original…",
+    "ja": "アップロードしたオリジナルをもう一度読んで確認しています…",
+    "zh": "我正在重新阅读并检查上传的原文......"
+  },
+  "이 기기에 안전하게 저장하고 있어요…": {
+    "en": "It is stored safely on this device…",
+    "ja": "この機器に安全に保存しています…",
+    "zh": "它安全地存储在此设备上......"
+  },
+  "동기화 작업 취소": {
+    "en": "Cancel sync",
+    "ja": "同期を中止",
+    "zh": "取消同步"
+  },
+  "일": {
+    "en": "days",
+    "ja": "日",
+    "zh": "天"
+  },
+  "{0}년 ": {
+    "en": "{0} ",
+    "ja": "{0}年 ",
+    "zh": "{0} 年 "
+  },
+  "날짜 고르기": {
+    "en": "Choosing a date",
+    "ja": "日付を選ぶ",
+    "zh": "选择日期"
+  },
+  "{0} 달력": {
+    "en": "{0} calendar",
+    "ja": "{0}カレンダー",
+    "zh": "{0}日历"
+  },
+  "달력": {
+    "en": "Calendar",
+    "ja": "カレンダー",
+    "zh": "日历"
+  },
+  "이전 달": {
+    "en": "Previous month",
+    "ja": "前月",
+    "zh": "上个月"
+  },
+  "다음 달": {
+    "en": "Next month",
+    "ja": "来月",
+    "zh": "下个月"
+  },
+  " (오늘)": {
+    "en": " (Today)",
+    "ja": " (今日)",
+    "zh": " (今天)"
+  },
+  "오늘": {
+    "en": "Today",
+    "ja": "今日",
+    "zh": "今天"
+  },
+  "시간 고르기": {
+    "en": "Choosing time",
+    "ja": "時間を選ぶ",
+    "zh": "选择时间"
+  },
+  "{0} 시간 고르기": {
+    "en": "{0} Pick a Time",
+    "ja": "{0}時間を選ぶ",
+    "zh": "{0} 选择时间"
+  },
+  "시": {
+    "en": "Hour",
+    "ja": "時",
+    "zh": "时"
+  },
+  "분": {
+    "en": "min",
+    "ja": "分",
+    "zh": "分"
+  },
+  "날짜·시간·길이를 확인해 주세요": {
+    "en": "Please check the date, time, and length.",
+    "ja": "日付・時間・長さをご確認ください",
+    "zh": "请检查日期、时间和长度。"
+  },
+  "직접 입력한 작업": {
+    "en": "Manually entered actions",
+    "ja": "直接入力した操作",
+    "zh": "手动输入的操作"
+  },
+  "작업 길이를 다시 작성할까요?": {
+    "en": "Shall we rewrite the task length?",
+    "ja": "作業長を書き換えますか？",
+    "zh": "我们要重写任务长度吗？"
+  },
+  "실제 작업 구간을 하나로 합치고 랩과 집중 완료 표시를 초기화해요.": {
+    "en": "Combine actual work sections into one and reset lap and focus completion indicators.",
+    "ja": "実際の作業区間をひとつにまとめ、ラップと集中完了表示を初期化します。",
+    "zh": "将实际工作部分合并为一个，并重置圈数和专注完成指标。"
+  },
+  "길이 변경": {
+    "en": "Change length",
+    "ja": "長さ変更",
+    "zh": "改变长度"
+  },
+  "기록을 수정했어요": {
+    "en": "Edited the record",
+    "ja": "履歴を修正しました",
+    "zh": "编辑记录"
+  },
+  "기록을 추가했어요": {
+    "en": "Added records",
+    "ja": "履歴を追加しました",
+    "zh": "添加记录"
+  },
+  "기록 편집": {
+    "en": "Edit record",
+    "ja": "履歴編集",
+    "zh": "编辑记录"
+  },
+  "기록 직접 추가": {
+    "en": "Add records directly",
+    "ja": "履歴を直接追加",
+    "zh": "直接添加记录"
+  },
+  "한 일": {
+    "en": "Task",
+    "ja": "作業内容",
+    "zh": "任务内容"
+  },
+  "예: 고객사 통화": {
+    "en": "Example: Customer call",
+    "ja": "例：カスタマーコール",
+    "zh": "示例：客户致电"
+  },
+  "프로젝트": {
+    "en": "Project",
+    "ja": "プロジェクト",
+    "zh": "项目"
+  },
+  "날짜": {
+    "en": "Date",
+    "ja": "日付",
+    "zh": "日期"
+  },
+  "시작": {
+    "en": "Start",
+    "ja": "開始",
+    "zh": "开始"
+  },
+  "길이(분)": {
+    "en": "Length (minutes)",
+    "ja": "長さ（分）",
+    "zh": "长度（分钟）"
+  },
+  "날짜 · 시작 시간 · 길이를 다시 확인해 주세요": {
+    "en": "Please check the date, start time, and length again.",
+    "ja": "日付・開始時間・長さを再確認してください",
+    "zh": "请再次检查日期、开始时间和长度。"
+  },
+  "회고 메모": {
+    "en": "Retrospective memo",
+    "ja": "回顧ノート",
+    "zh": "回顾性备忘录"
+  },
+  "진행 내용이나 다음에 할 일을 적어 두세요": {
+    "en": "Write down your progress and what to do next",
+    "ja": "進捗状況や次のことを書き留めてください。",
+    "zh": "写下您的进度以及下一步该做什么"
+  },
+  "태그": {
+    "en": "tag",
+    "ja": "タグ",
+    "zh": "标签"
+  },
+  "#기획 #고객사 · 띄어쓰기로 구분": {
+    "en": "#Planning #Customer · Separated by spaces",
+    "ja": "#企画 #顧客会社・浮き書きで区分",
+    "zh": "#Planning #Customer · 用空格分隔"
+  },
+  "저장": {
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存"
+  },
+  "추가": {
+    "en": "Add",
+    "ja": "追加",
+    "zh": "添加"
+  },
+  "인사이트를 계산하지 못했어요.": {
+    "en": "Failed to calculate insight.",
+    "ja": "インサイトを計算できませんでした。",
+    "zh": "无法计算洞察力。"
+  },
+  "인사이트를 계산하고 있어요…": {
+    "en": "Calculating insights…",
+    "ja": "インサイトを計算しています…",
+    "zh": "计算见解..."
+  },
+  "나의 몰입 인사이트": {
+    "en": "My Immersion Insights",
+    "ja": "私の没入洞察",
+    "zh": "我的沉浸式见解"
+  },
+  "{0} · 선택 조건": {
+    "en": "{0} · Selection condition",
+    "ja": "{0}・選択条件",
+    "zh": "{0}·选择条件"
+  },
+  "전체 기록": {
+    "en": "Full record",
+    "ja": "全記録",
+    "zh": "完整记录"
+  },
+  "{0} · 날짜별 목표 이력 기준 · 현재 하루 목표 {1}": {
+    "en": "{0} · Based on goal history by date · Current daily goal {1}",
+    "ja": "{0}・日付別目標履歴基準・現在の日目標{1}",
+    "zh": "{0} · 基于按日期列出的目标历史 · 当前每日目标 {1}"
+  },
+  "목표 연속 달성": {
+    "en": "Continue achieving goals",
+    "ja": "目標連続達成",
+    "zh": "继续实现目标"
+  },
+  "최고 {0}일 · 누적 {1}일": {
+    "en": "Maximum {0} days · Cumulative {1} days",
+    "ja": "最高{0}日・累積{1}日",
+    "zh": "最多 {0} 天 · 累计 {1} 天"
+  },
+  "가장 많이 작업한 시간대": {
+    "en": "Time of day when most work was done",
+    "ja": "最も作業した時間帯",
+    "zh": "一天中完成大部分工作的时间"
+  },
+  "기록 없음": {
+    "en": "No record",
+    "ja": "記録なし",
+    "zh": "无记录"
+  },
+  "{0}–{1}시": {
+    "en": "{0}–{1} o’clock",
+    "ja": "{0} - {1}時",
+    "zh": "{0}–{1} 点"
+  },
+  "작업을 기록하면 알려드려요": {
+    "en": "Let me know when you log your work",
+    "ja": "仕事を記録したらお知らせします",
+    "zh": "当您记录您的工作时请告诉我"
+  },
+  "누적 {0}": {
+    "en": "Accumulated {0}",
+    "ja": "累積{0}",
+    "zh": "累计{0}"
+  },
+  "몰입 비율": {
+    "en": "Engagement ratio",
+    "ja": "没入率",
+    "zh": "参与率"
+  },
+  "세션 전체 기간 중 실제 작업 시간": {
+    "en": "Actual work time during the entire session",
+    "ja": "セッション全体の期間中の実際の作業時間",
+    "zh": "整个会话期间的实际工作时间"
+  },
+  " 작업 구간이 없는 과거 기록은 시간대와 날짜에 비례 배분한 추정치예요.": {
+    "en": " Legacy records without work segments are estimated proportionally by hour and date.",
+    "ja": " 作業区間がない過去の記録は、時間帯と日付に比例配分した推定値です。",
+    "zh": " 没有工作区间的历史记录会按时段和日期按比例估算。"
+  },
+  "오늘 목표를 채우기 전에는 어제까지의 연속 기록을 유지해요.{0}": {
+    "en": "Before reaching today’s goal, maintain the streak from yesterday.{0}",
+    "ja": "今日の目標を満たす前に、昨日までの連続記録を維持してください。{0}",
+    "zh": "在实现今天的目标之前，请保持昨天的连续记录。{0}"
+  },
+  "기록을 지웠어요": {
+    "en": "Record deleted.",
+    "ja": "記録を削除しました。",
+    "zh": "已删除记录。"
+  },
+  "되돌리기": {
+    "en": "Undo",
+    "ja": "元に戻す",
+    "zh": "撤销"
+  },
+  "쌓인 시간과 한 일을 한눈에": {
+    "en": "Your work and time at a glance",
+    "ja": "積み重ねられた時間と一日を一目で",
+    "zh": "累计时间和完成的工作一目了然"
+  },
+  " 기록 추가": {
+    "en": " Add record",
+    "ja": " 記録を追加",
+    "zh": " 添加记录"
+  },
+  "이전 기간 {0} · 차이 {1}{2}": {
+    "en": "Previous Period {0} · Difference {1}{2}",
+    "ja": "前の期間{0}・差{1}{2}",
+    "zh": "上一期间 {0} · 差异 {1}{2}"
+  },
+  "자세한 분석": {
+    "en": "Detailed analysis",
+    "ja": "詳細な分析",
+    "zh": "详细分析"
+  },
+  "날짜별 · 프로젝트별": {
+    "en": "By date and project",
+    "ja": "日付別・プロジェクト別",
+    "zh": "按日期和项目"
+  },
+  "활동 내역": {
+    "en": "Activity log",
+    "ja": "活動履歴",
+    "zh": "活动历史"
+  },
+  "보기 방식": {
+    "en": "View options",
+    "ja": "表示方法",
+    "zh": "显示方式"
+  },
+  "기록 보기 방식": {
+    "en": "How to view records",
+    "ja": "履歴を見る方法",
+    "zh": "如何查看记录"
+  },
+  "목록": {
+    "en": "List",
+    "ja": "リスト",
+    "zh": "列表"
+  },
+  "하루 타임라인": {
+    "en": "Daily Timeline",
+    "ja": "日のタイムライン",
+    "zh": "每日时间表"
+  },
+  "타임라인 날짜": {
+    "en": "Timeline Date",
+    "ja": "タイムライン日付",
+    "zh": "时间线日期"
+  },
+  "이 기간에는 조건에 맞는 기록이 없어요.": {
+    "en": "There are no records that meet the conditions during this period.",
+    "ja": "この期間には条件に合った記録がありません。",
+    "zh": "此期间没有符合条件的记录。"
+  },
+  "아직 기록이 없어요. 타이머로 첫 작업을 남겨 보세요.": {
+    "en": "There are no records yet. Leave your first task with a timer.",
+    "ja": "まだ記録がありません。タイマーで最初の作業を残してください。",
+    "zh": "还没有记录。给你的第一个任务留一个计时器。"
+  },
+  "전체 기록 보기": {
+    "en": "View full record",
+    "ja": "完全な履歴を見る",
+    "zh": "查看完整记录"
+  },
+  "오늘 · ": {
+    "en": "Today · ",
+    "ja": "今日 · ",
+    "zh": "今天 · "
+  },
+  "어제 · ": {
+    "en": "Yesterday · ",
+    "ja": "昨日 · ",
+    "zh": "昨天 · "
+  },
+  "{0} 기록 편집": {
+    "en": "Edit {0} record",
+    "ja": "{0}履歴を編集",
+    "zh": "编辑{0}记录"
+  },
+  " · 미확정": {
+    "en": " · Unconfirmed",
+    "ja": " · 未確定",
+    "zh": " · 未确认"
+  },
+  "전체 {0}": {
+    "en": "Total {0}",
+    "ja": "全体 {0}",
+    "zh": "总计 {0}"
+  },
+  "{0} 기록 지우기": {
+    "en": "Clear {0} history",
+    "ja": "{0}履歴を消去",
+    "zh": "清除{0}历史记录"
+  },
+  "시간은 어떻게 계산하나요?": {
+    "en": "How do you calculate time?",
+    "ja": "時間はどのように計算しますか？",
+    "zh": "你如何计算时间？"
+  },
+  "기록을 누르면 내용을 수정할 수 있어요. 종료 날짜로 묶으며 행과 묶음 합계는 선택 기간 내 시간이에요. 한 번에 50개씩 보여줘요. 미확정 작업은 타이머에서 수정할 수 있어요.": {
+    "en": "Click a record to edit it. Entries are grouped by end date, and row and group totals reflect time within the selected period. Up to 50 entries are shown per page. Unsaved sessions can be edited from the timer.",
+    "ja": "記録をクリックすると内容を編集できます。終了日ごとにまとめられ、行とグループの合計は選択期間内の時間です。1ページあたり50件ずつ表示されます。未確定の作業はタイマー画面で編集できます。",
+    "zh": "点击记录可编辑内容。记录按结束日期分组，每行和分组总计均为所选时间段内的时长，每页显示 50 条。未保存的计时可在计时器中编辑。"
+  },
+  "실제 구간이 없는 과거 기록은 기간에 비례해 시간을 계산해요.": {
+    "en": "For past records without actual sections, time is calculated in proportion to the period.",
+    "ja": "実際の区間がない過去の記録は、期間に比例して時間を計算します。",
+    "zh": "对于没有实际部分的过去记录，时间按期间比例计算。"
+  },
+  "미니 모드 설정": {
+    "en": "Mini mode settings",
+    "ja": "ミニモード設定",
+    "zh": "迷你模式设置"
+  },
+  "큰 창으로": {
+    "en": "Expand window",
+    "ja": "通常ウィンドウへ",
+    "zh": "切换大窗口"
+  },
+  "큰 창으로 (M)": {
+    "en": "Expand window (M)",
+    "ja": "通常ウィンドウへ (M)",
+    "zh": "切换大窗口 (M)"
+  },
+  "설정 닫기": {
+    "en": "Close settings",
+    "ja": "設定を閉じる",
+    "zh": "关闭设置"
+  },
+  "미니 모드 디자인": {
+    "en": "Mini mode design",
+    "ja": "ミニモードデザイン",
+    "zh": "迷你模式设计"
+  },
+  "휴식 · 기록 제외": {
+    "en": "Rest / Excluding records",
+    "ja": "休憩・記録を除く",
+    "zh": "休息/排除记录"
+  },
+  "기록 켜짐 · 아직 저장 전 ": {
+    "en": "Tracking on · Unsaved ",
+    "ja": "記録オン · 未保存 ",
+    "zh": "记录已开启 · 未保存 "
+  },
+  "기록 꺼짐 · 작업 통계에서 제외": {
+    "en": "Logging off · Excluded from work stats",
+    "ja": "記録オフ・作業統計から除外",
+    "zh": "未记录·不计入工作统计"
+  },
+  "현재 단계 건너뛰기": {
+    "en": "Skip current step",
+    "ja": "現在のステップをスキップ",
+    "zh": "跳过当前步骤"
+  },
+  "기록하지 않고 건너뛸까요?": {
+    "en": "Should I skip without recording?",
+    "ja": "記録せずにスキップしますか？",
+    "zh": "我应该跳过而不录制吗？"
+  },
+  "건너뛰기": {
+    "en": "Skip",
+    "ja": "スキップ",
+    "zh": "跳过"
+  },
+  "다음 단계": {
+    "en": "Next phase",
+    "ja": "次のフェーズ",
+    "zh": "下一阶段"
+  },
+  "다음 타이머": {
+    "en": "Next Timer",
+    "ja": "次のタイマー",
+    "zh": "下一个计时器"
+  },
+  "작업 통계에 포함되지 않아요": {
+    "en": "Excluded from work statistics",
+    "ja": "作業統計に含まれません",
+    "zh": "不计入工作统计"
+  },
+  "일시정지": {
+    "en": "Pause",
+    "ja": "一時停止",
+    "zh": "暂停"
+  },
+  "타임 인증 캡처": {
+    "en": "Time proof capture",
+    "ja": "タイム記録キャプチャ",
+    "zh": "专注打卡截图"
+  },
+  "시간과 캐릭터를 PNG로 저장": {
+    "en": "Save timer & character as PNG",
+    "ja": "時間とキャラをPNG保存",
+    "zh": "将时间与角色保存为PNG"
+  },
+  "저장됨": {
+    "en": "Saved",
+    "ja": "保存済",
+    "zh": "已保存"
+  },
+  "캡처": {
+    "en": "Capture",
+    "ja": "撮影",
+    "zh": "截图"
+  },
+  "원하는 모양을 골라 보세요. 선택한 배경과 캐릭터가 미리보기에도 함께 나와요.": {
+    "en": "Choose the layout you want. Your selected background and character appear in the preview too.",
+    "ja": "好みのデザインを選んでみてください。選んだ背景とキャラクターもプレビューに反映されます。",
+    "zh": "选择喜欢的样式，当前选中的背景和角色也会一并显示在预览中。"
+  },
+  "미니 창 크기": {
+    "en": "Mini window size",
+    "ja": "ミニウィンドウサイズ",
+    "zh": "迷你窗口尺寸"
+  },
+  "작게": {
+    "en": "Small",
+    "ja": "小さく",
+    "zh": "小号"
+  },
+  "보통": {
+    "en": "Medium",
+    "ja": "標準",
+    "zh": "中等"
+  },
+  "크게": {
+    "en": "Large",
+    "ja": "大",
+    "zh": "大号"
+  },
+  "아주 크게": {
+    "en": "Extra large",
+    "ja": "特大",
+    "zh": "超大"
+  },
+  "미니 모드에서는 슬림 바·가로 카드의 오른쪽 손잡이를 좌우로, 캐릭터 카드의 오른쪽 아래 모서리를 드래그해도 조절돼요. 비율은 유지되고 화면보다 커지지는 않아요.": {
+    "en": "In mini mode, drag the right handle of a bar or wide card, or the bottom right corner of a character card. It keeps its proportions and stays within the screen.",
+    "ja": "ミニモードでは、バーや横型カードの右端、キャラクターカードの右下をドラッグして調整できます。縦横比は維持され、画面内に収まります。",
+    "zh": "在迷你模式下，可拖动细条或横向卡片右侧的手柄，或角色卡片的右下角来调整大小。比例保持不变，且不会超出屏幕。"
+  },
+  "미니 창 크기 조절": {
+    "en": "Mini window size adjustment",
+    "ja": "ミニウィンドウのサイズ変更",
+    "zh": "迷你窗口大小调整"
+  },
+  "좌우로 드래그해서 비율을 유지하며 크기 조절 (50~200%)": {
+    "en": "Drag left and right to adjust size while maintaining ratio (50~200%)",
+    "ja": "左右にドラッグして比率を維持し、サイズ調整（50〜200％）",
+    "zh": "左右拖动调整大小，同时保持比例（50~200%）"
+  },
+  "드래그해서 크기 조절 (50~200%)": {
+    "en": "Drag to adjust size (50~200%)",
+    "ja": "ドラッグしてサイズを調整する（50〜200％）",
+    "zh": "拖动调整大小（50~200%）"
+  },
+  "정지하고 기록에 저장": {
+    "en": "Stop and save to history",
+    "ja": "停止して記録に保存",
+    "zh": "停止并保存到历史记录"
+  },
+  "정지": {
+    "en": "Stop",
+    "ja": "停止",
+    "zh": "停止"
+  },
+  "작업 시간을 저장했어요": {
+    "en": "Work time saved",
+    "ja": "作業時間を保存しました",
+    "zh": "已保存工作时间"
+  },
+  "타이머를 중지했어요": {
+    "en": "I stopped the timer",
+    "ja": "タイマーを停止しました",
+    "zh": "我停止了计时器。"
+  },
+  "{0} 줄이기": {
+    "en": "Reduce {0}",
+    "ja": "{0}を減らす",
+    "zh": "减少{0}"
+  },
+  "{0} 늘리기": {
+    "en": "Increase {0}",
+    "ja": "{0}を増やす",
+    "zh": "增加{0}"
+  },
+  "핵심 수치": {
+    "en": "Key figures",
+    "ja": "キー数値",
+    "zh": "关键数字"
+  },
+  "기간 차트": {
+    "en": "Period chart",
+    "ja": "期間チャート",
+    "zh": "周期图"
+  },
+  "프로젝트·도구별": {
+    "en": "By project/tool",
+    "ja": "プロジェクト・ツール別",
+    "zh": "按项目/工具"
+  },
+  "인사이트": {
+    "en": "Insight",
+    "ja": "インサイト",
+    "zh": "洞察力"
+  },
+  "직접 만든 캐릭터 사용": {
+    "en": "Use a character you created yourself",
+    "ja": "自分で作ったキャラクターを使う",
+    "zh": "使用您自己创建的角色"
+  },
+  "표시할 정보 선택": {
+    "en": "Select information to display",
+    "ja": "表示する情報を選択",
+    "zh": "选择要显示的信息"
+  },
+  "프로그램 목록을 읽지 못했어요. 다시 불러오거나 실행 파일 이름을 입력해 주세요.": {
+    "en": "Failed to read program list. Please reload or enter the executable file name.",
+    "ja": "プログラムのリストを読むことができませんでした。再度インポートするか、実行可能ファイル名を入力してください。",
+    "zh": "读取程序列表失败。请重新加载或输入可执行文件名。"
+  },
+  "프로그램 제한 없음": {
+    "en": "No program restrictions",
+    "ja": "プログラム制限なし",
+    "zh": "无节目限制"
+  },
+  "이 프로그램 해제": {
+    "en": "Disable this program",
+    "ja": "このプログラムを解除",
+    "zh": "禁用该程序"
+  },
+  "추가할 프로그램 선택": {
+    "en": "Select program to add",
+    "ja": "追加するプログラムを選択",
+    "zh": "选择要添加的程序"
+  },
+  "{0} · 저장된 프로그램": {
+    "en": "{0} · Saved program",
+    "ja": "{0}・保存プログラム",
+    "zh": "{0}·已保存的程序"
+  },
+  "활성 프로그램에서만 측정": {
+    "en": "Measure only in active program",
+    "ja": "アクティブプログラムでのみ測定",
+    "zh": "仅在活动程序中测量"
+  },
+  "측정할 프로그램": {
+    "en": "Program to measure",
+    "ja": "測定するプログラム",
+    "zh": "测量程序"
+  },
+  "측정할 프로그램 {0}": {
+    "en": "Program to measure {0}",
+    "ja": "測定するプログラム{0}",
+    "zh": "测量 {0} 的程序"
+  },
+  "이미 등록된 프로그램이에요.": {
+    "en": "This program has already been registered.",
+    "ja": "すでに登録されているプログラムです。",
+    "zh": "该程序已被注册。"
+  },
+  "{0} 제거": {
+    "en": "Remove {0}",
+    "ja": "{0}を削除",
+    "zh": "删除 {0}"
+  },
+  "프로그램 추가 취소": {
+    "en": "Cancel adding program",
+    "ja": "プログラムの追加キャンセル",
+    "zh": "取消添加节目"
+  },
+  "프로그램 제거": {
+    "en": "Remove program",
+    "ja": "プログラムを外す",
+    "zh": "移除程序"
+  },
+  "추가 취소": {
+    "en": "Add Cancel",
+    "ja": "追加キャンセル",
+    "zh": "添加 取消"
+  },
+  "프로그램 추가": {
+    "en": "Add program",
+    "ja": "プログラムを追加",
+    "zh": "添加程序"
+  },
+  "불러오는 중…": {
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中..."
+  },
+  "실행 중인 프로그램 새로고침": {
+    "en": "Refresh running program",
+    "ja": "実行中のプログラムの更新",
+    "zh": "刷新运行程序"
+  },
+  "Code.exe처럼 실행 파일 이름을 입력해 주세요.": {
+    "en": "Please enter the executable file name, such as Code.exe.",
+    "ja": "Code.exeのように実行可能ファイル名を入力してください。",
+    "zh": "请输入可执行文件名，例如Code.exe。"
+  },
+  "실행 파일 이름 직접 입력": {
+    "en": "Enter executable file name directly",
+    "ja": "実行ファイル名を直接入力",
+    "zh": "直接输入可执行文件名"
+  },
+  "예: Code.exe": {
+    "en": "Example: Code.exe",
+    "ja": "例: Code.exe",
+    "zh": "示例：Code.exe"
+  },
+  "프로그램 변경은 즉시 저장돼요. 같은 프로그램의 모든 창에 적용되며, 목록에 없으면 프로그램을 실행한 뒤 새로고침해 주세요.": {
+    "en": "Program changes are saved immediately. It applies to all windows of the same program, and if it is not listed, run the program and then refresh.",
+    "ja": "プログラムの変更はすぐに保存されます。同じプログラムのすべてのウィンドウに適用され、リストにない場合はプログラムを実行してから更新してください。",
+    "zh": "程序更改立即保存。适用于同一程序的所有窗口，如果没有列出，则运行该程序，然后刷新。"
+  },
+  "{0} {1}개": {
+    "en": "{0} {1}",
+    "ja": "{0} {1}",
+    "zh": "{0} {1}"
+  },
+  "정말 함께 지울까요?": {
+    "en": "Should we really erase it together?",
+    "ja": "本当に一緒にクリアしますか？",
+    "zh": "我们真的应该一起抹掉吗？"
+  },
+  "{0}가 사라지고 되돌릴 수 없어요.": {
+    "en": "{0} is gone and cannot be returned.",
+    "ja": "{0}が消えて元に戻せません。",
+    "zh": "{0} 已消失且无法归还。"
+  },
+  "모두 지우기": {
+    "en": "Clear all",
+    "ja": "すべてクリア",
+    "zh": "全部清除"
+  },
+  "'{0}' 프로젝트를 지웠어요": {
+    "en": "Project ‘{0}’ was deleted.",
+    "ja": "'{0}'プロジェクトをクリアしました",
+    "zh": "项目“{0}”已删除。"
+  },
+  "'{0}'의 내용을 '{1}'(으)로 옮겼어요": {
+    "en": "The contents of ‘{0}’ were moved to ‘{1}’",
+    "ja": "'{0}'の内容を '{1}'に移動しました",
+    "zh": "“{0}”的内容已移至“{1}”"
+  },
+  "'{0}' 프로젝트 지우기": {
+    "en": "Delete project ‘{0}’",
+    "ja": "'{0}'プロジェクトをクリア",
+    "zh": "删除项目“{0}”"
+  },
+  "이 프로젝트에 {0}가 있어요.": {
+    "en": "There is {0} in this project.",
+    "ja": "このプロジェクトに{0}があります。",
+    "zh": "该项目中有{0}。"
+  },
+  "이 프로젝트에 딸린 기록이 없어요.": {
+    "en": "There are no records attached to this project.",
+    "ja": "このプロジェクトに付いた記録はありません。",
+    "zh": "该项目没有附加任何记录。"
+  },
+  "딸린 내용은": {
+    "en": "The accompanying contents are",
+    "ja": "付いた内容は",
+    "zh": "随附内容为"
+  },
+  "다른 프로젝트로 옮기기": {
+    "en": "Moving to another project",
+    "ja": "別のプロジェクトに移動する",
+    "zh": "转移到另一个项目"
+  },
+  "함께 지우기": {
+    "en": "Clear together",
+    "ja": "一緒にクリア",
+    "zh": "一起清除"
+  },
+  "옮길 프로젝트": {
+    "en": "Project to move",
+    "ja": "移動するプロジェクト",
+    "zh": "要搬迁的项目"
+  },
+  "진행 중인 타이머 시간도 저장하지 않고 지워요.": {
+    "en": "The ongoing timer time is also deleted without being saved.",
+    "ja": "進行中のタイマー時間も保存せずに消去します。",
+    "zh": "正在进行的计时器时间也被删除而不保存。"
+  },
+  "프로젝트 설정을 저장하지 않고 닫을까요?": {
+    "en": "Should I close the project without saving its settings?",
+    "ja": "プロジェクト設定を保存せずに閉じますか？",
+    "zh": "我应该关闭项目而不保存其设置吗？"
+  },
+  "이름과 타이머 설정의 변경 내용은 저장되지 않아요. 이미 적용한 프로그램 선택은 유지돼요.": {
+    "en": "Changes to name and timer settings are not saved. Program selections already applied will be maintained.",
+    "ja": "名前とタイマー設定の変更は保存されません。すでに適用したプログラムの選択は維持されます。",
+    "zh": "不保存对名称和计时器设置的更改。已应用的计划选择将被保留。"
+  },
+  "저장하지 않고 닫기": {
+    "en": "Close without saving",
+    "ja": "保存せずに閉じる",
+    "zh": "关闭而不保存"
+  },
+  "프로젝트 설정을 저장했어요": {
+    "en": "Project settings saved",
+    "ja": "プロジェクト設定を保存しました",
+    "zh": "已保存项目设置"
+  },
+  "{0} 프로젝트 설정": {
+    "en": "{0} Project Settings",
+    "ja": "{0}プロジェクトの設定",
+    "zh": "{0} 项目设置"
+  },
+  "프로젝트 이름": {
+    "en": "Project name",
+    "ja": "プロジェクト名",
+    "zh": "项目名称"
+  },
+  "측정 방식": {
+    "en": "Measurement method",
+    "ja": "測定方式",
+    "zh": "测量方法"
+  },
+  "타이머 시간(분)": {
+    "en": "Timer time (minutes)",
+    "ja": "タイマー時間（分）",
+    "zh": "计时器时间（分钟）"
+  },
+  "집중(분)": {
+    "en": "Focus (min)",
+    "ja": "集中（分）",
+    "zh": "专注（分）"
+  },
+  "짧은 휴식(분)": {
+    "en": "Short rest (minutes)",
+    "ja": "短い休憩（分）",
+    "zh": "短暂休息（分钟）"
+  },
+  "긴 휴식(분)": {
+    "en": "Long rest (minutes)",
+    "ja": "長い休憩（分）",
+    "zh": "长时间休息（分钟）"
+  },
+  "작업 횟수(회)": {
+    "en": "Number of operations (times)",
+    "ja": "作業回数（回）",
+    "zh": "操作次数（次）"
+  },
+  "집중 1번이 작업 1회예요. 설정한 작업 횟수를 채우면 긴 휴식으로 넘어가요.": {
+    "en": "One time of concentration is one time of work. Once the set number of tasks is met, you will proceed to a long rest.",
+    "ja": "集中1回が作業1回です。設定した作業回数を埋めると長い休憩に進みます。",
+    "zh": "一次专注就是一次工作。一旦完成设定的任务数量，您将进入长时间的休息。"
+  },
+  "휴식 자동 시작": {
+    "en": "Auto-start rest",
+    "ja": "休憩自動起動",
+    "zh": "自动启动休息"
+  },
+  "집중 자동 시작": {
+    "en": "Focus Autostart",
+    "ja": "集中自動起動",
+    "zh": "专注自动启动"
+  },
+  "초과 집중 · 휴식할 때까지 계속 측정": {
+    "en": "Over-concentration · Continue measuring until resting",
+    "ja": "過剰集中・休憩まで継続測定",
+    "zh": "注意力过度 · 继续测量直至休息"
+  },
+  "측정한 시간을 기록 화면에 남기기": {
+    "en": "Leave the measured time on the record screen",
+    "ja": "測定した時間を記録画面に残す",
+    "zh": "将测量的时间保留在记录屏幕上"
+  },
+  "끄면 이 프로젝트 타이머는 시간을 재기만 하고 기록과 통계에는 넣지 않아요.": {
+    "en": "When turned off, this project timer only measures time and does not add it to history or statistics.",
+    "ja": "オフにすると、このプロジェクトタイマーは時間を回復し、記録と統計には入れません。",
+    "zh": "关闭时，该项目计时器仅测量时间，不会将其添加到历史记录或统计数据中。"
+  },
+  "방식·타이머 길이 변경 시 현재 기록을 저장하고 정지합니다. 집중·휴식 시간 변경은 다음 단계부터 적용됩니다.": {
+    "en": "Changing the mode or timer length saves the current record and stops the timer. Changes to focus and break durations apply from the next phase.",
+    "ja": "方式・タイマー長を変更すると現在の記録を保存して停止します。集中・休憩時間の変更は次のフェーズから適用されます。",
+    "zh": "更改模式或计时长度时会保存当前记录并停止。专注与休息时长的更改将从下一阶段生效。"
+  },
+  "입력이 없으면 자동 정지": {
+    "en": "Auto stop if no input",
+    "ja": "入力がない場合は自動停止",
+    "zh": "无输入自动停止"
+  },
+  "마우스·키보드 입력이 설정한 시간 동안 없으면 측정을 멈춰요. 다시 입력하면 자동으로 이어가요. 수동 일시정지와 뽀모도로 휴식에는 적용하지 않아요.": {
+    "en": "If there is no mouse/keyboard input for the set time, measurement stops. If you re-enter it, it will continue automatically. It does not apply to manual pause and Pomodoro rest.",
+    "ja": "マウス・キーボード入力が設定した時間内にないと測定を停止します。再入力すると自動的に続行します。手動一時停止とポモドーロ休憩には適用しません。",
+    "zh": "如果在设定时间内没有鼠标/键盘输入，则测量停止。如果您重新输入，它将自动继续。不适用于手动暂停和番茄休息。"
+  },
+  "무입력 자동 정지": {
+    "en": "Idle auto-pause",
+    "ja": "無操作で自動一時停止",
+    "zh": "无操作自动暂停"
+  },
+  "입력 없이 대기할 시간(초)": {
+    "en": "Number of seconds to wait without input",
+    "ja": "入力なしで待機する時間（秒）",
+    "zh": "无输入等待的秒数"
+  },
+  "1초 단위로 설정해요. 대기 시간이 지난 시점부터 시간을 더하지 않아요.": {
+    "en": "Set in 1 second increments. Time is not added from the point where the waiting time has passed.",
+    "ja": "1秒単位で設定します。待ち時間が過ぎた時点から時間を足しません。",
+    "zh": "以 1 秒增量设置。时间不会从等待时间过去的点开始添加。"
+  },
+  "Windows 앱에서 사용할 수 있어요. 이 환경에서 측정하려면 무입력 자동 정지를 꺼 주세요.": {
+    "en": "Available in the Windows app. Turn off Idle auto-pause to track time in this environment.",
+    "ja": "Windowsアプリで利用できます。この環境で計測するには、無操作で自動一時停止をオフにしてください。",
+    "zh": "仅支持 Windows 应用。若要在此环境下计时，请关闭无操作自动暂停。"
+  },
+  "초기화": {
+    "en": "Reset",
+    "ja": "リセット",
+    "zh": "重置"
+  },
+  "시간 버리기": {
+    "en": "Discard time",
+    "ja": "時間を破棄",
+    "zh": "丢弃时间"
+  },
+  "미확정 시간을 버릴까요?": {
+    "en": "Should we discard unconfirmed time?",
+    "ja": "未確定時間を捨てますか？",
+    "zh": "我们应该丢弃未经确认的时间吗？"
+  },
+  "현재 측정 시간을 기록하지 않고 초기화합니다.": {
+    "en": "Reset without recording the current measurement time.",
+    "ja": "現在の測定時間を記録せずに初期化します。",
+    "zh": "重置，不记录当前测量时间。"
+  },
+  "미확정 시간을 버렸어요": {
+    "en": "I threw away an undetermined amount of time",
+    "ja": "未確定時間を捨てました。",
+    "zh": "我浪费了不确定的时间"
+  },
+  "이번 주": {
+    "en": "Week",
+    "ja": "今週",
+    "zh": "本周"
+  },
+  "이번 달": {
+    "en": "Month",
+    "ja": "今月",
+    "zh": "本月"
+  },
+  "전체": {
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部"
+  },
+  "기간": {
+    "en": "Period",
+    "ja": "期間",
+    "zh": "期间"
+  },
+  "이전 기간": {
+    "en": "Previous period",
+    "ja": "前の期間",
+    "zh": "上期"
+  },
+  "현재 기간으로 돌아가기": {
+    "en": "Return to current period",
+    "ja": "現在の期間に戻る",
+    "zh": "返回当前期间"
+  },
+  "다음 기간": {
+    "en": "Next period",
+    "ja": "次の期間",
+    "zh": "下一期"
+  },
+  "검색: {0}": {
+    "en": "Search for: {0}",
+    "ja": "検索：{0}",
+    "zh": "搜索：{0}"
+  },
+  "도구": {
+    "en": "Tools",
+    "ja": "ツール",
+    "zh": "工具"
+  },
+  "시작 날짜 기준": {
+    "en": "Based on start date",
+    "ja": "開始日時",
+    "zh": "基于开始日期"
+  },
+  "미확정 작업 포함": {
+    "en": "Includes unconfirmed tasks",
+    "ja": "未確定作業を含む",
+    "zh": "包括未确认的任务"
+  },
+  "이전 기간 비교": {
+    "en": "Comparison of previous periods",
+    "ja": "前の期間の比較",
+    "zh": "前期比较"
+  },
+  "기록 찾기": {
+    "en": "Find records",
+    "ja": "履歴を探す",
+    "zh": "查找记录"
+  },
+  "검색 초기화": {
+    "en": "Reset search",
+    "ja": "検索の初期化",
+    "zh": "重置搜索"
+  },
+  "적용 중: {0}": {
+    "en": "Active: {0}",
+    "ja": "適用中：{0}",
+    "zh": "当前使用：{0}"
+  },
+  "검색": {
+    "en": "Search",
+    "ja": "検索",
+    "zh": "搜索"
+  },
+  "작업 이름·메모·태그 검색": {
+    "en": "Search for task name/memo/tag",
+    "ja": "ジョブ名・メモ・タグ検索",
+    "zh": "搜索任务名称/备忘录/标签"
+  },
+  "작업 이름이나 메모로 찾기": {
+    "en": "Find by task name or note",
+    "ja": "ジョブ名またはメモで検索",
+    "zh": "按任务名称或注释查找"
+  },
+  "조회 시작일": {
+    "en": "Search start date",
+    "ja": "検索開始日",
+    "zh": "搜索开始日期"
+  },
+  "조회 종료일": {
+    "en": "Inquiry end date",
+    "ja": "検索終了日",
+    "zh": "查询结束日期"
+  },
+  "세부 조건": {
+    "en": "Detailed conditions",
+    "ja": "詳細条件",
+    "zh": "详细条件"
+  },
+  "기간 더 선택": {
+    "en": "Select more time periods",
+    "ja": "期間をさらに選択",
+    "zh": "选择更多时间段"
+  },
+  "올해": {
+    "en": "This year",
+    "ja": "今年",
+    "zh": "今年"
+  },
+  "직접 지정": {
+    "en": "Directly specified",
+    "ja": "直接指定",
+    "zh": "直接指定"
+  },
+  "날짜 기준": {
+    "en": "Based on date",
+    "ja": "日付基準",
+    "zh": "基于日期"
+  },
+  "실제 작업 구간 기준": {
+    "en": "Based on actual work section",
+    "ja": "実際の作業区間基準",
+    "zh": "根据实际工作部分"
+  },
+  " 미확정 작업 포함": {
+    "en": " Include unconfirmed work",
+    "ja": " 未確定の作業を含む",
+    "zh": " 包含未确认的工作"
+  },
+  " 이전 기간 비교": {
+    "en": " Compare previous period",
+    "ja": " 前の期間と比較",
+    "zh": " 对比上一周期"
+  },
+  "요약·목록·내보내기에 같은 조건을 적용해요. 동시에 측정한 기록은 각각 합산해요. 날짜는 현재 기기 시간대({0}) 기준이에요.": {
+    "en": "The same conditions apply to summary, list, and export. Records measured simultaneously are added together. The date is based on the current device time zone ({0}).",
+    "ja": "要約・リスト・エクスポートに同じ条件を適用します。同時に測定した記録はそれぞれ合計します。日付は現在のデバイスタイムゾーン（{0}）の基準です。",
+    "zh": "相同的条件适用于摘要、列表和导出。同时测量的记录被添加到一起。该日期基于当前设备时区 ({0})。"
+  },
+  "종료일은 시작일 이후로 골라 주세요.": {
+    "en": "Please select an end date after the start date.",
+    "ja": "終了日は開始日以降に選んでください。",
+    "zh": "请选择开始日期之后的结束日期。"
+  },
+  " {0}개": {
+    "en": " {0}",
+    "ja": " {0}件",
+    "zh": " {0} 项"
+  },
+  " 전체": {
+    "en": " All",
+    "ja": " すべて",
+    "zh": " 全部"
+  },
+  "{0} 필터": {
+    "en": "{0} filter",
+    "ja": "{0} フィルタ",
+    "zh": "{0}过滤器"
+  },
+  "{0} 목록 검색": {
+    "en": "{0} list search",
+    "ja": "{0}リストを検索",
+    "zh": "{0}列表搜索"
+  },
+  "선택할 항목이 없어요.": {
+    "en": "There are no items to select.",
+    "ja": "選択する項目がありません。",
+    "zh": "没有可供选择的项目。"
+  },
+  "1부터 {0}까지의 페이지를 입력해 주세요.": {
+    "en": "Please enter pages from 1 to {0}.",
+    "ja": "1から{0}までのページを入力してください。",
+    "zh": "请输入第 1 至 {0} 页。"
+  },
+  "기록 페이지": {
+    "en": "History page",
+    "ja": "履歴ページ",
+    "zh": "历史页面"
+  },
+  "이전 기록": {
+    "en": "Previous record",
+    "ja": "前の履歴",
+    "zh": "先前记录"
+  },
+  "다음 기록": {
+    "en": "Next record",
+    "ja": "次の記録",
+    "zh": "下一条记录"
+  },
+  "페이지 이동": {
+    "en": "Move page",
+    "ja": "ページ移動",
+    "zh": "移动页面"
+  },
+  "이동할 기록 페이지": {
+    "en": "History page to move",
+    "ja": "移動する履歴ページ",
+    "zh": "历史页面移动"
+  },
+  "이동": {
+    "en": "Move",
+    "ja": "移動",
+    "zh": "移动"
+  },
+  "기록 요약": {
+    "en": "Record Summary",
+    "ja": "履歴のまとめ",
+    "zh": "记录摘要"
+  },
+  "기록한 시간": {
+    "en": "Recorded time",
+    "ja": "記録した時間",
+    "zh": "记录时间"
+  },
+  "기록 {0}개": {
+    "en": "{0} records",
+    "ja": "履歴{0}",
+    "zh": "{0} 条记录"
+  },
+  "0분": {
+    "en": "0 min",
+    "ja": "0分",
+    "zh": "0分钟"
+  },
+  "가장 많이 한 프로젝트 ": {
+    "en": "Top project ",
+    "ja": "最も多いプロジェクト ",
+    "zh": "用时最多的项目 "
+  },
+  "요일별 기록": {
+    "en": "Records by day of the week",
+    "ja": "曜日別記録",
+    "zh": "按星期几记录"
+  },
+  "{0} · {1} · 기록 보기": {
+    "en": "{0} · {1} · View history",
+    "ja": "{0} · {1} · 履歴を見る",
+    "zh": "{0} · {1} · 查看历史记录"
+  },
+  "읽지 못한 드라이브 백업 검토": {
+    "en": "Review unread drive backup",
+    "ja": "読み込めなかったドライブのバックアップを確認する",
+    "zh": "查看未读驱动器备份"
+  },
+  "일부 백업을 읽지 못했어요": {
+    "en": "Failed to read some backups",
+    "ja": "一部のバックアップを読み込めませんでした",
+    "zh": "无法读取某些备份"
+  },
+  "이 원본에는 다른 백업에 없는 수정·삭제가 있을 수 있어요. 자동으로 제외해 합치지 않아요. 아래에서 검사를 통과한 백업을 직접 선택하면 선택한 자료만 합쳐요. 이 기기에 반영하기 전 현재 자료를 별도로 백업해요.": {
+    "en": "This original may contain modifications or deletions that are not found in other backups. It is not automatically excluded and combined. If you directly select a backup that has passed the inspection below, only the selected data will be merged. Back up the current data separately before applying it to this device.",
+    "ja": "このオリジナルには他のバックアップにない修正・削除があるかもしれません。自動的に除外して合わせません。以下でスキャンに合格したバックアップを直接選択した場合は、選択したデータのみを合わせます。このデバイスに反映する前に、現在のデータを別々にバックアップしてください。",
+    "zh": "此原始文件可能包含其他备份中未发现的修改或删除。它不会自动排除和合并。如果直接选择通过下面检查的备份，则只会合并所选的数据。在将当前数据应用到该设备之前，请单独备份当前数据。"
+  },
+  " · 파일 ": {
+    "en": " · File ",
+    "ja": " · ファイル ",
+    "zh": " · 文件 "
+  },
+  " · 버전 ": {
+    "en": " · Version ",
+    "ja": " · バージョン ",
+    "zh": " · 版本 "
+  },
+  "이전 오류 원본": {
+    "en": "Previous error source",
+    "ja": "古いエラーソース",
+    "zh": "先前的错误源"
+  },
+  "{0} / {1}쪽": {
+    "en": "Page {0} / {1}",
+    "ja": "{0}/{1}ページ",
+    "zh": "第 {0} 页 / {1} 页"
+  },
+  "다음 오류 원본": {
+    "en": "Next error source",
+    "ja": "次のエラーソース",
+    "zh": "下一个错误源"
+  },
+  "읽지 못한 파일과 선택하지 않은 정상 파일은 드라이브에 그대로 남아요. 복구 후에도 다음 확인에서 다시 안내해요.": {
+    "en": "Unreadable files and unselected normal files remain in the drive. Even after recovery, you will be notified again at the next confirmation.",
+    "ja": "読み取れなかったファイルと選択していない通常のファイルはドライブに残ります。復旧後も次の確認で再度ご案内します。",
+    "zh": "驱动器中保留有无法读取的文件和未选择的正常文件。即使恢复后，您也会在下次确认时再次收到通知。"
+  },
+  "정상 백업 {0}개 모두 선택": {
+    "en": "Select all {0} healthy backups",
+    "ja": "通常のバックアップ{0}個すべてを選択",
+    "zh": "选择所有 {0} 个正常备份"
+  },
+  "{0} · 기록 {1}개 · 파일 {2}": {
+    "en": "{0} · {1} records · File {2}",
+    "ja": "{0} · 記録{1}件 · ファイル {2}",
+    "zh": "{0} · {1} 条记录 · 文件 {2}"
+  },
+  "이전 정상 백업": {
+    "en": "Previous normal backup",
+    "ja": "以前の通常のバックアップ",
+    "zh": "之前的正常备份"
+  },
+  "{0} / {1}쪽 · 한 번에 50개": {
+    "en": "Page {0} / {1} · 50 per page",
+    "ja": "{0} / {1}ページ · 1回あたり50件",
+    "zh": "第 {0} / {1} 页 · 每次 50 条"
+  },
+  "다음 정상 백업": {
+    "en": "Next normal backup",
+    "ja": "次の通常のバックアップ",
+    "zh": "下次正常备份"
+  },
+  "정상 백업 {0}개 중 {1}개 선택": {
+    "en": "Select {1} out of {0} healthy backups",
+    "ja": "通常のバックアップ{0}個から{1}個を選択",
+    "zh": "从 {0} 个正常备份中选择 {1} 个"
+  },
+  "검사를 통과한 원격 백업이 없어요. 직접 저장해 둔 백업 파일을 불러와 주세요.": {
+    "en": "No remote backups passed the check. Please load the backup file you saved.",
+    "ja": "スキャンに合格したリモートバックアップはありません。直接保存しておいたバックアップファイルを呼び出してください。",
+    "zh": "没有远程备份通过检查。请加载您保存的备份文件。"
+  },
+  "기록 CSV 저장": {
+    "en": "Save records CSV",
+    "ja": "履歴CSVを保存",
+    "zh": "保存记录CSV"
+  },
+  "CSV 형식 더 보기": {
+    "en": "More CSV formats",
+    "ja": "CSV形式をもっと見る",
+    "zh": "更多CSV格式"
+  },
+  "엑셀에서 열 수 있는 CSV 파일로 저장해요.": {
+    "en": "Save as a CSV file that can be opened in Excel.",
+    "ja": "Excelで開くことができるCSVファイルとして保存します。",
+    "zh": "另存为可在 Excel 中打开的 CSV 文件。"
+  },
+  "작업 구간 CSV": {
+    "en": "Work section CSV",
+    "ja": "作業区間CSV",
+    "zh": "工作部分 CSV"
+  },
+  "집계 CSV": {
+    "en": "Aggregated CSV",
+    "ja": "集計CSV",
+    "zh": "聚合 CSV"
+  },
+  "CSV를 만들고 있어요…": {
+    "en": "I’m creating a CSV…",
+    "ja": "CSVを作っています…",
+    "zh": "我正在创建 CSV..."
+  },
+  "내보내기 취소": {
+    "en": "Cancel export",
+    "ja": "エクスポートのキャンセル",
+    "zh": "取消导出"
+  },
+  "{0} 삭제": {
+    "en": "Delete {0}",
+    "ja": "{0}を削除",
+    "zh": "删除{0}"
+  },
+  "모양": {
+    "en": "Appearance",
+    "ja": "外観",
+    "zh": "外观"
+  },
+  "실행": {
+    "en": "Startup",
+    "ja": "起動",
+    "zh": "启动"
+  },
+  "배경": {
+    "en": "Background",
+    "ja": "背景",
+    "zh": "背景"
+  },
+  "사운드": {
+    "en": "Sound",
+    "ja": "サウンド",
+    "zh": "声音"
+  },
+  "목표 · 알림": {
+    "en": "Goals & alerts",
+    "ja": "目標・通知",
+    "zh": "目标与通知"
+  },
+  "화면 표시": {
+    "en": "Display",
+    "ja": "表示項目",
+    "zh": "显示"
+  },
+  "백업 · 초기화": {
+    "en": "Backup & reset",
+    "ja": "バックアップ",
+    "zh": "备份与重置"
+  },
+  "설정 바로가기": {
+    "en": "Settings navigation",
+    "ja": "設定ナビゲーション",
+    "zh": "设置导航"
+  },
+  "설정 항목 이동": {
+    "en": "Jump to section",
+    "ja": "設定項目へ移動",
+    "zh": "跳转到设置项"
+  },
+  "설정 항목": {
+    "en": "Setting items",
+    "ja": "設定項目",
+    "zh": "设定项目"
+  },
+  "밝기": {
+    "en": "Theme",
+    "ja": "表示モード",
+    "zh": "主题"
+  },
+  "전체 글자색": {
+    "en": "Entire font color",
+    "ja": "全体の文字色",
+    "zh": "整个字体颜色"
+  },
+  "테마 색": {
+    "en": "Accent color",
+    "ja": "テーマカラー",
+    "zh": "主题色"
+  },
+  "시작 모드": {
+    "en": "Startup mode",
+    "ja": "起動モード",
+    "zh": "启动模式"
+  },
+  "배경 이미지": {
+    "en": "Background image",
+    "ja": "背景画像",
+    "zh": "背景图像"
+  },
+  "캐릭터 선택": {
+    "en": "Character selection",
+    "ja": "キャラクター選択",
+    "zh": "角色选择"
+  },
+  "사운드팩 선택": {
+    "en": "Select sound pack",
+    "ja": "サウンドパックの選択",
+    "zh": "选择声音包"
+  },
+  "저장 폴더": {
+    "en": "Save folder",
+    "ja": "保存フォルダ",
+    "zh": "保存文件夹"
+  },
+  "프로젝트 목록": {
+    "en": "Project list",
+    "ja": "プロジェクト一覧",
+    "zh": "项目清单"
+  },
+  "하루 목표": {
+    "en": "Daily goal",
+    "ja": "一日の目標",
+    "zh": "每日目标"
+  },
+  "소리": {
+    "en": "Sound",
+    "ja": "音",
+    "zh": "声音"
+  },
+  "백업 내보내기": {
+    "en": "Export backup",
+    "ja": "バックアップのエクスポート",
+    "zh": "导出备份"
+  },
+  "백업 가져오기": {
+    "en": "Import backup",
+    "ja": "バックアップのインポート",
+    "zh": "导入备份"
+  },
+  "구글 드라이브": {
+    "en": "Google Drive",
+    "ja": "Google ドライブ",
+    "zh": "谷歌云端硬盘"
+  },
+  "시스템": {
+    "en": "System",
+    "ja": "システム",
+    "zh": "系统"
+  },
+  "백업 파일로 바꿀까요?": {
+    "en": "Should I change it to a backup file?",
+    "ja": "バックアップファイルに置き換えますか？",
+    "zh": "我应该将其更改为备份文件吗？"
+  },
+  "지금 있는 타이머 · 기록 · 설정을 파일 내용으로 바꿔요. 현재 내용을 보관하려면 먼저 백업 내보내기를 해 주세요.": {
+    "en": "Change the current timer, record, and settings to the file contents. If you want to keep the current contents, please export a backup first.",
+    "ja": "今あるタイマー・記録・設定をファイル内容に変更します。現在の内容をアーカイブするには、まずバックアップをエクスポートしてください。",
+    "zh": "将当前计时器、记录和设置更改为文件内容。如果您想保留当前内容，请先导出备份。"
+  },
+  "불러오기": {
+    "en": "Load",
+    "ja": "読み込み",
+    "zh": "导入"
+  },
+  "백업을 불러왔어요": {
+    "en": "I loaded a backup.",
+    "ja": "バックアップを呼び出しました。",
+    "zh": "我加载了备份。"
+  },
+  "백업 파일을 읽지 못했어요": {
+    "en": "Failed to read backup file",
+    "ja": "バックアップファイルを読み込めませんでした",
+    "zh": "读取备份文件失败"
+  },
+  "새 프로젝트": {
+    "en": "New project",
+    "ja": "新規プロジェクト",
+    "zh": "新项目"
+  },
+  "밝기에 맞춰 글자색을 자동으로 바꿨어요": {
+    "en": "The font color was automatically changed according to the brightness.",
+    "ja": "明るさに合わせて文字色を自動的に変えました",
+    "zh": "字体颜色根据亮度自动改变。"
+  },
+  "테마 색 · 몰리 색도 같이 바뀌어요": {
+    "en": "Accent color · Molly changes too",
+    "ja": "テーマカラー・モリーの色も変わります",
+    "zh": "主题色 · Molly 的颜色也会改变"
+  },
+  "테마 색 직접 고르기": {
+    "en": "Choose your own theme color",
+    "ja": "テーマカラーを直接選ぶ",
+    "zh": "选择你自己的主题颜色"
+  },
+  "직접 선택": {
+    "en": "Custom",
+    "ja": "カスタム",
+    "zh": "自定义"
+  },
+  "일반 모드": {
+    "en": "Normal",
+    "ja": "通常モード",
+    "zh": "普通模式"
+  },
+  "앱을 다시 실행하면 선택한 모드로 시작해요. 미니 모드는 아래에서 고른 디자인을 사용해요.": {
+    "en": "When you run the app again, it starts in the selected mode. The mini mode uses the design chosen below.",
+    "ja": "アプリをもう一度実行すると、選択したモードで起動します。ミニモードは下から選んだデザインを使用します。",
+    "zh": "当您再次运行该应用程序时，它将以所选模式启动。迷你模式使用下面选择的设计。"
+  },
+  "끝날 때 소리": {
+    "en": "Sound at the end",
+    "ja": "終了時の音",
+    "zh": "声音结束"
+  },
+  "완료 알림음": {
+    "en": "Completion sound",
+    "ja": "完了通知音",
+    "zh": "完成声音"
+  },
+  "완료 알림음 재생": {
+    "en": "Play completion sound",
+    "ja": "完了通知音を再生",
+    "zh": "播放完成声音"
+  },
+  "집중 배경 소리": {
+    "en": "Focus ambient sound",
+    "ja": "集中時の環境音",
+    "zh": "专注环境音"
+  },
+  "끄기": {
+    "en": "Off",
+    "ja": "オフ",
+    "zh": "关闭"
+  },
+  "빗소리": {
+    "en": "Rain sound",
+    "ja": "雨音",
+    "zh": "雨声"
+  },
+  "핑크노이즈": {
+    "en": "Pink Noise",
+    "ja": "ピンクノイズ",
+    "zh": "粉红噪音"
+  },
+  "장작불": {
+    "en": "Wood fire",
+    "ja": "薪火",
+    "zh": "木火"
+  },
+  "배경 소리 크기": {
+    "en": "Ambient sound volume",
+    "ja": "環境音の音量",
+    "zh": "环境音量"
+  },
+  "배경 소리는 집중 타이머가 실행 중일 때만 재생돼요.": {
+    "en": "Background sounds only play when the focus timer is running.",
+    "ja": "背景音は集中タイマーが実行中のときだけ再生されます。",
+    "zh": "背景声音仅在专注计时器运行时播放。"
+  },
+  "프로젝트 추가": {
+    "en": "Add project",
+    "ja": "プロジェクトを追加",
+    "zh": "添加项目"
+  },
+  "단축키": {
+    "en": "Shortcut keys",
+    "ja": "ショートカット",
+    "zh": "快捷键"
+  },
+  "지금 타이머 시작 · 일시정지": {
+    "en": "Start Timer Now / Pause",
+    "ja": "今タイマー開始・一時停止",
+    "zh": "立即启动计时器/暂停"
+  },
+  "스톱워치 랩": {
+    "en": "Stopwatch lap",
+    "ja": "ストップウォッチ ラップ",
+    "zh": "秒表计次"
+  },
+  "시간": {
+    "en": "h",
+    "ja": "時間",
+    "zh": "小时"
+  },
+  "시스템 알림 권한": {
+    "en": "System notification permission",
+    "ja": "システム通知権限",
+    "zh": "系统通知权限"
+  },
+  "허용하기": {
+    "en": "Allow",
+    "ja": "許可",
+    "zh": "允许"
+  },
+  "시스템 알림을 켰어요": {
+    "en": "I turned on system notifications",
+    "ja": "システム通知をオンにしました",
+    "zh": "我打开了系统通知"
+  },
+  "알림이 허용되지 않았어요": {
+    "en": "Notifications were not allowed",
+    "ja": "通知が許可されていません",
+    "zh": "不允许通知"
+  },
+  "이 환경에서는 시스템 알림을 사용할 수 없어요": {
+    "en": "System notifications are not available in this environment",
+    "ja": "この環境ではシステム通知が利用できません",
+    "zh": "系统通知在此环境中不可用"
+  },
+  "허용됨": {
+    "en": "Allowed",
+    "ja": "許可",
+    "zh": "允许"
+  },
+  "차단됨": {
+    "en": "Blocked",
+    "ja": "ブロック",
+    "zh": "被阻止"
+  },
+  "Windows 설정 → 시스템 → 알림에서 몰입로그 알림을 켜 주세요.": {
+    "en": "Turn on Molliplog notifications in Windows Settings → System → Notifications.",
+    "ja": "Windows設定→システム→通知でMolliplog通知をオンにしてください。",
+    "zh": "在 Windows 设置 → 系统 → 通知中打开Molliplog通知。"
+  },
+  "브라우저 주소창의 사이트 정보 → 사이트 설정 → 알림에서 허용으로 바꿔 주세요.": {
+    "en": "In the browser address bar, change site information → site settings → notifications to allow.",
+    "ja": "ブラウザアドレスウィンドウのサイト情報→サイト設定→通知で許可に変更してください。",
+    "zh": "在浏览器地址栏中，更改站点信息→站点设置→通知以允许。"
+  },
+  "{0}{1}이 화면으로 돌아오면 권한을 다시 확인해요.": {
+    "en": "When {0}{1} returns to the screen, check the permissions again.",
+    "ja": "{0} {1}が画面に戻ったら、権限をもう一度確認してください。",
+    "zh": "当 {0}{1} 返回屏幕时，再次检查权限。"
+  },
+  "타이머가 끝나면 시스템 알림": {
+    "en": "System notification when timer ends",
+    "ja": "タイマーが終了するとシステム通知",
+    "zh": "计时器结束时系统通知"
+  },
+  "닫을 때 트레이로 보내기": {
+    "en": "Send to tray when closed",
+    "ja": "閉じたときにトレイに送る",
+    "zh": "关闭时发送到托盘"
+  },
+  "전역 단축키": {
+    "en": "Global shortcut keys",
+    "ja": "グローバルショートカット",
+    "zh": "全局快捷键"
+  },
+  "Ctrl+Alt+Space 시작·정지 · Ctrl+Alt+M 미니 모드": {
+    "en": "Ctrl+Alt+Space Start/Stop Ctrl+Alt+M Mini Mode",
+    "ja": "Ctrl+Alt+Space スタート・ストップ・Ctrl+Alt+M ミニモード",
+    "zh": "Ctrl+Alt+空格 开始/停止 Ctrl+Alt+M 迷你模式"
+  },
+  "수동 백업": {
+    "en": "Manual backup",
+    "ja": "手動バックアップ",
+    "zh": "手动备份"
+  },
+  "현재 기록과 설정을 파일로 저장하고, 저장한 파일을 불러올 수 있어요. CSV는 표 프로그램에서 볼 기록 목록이에요.": {
+    "en": "You can save the current records and settings as a file, and load the saved file. CSV is a list of records to view in a table program.",
+    "ja": "現在の履歴と設定をファイルに保存し、保存したファイルを読み込むことができます。 CSVはテーブルプログラムで見た履歴リストです。",
+    "zh": "您可以将当前记录和设置保存为文件，并加载保存的文件。 CSV 是要在表格程序中查看的记录列表。"
+  },
+  "백업 불러오기": {
+    "en": "Load backup",
+    "ja": "バックアップの読み込み",
+    "zh": "加载备份"
+  },
+  "CSV 내보내기": {
+    "en": "CSV export",
+    "ja": "CSVのエクスポート",
+    "zh": "CSV 导出"
+  },
+  "백업 파일을 만들고 있어요…": {
+    "en": "Creating a backup file…",
+    "ja": "バックアップファイルを作成しています…",
+    "zh": "创建备份文件..."
+  },
+  "백업 내보내기 취소": {
+    "en": "Cancel export",
+    "ja": "書き出し中止",
+    "zh": "取消导出"
+  },
+  "백업 파일을 확인하고 있어요…": {
+    "en": "Checking the backup file…",
+    "ja": "バックアップファイルを確認しています…",
+    "zh": "正在检查备份文件..."
+  },
+  "백업 읽기 취소": {
+    "en": "Cancel import",
+    "ja": "読み込み中止",
+    "zh": "取消读取"
+  },
+  "기록 백업 파일": {
+    "en": "Historical backup file",
+    "ja": "履歴バックアップファイル",
+    "zh": "历史备份文件"
+  },
+  "타이머 · 기록 · 프로젝트 · 설정을 처음 상태로 돌려요. 되돌릴 수 없으니 먼저 백업해 주세요.": {
+    "en": "Return timer, record, project, and settings to their initial state. Please make a backup first as it cannot be reversed.",
+    "ja": "タイマー・記録・プロジェクト・設定を初めて状態に戻します。元に戻せませんので、まずバックアップしてください。",
+    "zh": "将计时器、记录、项目和设置返回到其初始状态。请先进行备份，因为备份无法恢复。"
+  },
+  "기록 · 설정 초기화": {
+    "en": "Reset records/settings",
+    "ja": "記録・設定初期化",
+    "zh": "重置记录/设置"
+  },
+  "기록과 설정을 초기화할까요?": {
+    "en": "Would you like to reset history and settings?",
+    "ja": "記録と設定を初期化しますか？",
+    "zh": "您想重置历史记录和设置吗？"
+  },
+  "타이머 · 기록 · 프로젝트 · 설정을 처음 상태로 돌립니다. 필요한 자료는 먼저 백업해 주세요. 캐릭터와 구글 드라이브 사본은 그대로 남습니다.": {
+    "en": "Returns timer, record, project, and settings to their initial state. Please back up any necessary data first. Your character and Google Drive copy will remain.",
+    "ja": "タイマー・記録・プロジェクト・設定を最初の状態にします。必要な資料は先にバックアップしてください。キャラクターとGoogleドライブのコピーはそのまま残ります。",
+    "zh": "将计时器、记录、项目和设置返回到其初始状态。请先备份所有必要的数据。您的角色和 Google 云端硬盘副本将保留。"
+  },
+  "초기화하기": {
+    "en": "Reset",
+    "ja": "初期化",
+    "zh": "重置"
+  },
+  "처음 상태로 돌렸어요": {
+    "en": "I returned it to its original state.",
+    "ja": "最初の状態にしました。",
+    "zh": "我把它恢复到原来的状态。"
+  },
+  "프로젝트·도구별 비율": {
+    "en": "Ratio by project/tool",
+    "ja": "プロジェクト・ツール別比率",
+    "zh": "按项目/工具划分的比率"
+  },
+  "자세한 분석에 보일 항목": {
+    "en": "Items to show in detailed analysis",
+    "ja": "詳細な分析に見える項目",
+    "zh": "详细分析中显示的项目"
+  },
+  "기록 화면의 '자세한 분석'을 열었을 때 보여요.": {
+    "en": "This appears when you open ‘Detailed Analysis’ on the history screen.",
+    "ja": "記録画面の「詳細分析」を開いたときに見えます。",
+    "zh": "当您在历史屏幕上打开“详细分析”时，会出现此信息。"
+  },
+  "끄면 캐릭터 설정에서 만든 캐릭터를 화면에 쓰지 않아요.": {
+    "en": "When off, custom characters from character settings are not shown on screen.",
+    "ja": "オフにすると、キャラクター設定で作ったキャラクターを画面に使いません。",
+    "zh": "关闭后，不会在界面中使用角色设置中创建的角色。"
+  },
+  "윈도우 시작 시 자동 실행": {
+    "en": "Launch at Windows startup",
+    "ja": "Windows起動時に自動実行",
+    "zh": "Windows启动时自动运行"
+  },
+  "{0} 색": {
+    "en": "{0} color",
+    "ja": "{0}色",
+    "zh": "{0}颜色"
+  },
+  "색 바꾸기": {
+    "en": "Change color",
+    "ja": "色を変える",
+    "zh": "改变颜色"
+  },
+  "{0} 프로젝트 이름 {1}": {
+    "en": "{0} project name {1}",
+    "ja": "{0}プロジェクト名{1}",
+    "zh": "{0}项目名称{1}"
+  },
+  "측정 방식 · 프로그램 설정": {
+    "en": "Measurement method/program settings",
+    "ja": "測定方式・プログラム設定",
+    "zh": "测量方法/程序设置"
+  },
+  "{0}초": {
+    "en": "{0} s",
+    "ja": "{0}秒",
+    "zh": "{0}秒"
+  },
+  "기본 소리": {
+    "en": "Basic sounds",
+    "ja": "基本音",
+    "zh": "基本声音"
+  },
+  "사운드팩": {
+    "en": "Sound pack",
+    "ja": "サウンドパック",
+    "zh": "声音包"
+  },
+  "원하는 소리를 모아 사운드팩을 만들고, 재생할 순간과 구간을 골라 주세요. 일반·미니 모드에 함께 적용돼요.": {
+    "en": "Create a sound pack by collecting the sounds you want, and select the moment and section to play. Applies to both normal and mini modes.",
+    "ja": "好きな音を集めてサウンドパックを作り、再生する瞬間と区間を選んでください。一般・ミニモードに一緒に適用されます。",
+    "zh": "通过收集您想要的声音来创建声音包，并选择要播放的时刻和部分。适用于正常模式和迷你模式。"
+  },
+  "사운드를 불러오는 중이에요…": {
+    "en": "Loading sound...",
+    "ja": "サウンドを呼んでいます…",
+    "zh": "正在加载声音..."
+  },
+  "사운드팩 재생": {
+    "en": "Play sound pack",
+    "ja": "サウンドパックの再生",
+    "zh": "播放声音包"
+  },
+  "사운드팩 음량": {
+    "en": "Sound pack volume",
+    "ja": "サウンドパックの音量",
+    "zh": "声音包音量"
+  },
+  "사용할 사운드팩": {
+    "en": "Sound pack to use",
+    "ja": "使用するサウンドパック",
+    "zh": "要使用的声音包"
+  },
+  "기본 알림음": {
+    "en": "Default notification sound",
+    "ja": "デフォルトの通知音",
+    "zh": "默认通知声音"
+  },
+  "{0}개 소리 · {1}개 상황 연결": {
+    "en": "Connect {0} sounds · {1} situations",
+    "ja": "{0}個の音・{1}個の状況をリンク",
+    "zh": "连接 {0} 种声音 · {1} 种情况"
+  },
+  "사운드팩 편집": {
+    "en": "Edit sound pack",
+    "ja": "サウンドパックの編集",
+    "zh": "编辑声音包"
+  },
+  "사운드팩 내보내기": {
+    "en": "Export sound pack",
+    "ja": "サウンドパックのエクスポート",
+    "zh": "导出声音包"
+  },
+  "사운드팩 삭제": {
+    "en": "Delete sound pack",
+    "ja": "サウンドパックを削除",
+    "zh": "删除声音包"
+  },
+  "'{0}' 사운드팩을 지울까요?": {
+    "en": "Should I delete the '{0}' sound pack?",
+    "ja": "'{0}'サウンドパックを消去しますか？",
+    "zh": "我应该删除“{0}”声音包吗？"
+  },
+  "이 기기에 저장한 소리와 재생 연결이 지워지고 기본 알림음으로 돌아가요.": {
+    "en": "Sounds and playback connections saved on this device will be erased and the default notification sound will return.",
+    "ja": "本機に保存した音と再生接続が消去され、デフォルトの通知音に戻ります。",
+    "zh": "此设备上保存的声音和播放连接将被删除，并且将返回默认通知声音。"
+  },
+  "새 사운드팩 만들기": {
+    "en": "Create sound pack",
+    "ja": "新しいサウンドパック作成",
+    "zh": "创建声音包"
+  },
+  "새 사운드팩": {
+    "en": "New sound pack",
+    "ja": "新しいサウンドパック",
+    "zh": "新声音包"
+  },
+  "사운드팩 가져오기": {
+    "en": "Import sound pack",
+    "ja": "サウンドパックのインポート",
+    "zh": "导入声音包"
+  },
+  "사운드팩 파일": {
+    "en": "Sound pack file",
+    "ja": "サウンドパックファイル",
+    "zh": "声音包文件"
+  },
+  "사운드팩의 소리를 확인하고 있어요…": {
+    "en": "Checking the sound of the sound pack…",
+    "ja": "サウンドパックの音を確認しています…",
+    "zh": "检查声音包的声音..."
+  },
+  "완료 소리는 ‘끝날 때 소리’ 설정도 따라요. 집중 중 반복 소리를 연결하면 기존 집중 배경 소리 대신 재생해요.": {
+    "en": "The completion sound also follows the ‘End sound’ setting. If you connect a repeat sound while concentrating, it will be played instead of the existing concentration background sound.",
+    "ja": "完了音は「終わる時の音」の設定も従います。集中中に繰り返し音をつなぐと、既存の集中背景音の代わりに再生します。",
+    "zh": "完成声音也遵循“结束声音”设置。如果您在集中注意力时连接重复声音，则会播放该重复声音，而不是现有的集中背景声音。"
+  },
+  "사운드팩은 이 기기에 보관하며 기록 백업·동기화에는 포함되지 않아요. 다른 기기로 옮길 때는 사운드팩을 내보내 주세요.": {
+    "en": "Sound packs are stored on this device and are not included in record backup/synchronization. When transferring to another device, please export the sound pack.",
+    "ja": "サウンドパックはこの機器に保管し、記録バックアップ・同期化には含まれません。他の機器に移動するときは、サウンドパックをエクスポートしてください。",
+    "zh": "声音包存储在此设备上，不包含在记录备份/同步中。转移到其他设备时，请导出声音包。"
+  },
+  "사운드 다시 불러오기": {
+    "en": "Reload sound",
+    "ja": "サウンドを再ロードする",
+    "zh": "重新加载声音"
+  },
+  "팩 하나에는 소리 30개까지 넣을 수 있어요.": {
+    "en": "One pack can contain up to 30 sounds.",
+    "ja": "パック一つには音30個まで収納できますよ。",
+    "zh": "一包最多可包含 30 个声音。"
+  },
+  "사운드 전체 크기는 60MB 이하여야 해요.": {
+    "en": "The total sound size must be less than 60MB.",
+    "ja": "サウンド全体のサイズは60MB以下でなければなりません。",
+    "zh": "声音总大小必须小于 60MB。"
+  },
+  "소리를 재생하지 못했어요. 재생 구간과 오디오 장치를 확인해 주세요.": {
+    "en": "The sound could not be played. Please check the playback section and audio device.",
+    "ja": "音を再生できませんでした。再生区間とオーディオ機器を確認してください。",
+    "zh": "无法播放声音。请检查播放部分和音频设备。"
+  },
+  "변경 내용을 저장하지 않고 닫을까요?": {
+    "en": "Should I close without saving changes?",
+    "ja": "変更を保存せずに閉じますか？",
+    "zh": "我应该关闭而不保存更改吗？"
+  },
+  "편집 중인 소리와 연결은 저장되지 않아요.": {
+    "en": "Sounds and connections being edited are not saved.",
+    "ja": "編集中の音と接続は保存されません。",
+    "zh": "不保存正在编辑的声音和连接。"
+  },
+  "사운드팩 이름": {
+    "en": "Sound pack name",
+    "ja": "サウンドパック名",
+    "zh": "声音包名称"
+  },
+  "1. 소리 넣기": {
+    "en": "1. Adding sound",
+    "ja": "1. 音を入れる",
+    "zh": "1.添加声音"
+  },
+  "MP3 · WAV · OGG · M4A · FLAC · WEBM. 소리 하나당 10MB·5분, 팩 하나당 30개까지 넣을 수 있어요.": {
+    "en": "MP3 · WAV · OGG · M4A · FLAC · WEBM. Each sound can be 10MB/5 minutes, and each pack can contain up to 30 sounds.",
+    "ja": "MP3・WAV・OGG・M4A・FLAC・WEBM。音ひとつあたり10MB・5分、パックひとつあたり30個まで入れることができますよ。",
+    "zh": "MP3·WAV·OGG·M4A·FLAC·WEBM。每个声音可为 10MB/5 分钟，每个包最多可包含 30 个声音。"
+  },
+  "소리 파일 추가": {
+    "en": "Add sound file",
+    "ja": "サウンドファイルを追加",
+    "zh": "添加声音文件"
+  },
+  "소리 파일": {
+    "en": "Sound file",
+    "ja": "サウンドファイル",
+    "zh": "声音文件"
+  },
+  "사운드를 처리하고 있어요…": {
+    "en": "Processing the sound…",
+    "ja": "サウンドを処理しています…",
+    "zh": "处理声音..."
+  },
+  "미리듣기": {
+    "en": "Preview",
+    "ja": "プレビューを聞く",
+    "zh": "预览"
+  },
+  "{0} 미리듣기": {
+    "en": "{0} Preview",
+    "ja": "{0}プレビュー",
+    "zh": "{0} 预览"
+  },
+  "제거": {
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "移除"
+  },
+  "{0} 소리 제거": {
+    "en": "{0} Remove sound",
+    "ja": "{0} サウンドを削除",
+    "zh": "{0} 删除声音"
+  },
+  "2. 재생할 순간 연결": {
+    "en": "2. Instant connection to play",
+    "ja": "2. 再生する瞬間接続",
+    "zh": "2.即时连接即可玩"
+  },
+  "같은 소리를 여러 순간에 연결해도 돼요. 시작·끝 위치는 초 단위로 정하고, 미리듣기로 확인하세요.": {
+    "en": "You can connect the same sound at multiple moments. Set the start and end positions in seconds and check by previewing.",
+    "ja": "同じ音をいろいろな瞬間につなげてもいいです。開始・終了位置は秒単位で決め、あらかじめ聞くことで確認してください。",
+    "zh": "您可以在多个时刻连接相同的声音。在几秒钟内设置开始和结束位置并通过预览进行检查。"
+  },
+  "재생 안 함": {
+    "en": "Do not play",
+    "ja": "再生しない",
+    "zh": "不播放"
+  },
+  "시작(초)": {
+    "en": "Start (seconds)",
+    "ja": "開始（秒）",
+    "zh": "开始（秒）"
+  },
+  "{0} 시작(초)": {
+    "en": "{0} Start (seconds)",
+    "ja": "{0}開始（秒）",
+    "zh": "{0} 开始（秒）"
+  },
+  "끝(초)": {
+    "en": "End (seconds)",
+    "ja": "終わり（秒）",
+    "zh": "结束（秒）"
+  },
+  "{0} 끝(초)": {
+    "en": "{0} End (seconds)",
+    "ja": "{0} 終わり（秒）",
+    "zh": "{0} 结束（秒）"
+  },
+  "{0} 음량": {
+    "en": "{0} Volume",
+    "ja": "{0} 音量",
+    "zh": "{0} 音量"
+  },
+  "연결한 구간 듣기": {
+    "en": "Listen to the connected section",
+    "ja": "接続した区間を聞く",
+    "zh": "收听连接部分"
+  },
+  "{0} 연결 미리듣기": {
+    "en": "{0} Connection Preview",
+    "ja": "{0}接続プレビュー",
+    "zh": "{0} 连接预览"
+  },
+  "집중 중 이 구간을 반복하며 일시정지·휴식·자동 정지 중에는 멈춰요. 미리듣기는 한 번만 재생해요.": {
+    "en": "This section is repeated while concentrating and stops during pause/rest/auto stop. The preview is played only once.",
+    "ja": "集中中この区間を繰り返し、一時停止・休息・自動停止中は停止します。事前に聞くことは一度だけ再生します。",
+    "zh": "此部分在集中注意力时重复，并在暂停/休息/自动停止期间停止。预览仅播放一次。"
+  },
+  "저장 후 이 사운드팩 사용": {
+    "en": "Save and use this sound pack",
+    "ja": "保存後にこのサウンドパックを使用する",
+    "zh": "保存并使用该声音包"
+  },
+  "미리듣기 중지": {
+    "en": "Stop previewing",
+    "ja": "プレビューをやめる",
+    "zh": "停止预览"
+  },
+  "사운드팩 저장": {
+    "en": "Save sound pack",
+    "ja": "サウンドパックを保存",
+    "zh": "保存声音包"
+  },
+  "구간": {
+    "en": "Split",
+    "ja": "区間",
+    "zh": "分段"
+  },
+  "누적": {
+    "en": "Total",
+    "ja": "累積",
+    "zh": "累计"
+  },
+  "{0} {1} {2}, 누르면 {3} 시간으로 전환": {
+    "en": "{0} {1} {2}, press to switch to {3} time",
+    "ja": "{0}{1}{2}、タップすると{3}時間に切り替えます",
+    "zh": "{0} {1} {2}，按切换到{3}时间"
+  },
+  "{0} 시간 (눌러서 {1} 보기)": {
+    "en": "{0} time (click to view {1})",
+    "ja": "{0}時間（押して{1}を見る）",
+    "zh": "{0} 次（点击查看 {1}）"
+  },
+  "중복 제외": {
+    "en": "Exclude duplicates",
+    "ja": "重複除外",
+    "zh": "排除重复项"
+  },
+  "동시에 측정한 시간이 겹치지 않아요": {
+    "en": "Simultaneously measured times do not overlap",
+    "ja": "同時に測定した時間が重ならない",
+    "zh": "同时测量的时间不重叠"
+  },
+  "동시에 켠 타이머의 겹친 시간 제외": {
+    "en": "Exclude overlapping times for timers turned on at the same time",
+    "ja": "同時にオンタイマーの重複時間を除外",
+    "zh": "排除同时打开的计时器的重叠时间"
+  },
+  "완료 집중": {
+    "en": "Completed focus",
+    "ja": "完了した集中",
+    "zh": "已完成专注"
+  },
+  "{0}회": {
+    "en": "{0} times",
+    "ja": "{0}回",
+    "zh": "{0} 次"
+  },
+  "중간에 멈춘 부분 집중 {0}회": {
+    "en": "Focus on the part that stopped in the middle {0} times",
+    "ja": "途中で止まった部分集中{0}回",
+    "zh": "关注中间停止了 {0} 次的部分"
+  },
+  "목표 시간을 끝까지 채운 횟수": {
+    "en": "Number of times the target time was reached until the end",
+    "ja": "目標時間を最後まで満たした回数",
+    "zh": "直到结束为止达到目标时间的次数"
+  },
+  "구간이 없는 과거 기록은 시간에 비례한 추정치예요. 과거 완료 표시가 없는 뽀모도로는 완료한 집중으로 분류해요.": {
+    "en": "Historical records without intervals are estimates proportional to time. A Pomodoro without a past perfect indicator is classified as a completed concentration.",
+    "ja": "区間のない過去記録は時間に比例した推定値です。過去完了表示がないポモドーロは完了した集中に分類します。",
+    "zh": "没有间隔的历史记录是与时间成比例的估计。没有过去完成时指标的番茄钟被归类为完全专注。"
+  },
+  "시간대별": {
+    "en": "By hour",
+    "ja": "時間帯別",
+    "zh": "按时段"
+  },
+  "요일별": {
+    "en": "By day of the week",
+    "ja": "曜日別",
+    "zh": "按星期几"
+  },
+  "날짜별": {
+    "en": "By date",
+    "ja": "日付別",
+    "zh": "按日期"
+  },
+  "기간별": {
+    "en": "By period",
+    "ja": "期間別",
+    "zh": "按时期"
+  },
+  "막대나 날짜를 누르면 그날의 상세 기록으로 바로 이동해요.": {
+    "en": "Clicking on the bar or date takes you directly to that day’s detailed records.",
+    "ja": "バーや日付を押すとその日の詳細記録に直接移動します。",
+    "zh": "点击栏或日期可以直接查看当天的详细记录。"
+  },
+  "오늘 시간대별로 얼마나 집중했는지 보여줘요.": {
+    "en": "Shows how much you focused by hour today.",
+    "ja": "今日、時間帯別にどれだけ集中したかを表示します。",
+    "zh": "显示今天各时段的专注时长。"
+  },
+  "프로젝트별": {
+    "en": "By project",
+    "ja": "プロジェクト別",
+    "zh": "按项目"
+  },
+  "목표": {
+    "en": "Goal",
+    "ja": "目標",
+    "zh": "目标"
+  },
+  "{0} 원본 기록 보기": {
+    "en": "{0} View original record",
+    "ja": "{0}元の履歴を見る",
+    "zh": "{0}查看原始记录"
+  },
+  "{0}분": {
+    "en": "{0} min",
+    "ja": "{0}分",
+    "zh": "{0}分钟"
+  },
+  "{0}일 · {1}": {
+    "en": "Day {0} · {1}",
+    "ja": "{0}日 · {1}",
+    "zh": "{0}日 · {1}"
+  },
+  "{0} · {1} · 원본 기록 보기": {
+    "en": "{0} · {1} · View original record",
+    "ja": "{0} · {1} · オリジナル履歴を見る",
+    "zh": "{0} · {1} · 查看原始记录"
+  },
+  "적음": {
+    "en": "Few",
+    "ja": "少ない",
+    "zh": "很少"
+  },
+  "목표 이상": {
+    "en": "More than target",
+    "ja": "目標以上",
+    "zh": "超过目标"
+  },
+  "이 기간에는 기록이 없어요.": {
+    "en": "There are no records from this period.",
+    "ja": "この期間には記録がありません。",
+    "zh": "没有该时期的记录。"
+  },
+  "도구별": {
+    "en": "By tool",
+    "ja": "ツール別",
+    "zh": "按工具"
+  },
+  "저장 대기": {
+    "en": "Waiting to save",
+    "ja": "保存待ち",
+    "zh": "等待保存"
+  },
+  "저장 중…": {
+    "en": "Saving…",
+    "ja": "保存中…",
+    "zh": "正在保存..."
+  },
+  "기기에 저장됨": {
+    "en": "Saved to device",
+    "ja": "端末に保存しました",
+    "zh": "保存到设备"
+  },
+  "저장 실패": {
+    "en": "Save failed",
+    "ja": "保存に失敗しました",
+    "zh": "保存失败"
+  },
+  "다른 창과 저장 충돌": {
+    "en": "Save conflict with other windows",
+    "ja": "他のウィンドウとの保存の競合",
+    "zh": "保存与其他窗口冲突"
+  },
+  " · 마지막 저장 {0}": {
+    "en": " · Last saved {0}",
+    "ja": " · 最終保存 {0}",
+    "zh": " · 上次保存 {0}"
+  },
+  "저장 확인이 필요해요": {
+    "en": "Save confirmation is required",
+    "ja": "保存確認が必要です。",
+    "zh": "需要保存确认"
+  },
+  "현재 데이터 백업": {
+    "en": "Backup current data",
+    "ja": "現在のデータのバックアップ",
+    "zh": "备份当前数据"
+  },
+  "백업 만들기 취소": {
+    "en": "Cancel backup creation",
+    "ja": "バックアップの作成をキャンセル",
+    "zh": "取消备份创建"
+  },
+  "손상 원본 내보내기": {
+    "en": "Export corrupt file",
+    "ja": "破損した原本を書き出す",
+    "zh": "导出损坏的原文件"
+  },
+  "최신 저장본 불러오기": {
+    "en": "Load latest save",
+    "ja": "最新のストレージを読み込む",
+    "zh": "加载最新保存"
+  },
+  "최신 저장본을 불러올까요?": {
+    "en": "Should I load the latest save?",
+    "ja": "最新のストレージをロードしますか？",
+    "zh": "我应该加载最新的保存吗？"
+  },
+  "지금 화면에서 저장하지 못한 변경은 사라져요.": {
+    "en": "Any changes that cannot be saved on the current screen will disappear.",
+    "ja": "今画面で保存できなかった変更は消えます。",
+    "zh": "当前屏幕上无法保存的任何更改都将消失。"
+  },
+  "최신 저장본을 불러왔어요": {
+    "en": "The latest save was loaded.",
+    "ja": "最新のストレージをロードしました",
+    "zh": "最新的保存已加载。"
+  },
+  "지금 화면의 데이터로 저장할까요?": {
+    "en": "Would you like to save the data on the current screen?",
+    "ja": "今画面のデータとして保存しますか？",
+    "zh": "您要保存当前屏幕的数据吗？"
+  },
+  "저장소에 있던 기존 데이터가 바뀌어요. 원본을 먼저 내보내 두세요.": {
+    "en": "Existing data in the storage is changed. Export the original first.",
+    "ja": "リポジトリにあった既存のデータが変わりました。原稿を先に書き出してください。",
+    "zh": "存储器中的现有数据被改变。先导出原件。"
+  },
+  "저장 재개": {
+    "en": "Resume save",
+    "ja": "保存再開",
+    "zh": "恢复保存"
+  },
+  "변경 사항을 저장했어요": {
+    "en": "Changes saved",
+    "ja": "変更を保存しました",
+    "zh": "更改已保存"
+  },
+  "현재 데이터로 저장 재개": {
+    "en": "Resume saving with current data",
+    "ja": "現在のデータで保存を再開",
+    "zh": "使用当前数据继续保存"
+  },
+  "저장 다시 시도": {
+    "en": "Save Retry",
+    "ja": "保存を再試行",
+    "zh": "保存重试"
+  },
+  "현재 데이터 백업을 만들고 있어요…": {
+    "en": "I’m currently making a data backup…",
+    "ja": "現在データバックアップを作成しています…",
+    "zh": "我目前正在备份数据..."
+  },
+  "작업 기록": {
+    "en": "Work log",
+    "ja": "作業記録",
+    "zh": "工作记录"
+  },
+  "할 일": {
+    "en": "Things to do",
+    "ja": "やること",
+    "zh": "要做的事情"
+  },
+  "루틴": {
+    "en": "Routine",
+    "ja": "ルーチン",
+    "zh": "例行公事"
+  },
+  "항목별 충돌 확인 · {0}개": {
+    "en": "Conflict check for each item · {0}",
+    "ja": "項目別衝突確認・{0}個",
+    "zh": "每个项目的冲突检查 · {0}"
+  },
+  "서로 다른 값에 ‘다름’을 표시합니다. 프로젝트 이름은 각 백업의 연결을 기준으로 표시합니다.": {
+    "en": "Displays ‘different’ for different values. The project name is displayed based on the connection of each backup.",
+    "ja": "異なる値に「相違」を表示します。プロジェクト名は、各バックアップの接続に基づいて表示されます。",
+    "zh": "不同值显示“不同”。项目名称根据每个备份的连接显示。"
+  },
+  "차이가 있는 항목만 보기": {
+    "en": "Show only items with differences",
+    "ja": "違いのあるアイテムのみを見る",
+    "zh": "仅显示有差异的项目"
+  },
+  "이전 충돌": {
+    "en": "Previous conflict",
+    "ja": "前の競合",
+    "zh": "上一个冲突"
+  },
+  "{0} / {1}쪽 · 한 번에 10개": {
+    "en": "Page {0} / {1} · 10 per page",
+    "ja": "{0} / {1}ページ · 1回あたり10件",
+    "zh": "第 {0} / {1} 页 · 每次 10 条"
+  },
+  "다음 충돌": {
+    "en": "Next conflict",
+    "ja": "次の競合",
+    "zh": "下一个冲突"
+  },
+  " · 선택됨": {
+    "en": " · Selected",
+    "ja": " · 選択済み",
+    "zh": " · 已选择"
+  },
+  " · 선택 필요": {
+    "en": " · Selection required",
+    "ja": " · 選択が必要",
+    "zh": " · 需要选择"
+  },
+  "{0} 사용할 내용": {
+    "en": "{0} What to use",
+    "ja": "{0} 使用内容",
+    "zh": "{0} 使用什么"
+  },
+  "내용을 비교하고 선택해 주세요": {
+    "en": "Compare the contents and make your choice",
+    "ja": "内容を比較して選択してください",
+    "zh": "比较内容并做出选择"
+  },
+  "이 기기": {
+    "en": "This device",
+    "ja": "この端末",
+    "zh": "该装置"
+  },
+  "드라이브 버전 {0}": {
+    "en": "Drive version {0}",
+    "ja": "ドライブバージョン{0}",
+    "zh": "驱动器版本 {0}"
+  },
+  "삭제": {
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除"
+  },
+  "유지": {
+    "en": "Maintain",
+    "ja": "維持",
+    "zh": "维持"
+  },
+  "수정 시각이 없는 과거 백업": {
+    "en": "Past backup without modification time",
+    "ja": "修正時刻のない過去のバックアップ",
+    "zh": "过去的备份没有修改时间"
+  },
+  "삭제된 항목": {
+    "en": "Deleted items",
+    "ja": "削除されたアイテム",
+    "zh": "已删除的项目"
+  },
+  "다름": {
+    "en": "Different",
+    "ja": "違い",
+    "zh": "不同"
+  },
+  "자동": {
+    "en": "Automatic",
+    "ja": "自動",
+    "zh": "自动"
+  },
+  "흰색": {
+    "en": "White",
+    "ja": "ホワイト",
+    "zh": "白色"
+  },
+  "검정": {
+    "en": "Black",
+    "ja": "ブラック",
+    "zh": "黑色"
+  },
+  "크림": {
+    "en": "Cream",
+    "ja": "クリーム",
+    "zh": "奶油"
+  },
+  "글자색 직접 고르기": {
+    "en": "Choose your own font color",
+    "ja": "文字を直接選ぶ",
+    "zh": "选择您自己的字体颜色"
+  },
+  "모든 화면에 적용하며, 글자색에 맞춰 바탕 밝기도 함께 조정합니다.": {
+    "en": "Applies to all screens, and also adjusts background brightness to match the font color.",
+    "ja": "すべての画面に適用し、文字色に合わせて背景の明るさも合わせて調整します。",
+    "zh": "适用于所有屏幕，还可以调整背景亮度以匹配字体颜色。"
+  },
+  "기록이 없는 빈 시간대를 골라 주세요.": {
+    "en": "Please select an empty time slot with no records.",
+    "ja": "記録のない空の時間帯を選んでください。",
+    "zh": "请选择一个没有记录的空时段。"
+  },
+  "하루 작업 타임라인": {
+    "en": "Daily work timeline",
+    "ja": "1日の作業タイムライン",
+    "zh": "日常工作时间表"
+  },
+  "빈 공간을 드래그하면 기록을 추가해요. 시간 눈금 버튼을 누르면 15분 기록을 추가할 수 있어요.": {
+    "en": "Drag an empty slot to add a record, or click an hour button to add 15 minutes.",
+    "ja": "空き領域をドラッグして記録を追加します。時刻ボタンを押すと15分の記録を追加できます。",
+    "zh": "拖动空白区域可添加记录，点击时间刻度按钮可添加15分钟记录。"
+  },
+  "이전 구간": {
+    "en": "Previous section",
+    "ja": "前の区間",
+    "zh": "上一节"
+  },
+  "구간 {0} / {1} · 한 번에 100개": {
+    "en": "Section {0} / {1} · 100 at a time",
+    "ja": "区間{0} / {1}・一度に100個",
+    "zh": "第 {0} / {1} 节 · 一次 100 个"
+  },
+  "다음 구간": {
+    "en": "Next section",
+    "ja": "次の区間",
+    "zh": "下一节"
+  },
+  "{0}에 15분 기록 추가": {
+    "en": "Added 15 minute log to {0}",
+    "ja": "{0}に15分記録を追加",
+    "zh": "向 {0} 添加了 15 分钟日志"
+  },
+  " · 일시정지 위치 미상": {
+    "en": " · Pause timing unknown",
+    "ja": " · 一時停止位置不明",
+    "zh": " · 暂停位置未知"
+  },
+  "{0} {1}부터 {2}까지{3}": {
+    "en": "{0} {1} to {2}{3}",
+    "ja": "{0} {1}から{2}まで{3}",
+    "zh": "{0} {1} 至 {2}{3}"
+  },
+  " (과거 기록, 일시정지 위치 미상)": {
+    "en": " (Legacy record, pause timing unknown)",
+    "ja": " (過去の記録、一時停止位置不明)",
+    "zh": " (历史记录，暂停位置未知)"
+  },
+  "이미지 저장 중…": {
+    "en": "Saving…",
+    "ja": "保存中…",
+    "zh": "保存中…"
+  },
+  "타임 인증": {
+    "en": "Save snapshot",
+    "ja": "記録画像を保存",
+    "zh": "保存计时图片"
+  },
+  "작은 창으로 띄워요 (M)": {
+    "en": "Open in a small window (M)",
+    "ja": "小さな窓で浮かんでいます（M）",
+    "zh": "在小窗口中打开 (M)"
+  },
+  " 미니 모드": {
+    "en": " Mini mode",
+    "ja": " ミニモード",
+    "zh": " 迷你模式"
+  },
+  "{0} 프로젝트 삭제": {
+    "en": "Delete {0} project",
+    "ja": "{0}プロジェクトを削除",
+    "zh": "删除{0}项目"
+  },
+  "현재": {
+    "en": "Current",
+    "ja": "現在",
+    "zh": "当前"
+  },
+  "프로젝트 설정": {
+    "en": "Project settings",
+    "ja": "プロジェクト設定",
+    "zh": "项目设置"
+  },
+  "계속하기": {
+    "en": "Resume",
+    "ja": "再開",
+    "zh": "继续"
+  },
+  "초과 집중 중!": {
+    "en": "Extra focus!",
+    "ja": "延長集中中！",
+    "zh": "延长专注中！"
+  },
+  "초과 집중 잠깐 멈춤": {
+    "en": "Extra focus paused",
+    "ja": "延長集中を一時停止中",
+    "zh": "延长专注已暂停"
+  },
+  "집중하는 중!": {
+    "en": "Focusing!",
+    "ja": "集中中！",
+    "zh": "专注中！"
+  },
+  "푹 쉬는 중": {
+    "en": "Taking a break",
+    "ja": "休憩中",
+    "zh": "休息中"
+  },
+  "잠깐 멈춤": {
+    "en": "Paused",
+    "ja": "一時停止中",
+    "zh": "已暂停"
+  },
+  "시작해 볼까요?": {
+    "en": "Ready to start?",
+    "ja": "始めましょうか？",
+    "zh": "准备开始了吗？"
+  },
+  "쉬어 갈까요?": {
+    "en": "Time for a break?",
+    "ja": "休憩しましょうか？",
+    "zh": "休息一下吗？"
+  },
+  "숨 고르기 · {0}분": {
+    "en": "Break · {0} min",
+    "ja": "休憩・{0}分",
+    "zh": "休息 · {0}分钟"
+  },
+  "방금 시작했어요": {
+    "en": "Just started",
+    "ja": "始めたばかりです",
+    "zh": "刚刚开始"
+  },
+  "{0}분 집중했어요": {
+    "en": "Focused for {0} min",
+    "ja": "{0}分集中しました",
+    "zh": "已专注{0}分钟"
+  },
+  "{0}분 집중": {
+    "en": "Focus for {0} min",
+    "ja": "{0}分集中",
+    "zh": "专注{0}分钟"
+  },
+  "집중 {0}분": {
+    "en": "Focus {0}m",
+    "ja": "集中 {0}分",
+    "zh": "专注{0}分"
+  },
+  "짧은 휴식 {0}분": {
+    "en": "Short {0}m",
+    "ja": "小休憩 {0}分",
+    "zh": "短休{0}分"
+  },
+  "긴 휴식 {0}분": {
+    "en": "Long {0}m",
+    "ja": "長休憩 {0}分",
+    "zh": "长休{0}分"
+  },
+  "단계를 바꿀까요?": {
+    "en": "Should we change steps?",
+    "ja": "ステップを変更しますか？",
+    "zh": "我们应该改变步骤吗？"
+  },
+  "지금까지 집중한 시간을 기록하고 단계를 바꿔요.": {
+    "en": "Record the time you have focused so far and change the steps.",
+    "ja": "これまでに集中した時間を記録し、ステップを変更してください。",
+    "zh": "记录到目前为止您所关注的时间并更改步骤。"
+  },
+  "기록 꺼짐 상태라 작업 기록에는 포함되지 않아요.": {
+    "en": "Because recording is turned off, it is not included in the job history.",
+    "ja": "記録オフ状態なので、ジョブ履歴には含まれません。",
+    "zh": "由于记录已关闭，因此不会包含在作业历史记录中。"
+  },
+  "바꾸기": {
+    "en": "Replace",
+    "ja": "置換",
+    "zh": "更换"
+  },
+  "뽀모도로를 완전 초기화할까요?": {
+    "en": "Should I completely reset Pomodoro?",
+    "ja": "ポモドーロを完全に初期化しますか？",
+    "zh": "我应该完全重置番茄钟吗？"
+  },
+  "지금까지 측정한 집중 시간은 기록에 저장해요.": {
+    "en": "The concentration time measured so far is saved in the record.",
+    "ja": "これまでに測定した集中時間は記録に保存します。",
+    "zh": "迄今为止测量的集中时间被保存在记录中。"
+  },
+  "기록 꺼짐 상태의 측정 시간은 저장하지 않아요.": {
+    "en": "Measurement time with recording off is not saved.",
+    "ja": "記録オフ状態の測定時間は保存しません。",
+    "zh": "不保存记录关闭时的测量时间。"
+  },
+  "현재 시간과 작업 회차를 초기화하고 첫 번째 집중을 시작 전 상태로 돌려요. {0} 기존 기록과 프로젝트 설정은 유지돼요.": {
+    "en": "Reset the current time and task rotation and return to the state before starting the first focus. {0} Existing records and project settings are maintained.",
+    "ja": "現在の時間と作業回数を初期化し、最初の集中を開始前の状態に戻します。 {0}既存の記録とプロジェクト設定は維持されます。",
+    "zh": "重置当前时间和任务轮换并返回到开始第一个专注之前的状态。 {0}保留现有记录和项目设置。"
+  },
+  "완전 초기화": {
+    "en": "Reset all",
+    "ja": "完全リセット",
+    "zh": "全部重置"
+  },
+  "작업 1회차 · 시작 전으로 완전 초기화했어요": {
+    "en": "1st round of work · Completely reset to before starting",
+    "ja": "作業1回目・開始前に完全初期化しました",
+    "zh": "第一轮工作·完全恢复到开始前"
+  },
+  "진행률 {0}퍼센트": {
+    "en": "Progress {0}%",
+    "ja": "進捗{0}%",
+    "zh": "进度{0}%"
+  },
+  "현재 단계 초기화": {
+    "en": "Reset current step",
+    "ja": "現在の段階の初期化",
+    "zh": "重置当前步骤"
+  },
+  "현재 단계만 처음으로": {
+    "en": "Current step only",
+    "ja": "現在の段階のみ初めて",
+    "zh": "仅当前步骤"
+  },
+  "집중 마치고 휴식": {
+    "en": "Take a break after concentrating",
+    "ja": "集中して休憩",
+    "zh": "集中注意力后休息一下"
+  },
+  "다음 단계로 건너뛰기": {
+    "en": "Skip to next step",
+    "ja": "次のステップにスキップ",
+    "zh": "跳至下一步"
+  },
+  "다음 단계로": {
+    "en": "Next step",
+    "ja": "次のステップへ",
+    "zh": "下一步"
+  },
+  "건너뛸까요?": {
+    "en": "Should I skip it?",
+    "ja": "スキップしますか？",
+    "zh": "我应该跳过它吗？"
+  },
+  "기록하지 않는 타이머라 지금까지 집중한 시간이 사라져요.": {
+    "en": "Since the timer does not record, the time I focused on until now is lost.",
+    "ja": "記録しないタイマーなので、今まで集中した時間がなくなります。",
+    "zh": "由于计时器不记录，所以我到现在为止关注的时间都丢失了。"
+  },
+  "단계": {
+    "en": "Steps",
+    "ja": "ステップ",
+    "zh": "步骤"
+  },
+  "작업 {0} / {1}": {
+    "en": "Round {0} / {1}",
+    "ja": "作業 {0} / {1}",
+    "zh": "第{0} / {1}轮"
+  },
+  "기록하는 중!": {
+    "en": "Tracking time!",
+    "ja": "計測中！",
+    "zh": "计时中！"
+  },
+  "기록에 저장했어요 · {0}": {
+    "en": "Saved to history · {0}",
+    "ja": "履歴に保存しました · {0}",
+    "zh": "已保存到历史记录 · {0}"
+  },
+  "초기화했어요 · 이 타이머는 기록하지 않아요": {
+    "en": "Reset · This timer does not record",
+    "ja": "初期化しました・このタイマーは記録しません。",
+    "zh": "复位·本计时器不记录"
+  },
+  "구간 시간 표시 중, 누르면 누적 시간으로 전환": {
+    "en": "When displaying section time, press to switch to cumulative time",
+    "ja": "区間時間表示中、押すと累積時間に切り替わります",
+    "zh": "显示分段时间时，按此键切换至累计时间"
+  },
+  "누적 시간 표시 중, 누르면 구간 시간으로 전환": {
+    "en": "When displaying cumulative time, press to switch to section time",
+    "ja": "累積時間表示中、押すと区間時間に切り替え",
+    "zh": "显示累计时间时，按此键切换至分段时间"
+  },
+  "구간 시간 (눌러서 누적 보기)": {
+    "en": "Segment Time (Press to view cumulative)",
+    "ja": "区間時間（押して累積表示）",
+    "zh": "分段时间（按查看累积时间）"
+  },
+  "누적 시간 (눌러서 구간 보기)": {
+    "en": "Accumulated time (click to view section)",
+    "ja": "累積時間（押して区間を見る）",
+    "zh": "累计时间（点击查看部分）"
+  },
+  "구간 {0} · ": {
+    "en": "Interval {0} · ",
+    "ja": "区間 {0} · ",
+    "zh": "区间 {0} · "
+  },
+  "{0} 시작": {
+    "en": "Started {0}",
+    "ja": "{0}開始",
+    "zh": "{0}开始"
+  },
+  "시작하면 시간을 기록해요": {
+    "en": "Record the time when you start",
+    "ja": "始めたら時間を記録します",
+    "zh": "记录开始的时间"
+  },
+  " · 랩 {0}개": {
+    "en": " · {0} laps",
+    "ja": " · ラップ{0}個",
+    "zh": " · {0} 次计次"
+  },
+  "랩 기록": {
+    "en": "Lap record",
+    "ja": "ラップ記録",
+    "zh": "单圈记录"
+  },
+  "랩 (L)": {
+    "en": "Lap (L)",
+    "ja": "ラップ(L)",
+    "zh": "计圈 (L)"
+  },
+  "멈추고 기록에 저장": {
+    "en": "Stop and save to history",
+    "ja": "停止して記録に保存",
+    "zh": "停止并保存到历史记录"
+  },
+  "기록에 저장": {
+    "en": "Save to History",
+    "ja": "履歴に保存",
+    "zh": "保存到历史记录"
+  },
+  "랩": {
+    "en": "Lap",
+    "ja": "ラップ",
+    "zh": "圈次"
+  },
+  "랩 ": {
+    "en": "Lap ",
+    "ja": "ラップ ",
+    "zh": "计次 "
+  },
+  "진행 중": {
+    "en": "In progress",
+    "ja": "進行中",
+    "zh": "进行中"
+  },
+  "랩 {0}": {
+    "en": "Lap {0}",
+    "ja": "ラップ{0}",
+    "zh": "第 {0} 圈"
+  },
+  "째깍째깍": {
+    "en": "Tick tock",
+    "ja": "チクタク",
+    "zh": "滴答滴答"
+  },
+  "프로젝트 설정에서 시간을 정해 주세요": {
+    "en": "Please set the time in project settings",
+    "ja": "プロジェクト設定で時間を決めてください",
+    "zh": "请在项目设置中设置时间"
+  },
+  "{0} 타이머": {
+    "en": "{0} Timer",
+    "ja": "{0}タイマー",
+    "zh": "{0}计时器"
+  },
+  "시간을 정해 주세요": {
+    "en": "Please set a time",
+    "ja": "時間を決めてください",
+    "zh": "请设定时间"
+  },
+  "처음으로": {
+    "en": "Reset",
+    "ja": "最初に戻る",
+    "zh": "重置"
+  },
+  "CSV를 만들지 못했어요.": {
+    "en": "Could not create CSV.",
+    "ja": "CSVを作成できませんでした。",
+    "zh": "无法创建 CSV。"
+  },
+  "백업을 만들지 못했어요. 다시 시도해 주세요.": {
+    "en": "Failed to create backup. Please try again.",
+    "ja": "バックアップを作成できませんでした。もう一度お試しください。",
+    "zh": "创建备份失败。请再试一次。"
+  },
+  "캐릭터를 불러오지 못했어요. 설정에서 다시 불러온 뒤 저장해 주세요.": {
+    "en": "Could not load the character. Reload it in Settings and save again.",
+    "ja": "キャラクターを読み込めませんでした。設定から再読み込みしてから保存してください。",
+    "zh": "无法加载角色，请在设置中重新加载后再保存。"
+  },
+  "캐릭터를 인증 이미지에 담지 못했어요.": {
+    "en": "Could not include the character in the proof image.",
+    "ja": "キャラクターをタイム証明画像に含められませんでした。",
+    "zh": "无法将角色添加到认证图片中。"
+  },
+  "캐릭터를 그리지 못했어요.": {
+    "en": "I couldn’t draw the character.",
+    "ja": "キャラクターを描けませんでした。",
+    "zh": "我无法画出这个角色。"
+  },
+  "캡처를 저장했어요 · {0}": {
+    "en": "Capture saved · {0}",
+    "ja": "キャプチャを保存しました · {0}",
+    "zh": "捕获已保存 · {0}"
+  },
+  "폴더 열기": {
+    "en": "Open folder",
+    "ja": "フォルダを開く",
+    "zh": "打开文件夹"
+  },
+  "저장 폴더를 열지 못했어요.": {
+    "en": "Failed to open save folder.",
+    "ja": "保存フォルダを開けませんでした。",
+    "zh": "无法打开保存文件夹。"
+  },
+  "캡처 저장됨": {
+    "en": "Capture saved",
+    "ja": "キャプチャを保存しました",
+    "zh": "捕获已保存"
+  },
+  "인증 이미지를 저장하지 못했어요. 다시 눌러 주세요.": {
+    "en": "Failed to save authentication image. Please press again.",
+    "ja": "認証画像を保存できませんでした。もう一度押してください。",
+    "zh": "保存认证图像失败。请再按一次。"
+  },
+  "화면을 표시하지 못했어요": {
+    "en": "Failed to display screen",
+    "ja": "画面を表示できませんでした",
+    "zh": "屏幕显示失败"
+  },
+  "현재 작업은 유지하고 있어요. 먼저 백업을 내려받거나 타이머 화면으로 돌아갈 수 있어요.": {
+    "en": "The current work is maintained. You can download a backup first or return to the timer screen.",
+    "ja": "現在の作業は維持しています。まずバックアップをダウンロードしたり、タイマー画面に戻ることができます。",
+    "zh": "维持当前工作。您可以先下载备份或返回计时器屏幕。"
+  },
+  "현재 작업 백업": {
+    "en": "Backup current task",
+    "ja": "現在のジョブのバックアップ",
+    "zh": "备份当前任务"
+  },
+  "현재 작업 백업을 만들고 있어요…": {
+    "en": "Creating a backup of my current work…",
+    "ja": "現在、ジョブバックアップを作成しています…",
+    "zh": "创建我当前工作的备份..."
+  },
+  "타이머로 돌아가기": {
+    "en": "Return to timer",
+    "ja": "タイマーに戻る",
+    "zh": "返回计时器"
+  },
+  "화면 다시 표시": {
+    "en": "Redisplay screen",
+    "ja": "画面を再表示",
+    "zh": "重新显示画面"
+  },
+  "기본": {
+    "en": "Basic",
+    "ja": "基本",
+    "zh": "基本"
+  },
+  "복숭아빛": {
+    "en": "Peach color",
+    "ja": "桃の光",
+    "zh": "桃色"
+  },
+  "숲의 아침": {
+    "en": "Morning in the forest",
+    "ja": "森の朝",
+    "zh": "森林的早晨"
+  },
+  "작은 점": {
+    "en": "Small dot",
+    "ja": "小さな点",
+    "zh": "小点"
+  },
+  "모눈종이": {
+    "en": "Graph paper",
+    "ja": "グリッド紙",
+    "zh": "方格纸"
+  },
+  "배경 저장소를 열지 못했어요. 다른 창을 닫고 다시 시도해 주세요.": {
+    "en": "Could not open background storage. Close other windows and try again.",
+    "ja": "背景ストレージを開けませんでした。他のウィンドウを閉じて再試行してください。",
+    "zh": "无法打开背景存储。请关闭其他窗口后重试。"
+  },
+  "배경을 저장하지 못했어요.": {
+    "en": "Failed to save background.",
+    "ja": "背景を保存できませんでした。",
+    "zh": "保存背景失败。"
+  },
+  "PNG, JPG, WebP 이미지를 골라 주세요.": {
+    "en": "Please select a PNG, JPG, or WebP image.",
+    "ja": "PNG、JPG、WebP画像を選んでください。",
+    "zh": "请选择 PNG、JPG 或 WebP 图像。"
+  },
+  "10MB 이하의 이미지를 골라 주세요.": {
+    "en": "Please select an image that is less than 10MB.",
+    "ja": "10MB以下のイメージを選んでください。",
+    "zh": "请选择小于 10MB 的图像。"
+  },
+  "이미지를 읽지 못했어요. 다른 파일을 골라 주세요.": {
+    "en": "The image could not be read. Please select another file.",
+    "ja": "画像を読み込めませんでした。他のファイルを選んでください。",
+    "zh": "无法读取图像。请选择另一个文件。"
+  },
+  "이미지가 너무 커요. 가로·세로 8,192px, 3,200만 화소 이하로 줄여 주세요.": {
+    "en": "The image is too large. Please reduce it to 8,192px width and height and 32 million pixels or less.",
+    "ja": "画像が大きすぎます。横・縦8,192px、3,200万画素以下に減らしてください。",
+    "zh": "图像太大。请将其缩小至宽度和高度 8,192 像素以及 3,200 万像素或更少。"
+  },
+  "이미지를 준비하지 못했어요.": {
+    "en": "The image could not be prepared.",
+    "ja": "画像を準備できませんでした。",
+    "zh": "无法准备图像。"
+  },
+  "이미지를 변환하지 못했어요.": {
+    "en": "Failed to convert image.",
+    "ja": "画像を変換できませんでした。",
+    "zh": "转换图像失败。"
+  },
+  "그림 주소를 찾지 못했어요.": {
+    "en": "The image address could not be found.",
+    "ja": "画像アドレスが見つかりませんでした。",
+    "zh": "找不到图像地址。"
+  },
+  "아틀라스 프레임 형식이 올바르지 않아요.": {
+    "en": "Atlas frame format is incorrect.",
+    "ja": "アトラスフレームフォーマットが正しくありません。",
+    "zh": "Atlas 框架格式不正确。"
+  },
+  "아틀라스 프레임 좌표(x, y, w, h)를 읽지 못했어요.": {
+    "en": "Failed to read atlas frame coordinates (x, y, w, h).",
+    "ja": "アトラスフレーム座標（x、y、w、h）を読み取れませんでした。",
+    "zh": "读取图集框架坐标（x、y、w、h）失败。"
+  },
+  "'{0}' 프레임의 잘라낸 위치(spriteSourceSize, sourceSize)가 올바르지 않아요.": {
+    "en": "The cut position (spriteSourceSize, sourceSize) of the '{0}' frame is incorrect.",
+    "ja": "'{0}'フレームの切り捨てられた位置（spriteSourceSize、sourceSize）が正しくありません。",
+    "zh": "“{0}”帧的剪切位置（spriteSourceSize、sourceSize）不正确。"
+  },
+  "아틀라스 JSON을 읽지 못했어요. 파일이 손상됐는지 확인해 주세요.": {
+    "en": "Failed to read Atlas JSON. Please check if the file is damaged.",
+    "ja": "アトラスJSONを読めませんでした。ファイルが破損していることを確認してください。",
+    "zh": "无法读取 Atlas JSON。请检查文件是否损坏。"
+  },
+  "캐릭터 팩 파일이에요. 캐릭터 목록의 \"캐릭터 팩 가져오기\"로 넣어 주세요.": {
+    "en": "This is a character pack file. Import it via \"Import character pack\" in the character list.",
+    "ja": "キャラクターパックファイルです。キャラクター一覧の「キャラクターパックを取り込む」から追加してください。",
+    "zh": "这是角色包文件，请通过角色列表中的“导入角色包”添加。"
+  },
+  "여러 장으로 나뉜 아틀라스는 아직 넣을 수 없어요. 그림 한 장짜리로 내보내 주세요.": {
+    "en": "Atlas divided into multiple sheets cannot be inserted yet. Please send it as a single picture.",
+    "ja": "複数枚に分かれたアトラスはまだ入れられません。絵一枚で書き出してください。",
+    "zh": "分割成多页的图集尚无法插入。请以单张图片的形式发送。"
+  },
+  "아틀라스에서 frames 목록을 찾지 못했어요.": {
+    "en": "I couldn't find the frames list in the atlas.",
+    "ja": "アトラスでフレームのリストが見つかりませんでした。",
+    "zh": "我在图集中找不到框架列表。"
+  },
+  "아틀라스에 프레임이 없어요.": {
+    "en": "There are no frames in the atlas.",
+    "ja": "アトラスにフレームがありません。",
+    "zh": "图集中没有框架。"
+  },
+  "아틀라스 프레임이 너무 많아요.": {
+    "en": "There are too many atlas frames.",
+    "ja": "アトラスフレームが多すぎます。",
+    "zh": "图集框架太多。"
+  },
+  "'{0}' 모션이 120장을 넘어 앞의 120장만 넣었어요.": {
+    "en": "The '{0}' motion exceeded 120 images, so only the first 120 images were inserted.",
+    "ja": "'{0}' モーションが120枚を超えて前の120枚だけ入れました。",
+    "zh": "“{0}”运动超过 120 个图像，因此仅插入前 120 个图像。"
+  },
+  "아틀라스 태그의 프레임 범위가 올바르지 않아요.": {
+    "en": "The frame range of the atlas tag is incorrect.",
+    "ja": "アトラスタグのフレーム範囲が正しくありません。",
+    "zh": "图集标签的帧范围不正确。"
+  },
+  "'{0}' 태그는 왕복하면 120장을 넘어서 한 방향으로만 넣었어요.": {
+    "en": "The '{0}' tag was only inserted in one direction, as a round trip would exceed 120 pages.",
+    "ja": "'{0}'タグは往復すると120枚を超えて一方向にだけ入れました。",
+    "zh": "“{0}”标记仅在一个方向插入，因为往返将超过 120 页。"
+  },
+  "프레임": {
+    "en": "Frame",
+    "ja": "フレーム",
+    "zh": "框架"
+  },
+  "아틀라스의 프레임 시간이 10ms보다 짧거나 일부 프레임에만 있어서 쓰지 않았어요. 2단계에서 초당 프레임을 정해 주세요.": {
+    "en": "I did not use the atlas because its frame time was shorter than 10ms or only in some frames. Please set the frames per second in step 2.",
+    "ja": "アトラスのフレーム時間が10msより短かったり、一部のフレームだけで書いていません。ステップ2で1秒あたりのフレームを決めてください。",
+    "zh": "我没有使用图集，因为它的帧时间短于 10ms 或者仅在某些帧中。请在步骤 2 中设置每秒帧数。"
+  },
+  "{0}: 아틀라스 JSON은 2MB까지 넣을 수 있어요.": {
+    "en": "{0}: Atlas JSON can contain up to 2MB.",
+    "ja": "{0}：アトラスJSONは2MBまで収納できます。",
+    "zh": "{0}：Atlas JSON 最多可包含 2MB。"
+  },
+  "아틀라스를 읽지 못했어요.": {
+    "en": "I couldn’t read the atlas.",
+    "ja": "アトラスを読めませんでした。",
+    "zh": "我看不懂地图集。"
+  },
+  "{0}: 짝이 되는 그림 파일{1}을 함께 골라 주세요.": {
+    "en": "{0}: Please select the matching picture file {1} together.",
+    "ja": "{0}: ペアになる画像ファイル{1}を一緒に選んでください。",
+    "zh": "{0}：请一起选择匹配的图片文件{1}。"
+  },
+  "대기 모션 그림을 찾지 못했어요.": {
+    "en": "I couldn't find the idle motion picture.",
+    "ja": "待機モーションの画像が見つかりませんでした。",
+    "zh": "我找不到空闲的动画。"
+  },
+  "캐릭터 아이콘을 그리지 못했어요.": {
+    "en": "I couldn't draw the character icon.",
+    "ja": "キャラクターアイコンを描けませんでした。",
+    "zh": "我无法绘制角色图标。"
+  },
+  "대기 모션에 보이는 그림이 없어요.": {
+    "en": "There is no picture visible in the standby motion.",
+    "ja": "待機モーションに見える絵がありません。",
+    "zh": "待机动作中看不到图像。"
+  },
+  "캐릭터 그림을 읽지 못해 작업표시줄·트레이에 기본 아이콘을 표시해요.": {
+    "en": "The character picture cannot be read, so the default icon is displayed in the taskbar and tray.",
+    "ja": "キャラクターイラストが読めず、タスクバー・トレイに基本アイコンを表示します。",
+    "zh": "角色图片无法读取，因此任务栏和托盘中显示默认图标。"
+  },
+  "작업표시줄·트레이 아이콘을 바꾸지 못했어요. 캐릭터를 다시 불러와 주세요.": {
+    "en": "The taskbar/tray icon could not be changed. Please bring the character back.",
+    "ja": "タスクバー・トレイアイコンを変更できませんでした。キャラクターを呼び戻してください。",
+    "zh": "任务栏/托盘图标无法更改。请把角色带回来。"
+  },
+  "그림 크기를 읽지 못했어요.": {
+    "en": "Failed to read image size.",
+    "ja": "画像サイズを読み取れませんでした。",
+    "zh": "读取图像尺寸失败。"
+  },
+  "그림의 가로와 세로는 각각 4096px 이하여야 해요.": {
+    "en": "The width and height of the picture must each be less than 4096px.",
+    "ja": "絵の横と縦はそれぞれ4096px以下でなければなりません。",
+    "zh": "图片的宽度和高度必须小于4096px。"
+  },
+  "PNG, WebP, GIF 그림만 넣을 수 있어요. SVG는 지원하지 않아요.": {
+    "en": "Only PNG, WebP, and GIF images can be inserted. SVG is not supported.",
+    "ja": "PNG、WebP、GIF画像だけを入れることができます。 SVGはサポートしていません。",
+    "zh": "只能插入 PNG、WebP 和 GIF 图像。不支持 SVG。"
+  },
+  "이 기기에서 그림을 처리하지 못했어요.": {
+    "en": "The picture could not be processed on this device.",
+    "ja": "このデバイスで画像を処理できませんでした。",
+    "zh": "无法在此设备上处理图片。"
+  },
+  "그림을 PNG로 저장하지 못했어요.": {
+    "en": "Could not save the image as PNG.",
+    "ja": "画像をPNGとして保存できませんでした。",
+    "zh": "无法将图像另存为 PNG。"
+  },
+  "변환한 그림이 30MB를 넘어요. 더 작은 그림을 넣어 주세요.": {
+    "en": "The converted picture exceeds 30MB. Please include a smaller picture.",
+    "ja": "変換した画像が30MBを超えています。もっと小さな絵を入れてください。",
+    "zh": "转换后的图片超过30MB。请附上较小的图片。"
+  },
+  "그림을 읽지 못했어요. 파일이 손상됐는지 확인해 주세요.": {
+    "en": "I couldn’t read the picture. Please check if the file is damaged.",
+    "ja": "写真を読めませんでした。ファイルが破損していることを確認してください。",
+    "zh": "我看不清图片。请检查文件是否损坏。"
+  },
+  "여백과 간격은 0 이상의 정수(px)로 적어 주세요.": {
+    "en": "Please write the margin and spacing as an integer (px) greater than or equal to 0.",
+    "ja": "余白と間隔は 0 以上の整数 (px) で書いてください。",
+    "zh": "请将边距和间距写为大于或等于 0 的整数 (px)。"
+  },
+  "칸 크기는 1px 이상의 정수로 적어 주세요.": {
+    "en": "Please enter the column size as an integer greater than 1px.",
+    "ja": "マスサイズは1px以上の整数で書き留めてください。",
+    "zh": "请输入大于 1 像素的整数列大小。"
+  },
+  "칸이 그림보다 커요. 칸 크기나 여백을 줄여 주세요.": {
+    "en": "The cell is larger than the image. Reduce the cell size or margins.",
+    "ja": "マスが画像より大きいです。マスサイズや余白を小さくしてください。",
+    "zh": "单元格大于图片。请减小格尺寸或边距。"
+  },
+  "격자의 열과 행은 1 이상의 정수로 적어 주세요.": {
+    "en": "Please write the columns and rows of the grid as integers greater than or equal to 1.",
+    "ja": "格子の列と行は 1 以上の整数で書き留めてください。",
+    "zh": "请将网格的列和行写为大于或等于1的整数。"
+  },
+  "칸이 1px보다 작아져요. 열이나 행 수를 줄여 주세요.": {
+    "en": "Cells would be smaller than 1px. Reduce the number of columns or rows.",
+    "ja": "マスが1pxより小さくなります。列数や行数を減らしてください。",
+    "zh": "单元格将小于 1px。请减少列数或行数。"
+  },
+  "{0}열 × {1}행 = {2}칸이에요. 그림 하나는 120칸까지 나눌 수 있어요. 칸을 크게 하거나 시트를 나눠 주세요.": {
+    "en": "{0} column × {1} row = {2} columns. One picture can be divided into up to 120 spaces. Please enlarge the cells or divide up the sheets.",
+    "ja": "{0}列×{1}行= {2}行です。図1つは120マスまで分けることができます。マスを大きくしたり、シートを分けてください。",
+    "zh": "{0} 列 × {1} 行 = {2} 列。一张图片最多可以分为120个空间。请放大单元格或分割表格。"
+  },
+  "그림이 모두 투명해요. 보이는 그림을 넣어 주세요.": {
+    "en": "All pictures are transparent. Please include the picture you see.",
+    "ja": "写真はすべて透明です。見える絵を入れてください。",
+    "zh": "所有图片都是透明的。请附上您看到的图片。"
+  },
+  "합친 프레임의 재생 시간이 1시간을 넘어요. 프레임 수를 늘리거나 원본의 재생 시간을 줄여 주세요.": {
+    "en": "The playback time of the combined frames exceeds 1 hour. Please increase the number of frames or reduce the playback time of the original.",
+    "ja": "合わせたフレームの再生時間が1時間を超えています。フレーム数を増やすか、元の再生時間を短くしてください。",
+    "zh": "组合帧的播放时间超过1小时。请增加原片的帧数或减少播放时间。"
+  },
+  "한 프레임의 재생 시간이 1시간을 넘어요. 원본의 프레임 시간을 줄여 주세요.": {
+    "en": "The playback time of one frame exceeds 1 hour. Please reduce the frame time of the original.",
+    "ja": "1フレームの再生時間が1時間を超えています。元のフレーム時間を短くしてください。",
+    "zh": "一帧的播放时间超过1小时。请减少原件的帧时间。"
+  },
+  "움직이는 그림의 프레임을 읽지 못했어요.": {
+    "en": "Could not read the frame of the moving picture.",
+    "ja": "動く絵のフレームを読み取れませんでした。",
+    "zh": "无法读取动态图像的帧。"
+  },
+  "프레임이 2000장을 넘는 그림은 넣을 수 없어요.": {
+    "en": "Pictures with more than 2000 frames cannot be included.",
+    "ja": "フレームが2000枚を超える絵は入れられません。",
+    "zh": "无法包含超过 2000 帧的图片。"
+  },
+  "움직이는 그림의 프레임 크기가 서로 달라요.": {
+    "en": "The frame sizes of the moving pictures are different.",
+    "ja": "動く画像のフレームサイズが異なります。",
+    "zh": "运动图像的帧尺寸不同。"
+  },
+  "프레임 {0}장 중 {1}장을 고르게 골라 넣었어요. 전체 재생 시간은 그대로예요.": {
+    "en": "I evenly selected {1} out of {0} frames. The overall playing time remains the same.",
+    "ja": "フレーム{0}枚のうち{1}枚を均等に選んで入れました。全体の再生時間はそのままです。",
+    "zh": "我从 {0} 个帧中均匀地选择了 {1} 个。总体播放时间保持不变。"
+  },
+  "8MB 이하 그림만 넣을 수 있어요.": {
+    "en": "Only images smaller than 8MB can be included.",
+    "ja": "8MB以下の画像だけ入れることができます。",
+    "zh": "只能包含小于 8MB 的图像。"
+  },
+  "이 기기에서는 움직이는 PNG·WebP를 읽지 못해 첫 장만 넣었어요. GIF나 스프라이트 시트로 바꾸면 움직임까지 넣을 수 있어요.": {
+    "en": "This device cannot decode animated PNG/WebP, so only the first frame was added. Convert to GIF or a sprite sheet to include animation.",
+    "ja": "この端末ではアニメーションPNG・WebPを読み込めないため、最初のフレームだけを入れました。GIFやスプライトシートに変換すると動きも入れられます。",
+    "zh": "此设备无法读取动态 PNG/WebP，因此仅添加了第一帧。转换为 GIF 或精灵图即可保留动画。"
+  },
+  "아틀라스 프레임이 {0}장인데 이 캐릭터에 남은 자리는 {1}장이에요.": {
+    "en": "The atlas has {0} frames, but this character has room for {1} more frames.",
+    "ja": "アトラスのフレームは{0}枚ですが、このキャラクターの残りは{1}フレームです。",
+    "zh": "图集包含 {0} 帧，但此角色仅剩余 {1} 帧空间。"
+  },
+  "아틀라스 프레임이 {0}장이에요. 그림 하나에는 120장까지 넣을 수 있으니 모션별로 나눠 내보내 주세요.": {
+    "en": "There are {0} atlas frames. One picture can contain up to 120 pictures, so please export them separately by motion.",
+    "ja": "アトラスフレームは{0}枚です。図1つには120枚まで入れることができるので、モーション別に分けてエクスポートしてください。",
+    "zh": "有 {0} 个图集框架。一张图片最多可以包含120张图片，因此请通过Motion分别导出。"
+  },
+  "'{0}' 프레임이 그림 밖을 가리켜요. JSON과 그림이 짝이 맞는지 확인해 주세요.": {
+    "en": "The frame '{0}' points outside the picture. Please check if the JSON and picture match.",
+    "ja": "'{0}'フレームが画像の外側を指しています。 JSONと画像が一致することを確認してください。",
+    "zh": "框架“{0}”指向图片外部。请检查JSON和图片是否匹配。"
+  },
+  "팩의 그림 데이터가 없어요.": {
+    "en": "There is no picture data for the pack.",
+    "ja": "パックの画像データがありません。",
+    "zh": "该包没有图片数据。"
+  },
+  "팩의 그림 데이터 형식이 올바르지 않아요.": {
+    "en": "The picture data format in the pack is incorrect.",
+    "ja": "パックの画像データ型が正しくありません。",
+    "zh": "包中的图片数据格式不正确。"
+  },
+  "팩의 그림 데이터를 읽지 못했어요.": {
+    "en": "Could not read the picture data in the pack.",
+    "ja": "パックの画像データを読み込めませんでした。",
+    "zh": "无法读取包中的图片数据。"
+  },
+  "팩의 그림 형식과 실제 파일이 달라요.": {
+    "en": "The picture format in the pack and the actual file are different.",
+    "ja": "パックの画像形式と実際のファイルが異なります。",
+    "zh": "压缩包中的图片格式与实际文件不同。"
+  },
+  "팩의 그림 크기 정보가 실제 파일과 달라요.": {
+    "en": "The picture size information in the pack is different from the actual file.",
+    "ja": "パックの画像サイズ情報が実際のファイルとは異なります。",
+    "zh": "包中的图片尺寸信息与实际文件不同。"
+  },
+  "팩의 그림 크기 또는 프레임 정보가 올바르지 않아요.": {
+    "en": "The picture size or frame information in the pack is incorrect.",
+    "ja": "パックの画像サイズまたはフレーム情報が正しくありません。",
+    "zh": "包中的图片尺寸或帧信息不正确。"
+  },
+  "팩의 그림 크기가 실제 그림과 달라요.": {
+    "en": "The size of the picture in the pack is different from the actual picture.",
+    "ja": "パックの画像サイズが実際の画像と異なります。",
+    "zh": "包装内图片尺寸与实际图片尺寸不同。"
+  },
+  "캐릭터 팩 파일이 너무 커요. 42MB 이하 파일을 넣어 주세요.": {
+    "en": "The character pack file is too large. Please choose a file up to 42MB.",
+    "ja": "キャラクターパックファイルが大きすぎます。42MB以下のファイルを選んでください。",
+    "zh": "角色包文件过大，请选择 42MB 以内的文件。"
+  },
+  "캐릭터 팩 JSON 파일을 읽지 못했어요.": {
+    "en": "Could not read the character pack JSON file.",
+    "ja": "キャラクターパックのJSONファイルを読み込めませんでした。",
+    "zh": "无法读取角色包 JSON 文件。"
+  },
+  "지원하는 캐릭터 팩 형식이 아니에요.": {
+    "en": "This character pack format is not supported.",
+    "ja": "対応していないキャラクターパック形式です。",
+    "zh": "不支持此角色包格式。"
+  },
+  "팩의 그림 목록이 맞지 않아요.": {
+    "en": "The picture list in the pack is incorrect.",
+    "ja": "パックの絵リストが合っていません。",
+    "zh": "包中的图片列表不正确。"
+  },
+  "내보낼 캐릭터 팩이 너무 커요.": {
+    "en": "The character pack is too large to export.",
+    "ja": "エクスポートするキャラクターパックが大きすぎます。",
+    "zh": "要导出的角色包过大。"
+  },
+  "캐릭터 그림을 읽지 못했어요. 그림을 다시 가져와 주세요.": {
+    "en": "I couldn’t read the character picture. Please bring the picture back.",
+    "ja": "キャラクターの絵を読めませんでした。絵を取り戻してください。",
+    "zh": "我无法读取角色图片。请把照片带回来。"
+  },
+  "그림 ID가 올바르지 않아요.": {
+    "en": "The picture ID is incorrect.",
+    "ja": "画像IDが正しくありません。",
+    "zh": "图片ID不正确。"
+  },
+  "그림 저장 크기는 30MB 이하여야 해요.": {
+    "en": "The image storage size must be less than 30MB.",
+    "ja": "画像保存サイズは30MB以下でなければなりません。",
+    "zh": "图像存储大小必须小于30MB。"
+  },
+  "그림 파일과 캐릭터 정보가 맞지 않아요.": {
+    "en": "The image file does not match the character metadata.",
+    "ja": "画像ファイルとキャラクター情報が一致しません。",
+    "zh": "图片文件与角色信息不匹配。"
+  },
+  "캐릭터 저장 목록을 읽지 못했어요.": {
+    "en": "Failed to read character save list.",
+    "ja": "キャラクター保存リストを読めませんでした。",
+    "zh": "读取角色保存列表失败。"
+  },
+  "다른 창이 캐릭터 저장소를 사용 중이에요. 다른 창을 닫고 다시 시도해 주세요.": {
+    "en": "Another window is using the character storage. Close the other window and try again.",
+    "ja": "別のウィンドウがキャラクターストレージを使用中です。別のウィンドウを閉じてやり直してください。",
+    "zh": "另一个窗口正在使用角色存储，请关闭其他窗口后重试。"
+  },
+  "캐릭터 목록 정보가 너무 커요. 프레임이나 캐릭터 수를 줄여 주세요.": {
+    "en": "Character library metadata is too large. Reduce the number of frames or characters.",
+    "ja": "キャラクター一覧のデータが大きすぎます。フレーム数やキャラクター数を減らしてください。",
+    "zh": "角色列表信息过大，请减少帧数或角色数量。"
+  },
+  "목록에 없는 그림은 저장할 수 없어요.": {
+    "en": "Pictures that are not in the list cannot be saved.",
+    "ja": "リストにない画像は保存できません。",
+    "zh": "无法保存不在列表中的图像。"
+  },
+  "기존 그림은 바꿔 쓸 수 없어요. 새 그림으로 가져와 주세요.": {
+    "en": "Existing pictures cannot be replaced. Please bring it as a new picture.",
+    "ja": "既存の絵は書き換えられません。新しい絵に持ってきてください。",
+    "zh": "无法替换现有图片。请把它作为新照片带来。"
+  },
+  "캐릭터 목록을 읽지 못했어요.": {
+    "en": "Could not load the character list.",
+    "ja": "キャラクター一覧を読み込めませんでした。",
+    "zh": "无法读取角色列表。"
+  },
+  "캐릭터를 저장하지 못했어요.": {
+    "en": "Could not save the character.",
+    "ja": "キャラクターを保存できませんでした。",
+    "zh": "无法保存角色。"
+  },
+  "{0}시": {
+    "en": "{0} o'clock",
+    "ja": "{0}時",
+    "zh": "{0} 点"
+  },
+  "항목 식별자": {
+    "en": "Item identifier",
+    "ja": "アイテム識別子",
+    "zh": "物品标识符"
+  },
+  "이름": {
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称"
+  },
+  "기록 종류": {
+    "en": "Record type",
+    "ja": "記録の種類",
+    "zh": "记录类型"
+  },
+  "메모": {
+    "en": "Memo",
+    "ja": "メモ",
+    "zh": "备忘录"
+  },
+  "시작 시각": {
+    "en": "Start time",
+    "ja": "開始時刻",
+    "zh": "开始时间"
+  },
+  "종료 시각": {
+    "en": "End time",
+    "ja": "終了時刻",
+    "zh": "结束时间"
+  },
+  "작업 시간": {
+    "en": "Working time",
+    "ja": "作業時間",
+    "zh": "工作时间"
+  },
+  "계획 날짜": {
+    "en": "Planning date",
+    "ja": "計画日",
+    "zh": "计划日期"
+  },
+  "목표 분": {
+    "en": "Target minutes",
+    "ja": "目標分",
+    "zh": "目标分钟数"
+  },
+  "목표 집중 횟수": {
+    "en": "Target focus count",
+    "ja": "目標集中回数",
+    "zh": "目标专注次数"
+  },
+  "보관 시각": {
+    "en": "Storage time",
+    "ja": "保管時刻",
+    "zh": "保存时间"
+  },
+  "집중 완료": {
+    "en": "Focus completed",
+    "ja": "集中完了",
+    "zh": "专注完成"
+  },
+  "작업 구간": {
+    "en": "Work section",
+    "ja": "作業区間",
+    "zh": "工作部分"
+  },
+  "루틴 사용": {
+    "en": "Use routines",
+    "ja": "ルーチンの使用",
+    "zh": "使用例程"
+  },
+  "반복 요일": {
+    "en": "Repeat day",
+    "ja": "繰り返し曜日",
+    "zh": "重复日"
+  },
+  "반복 주기": {
+    "en": "Repeat cycle",
+    "ja": "繰り返しサイクル",
+    "zh": "重复循环"
+  },
+  "색상": {
+    "en": "Color",
+    "ja": "カラー",
+    "zh": "颜色"
+  },
+  "뽀모도로": {
+    "en": "Pomodoro",
+    "ja": "ポモドーロ",
+    "zh": "番茄钟"
+  },
+  "스톱워치": {
+    "en": "Stopwatch",
+    "ja": "ストップウォッチ",
+    "zh": "秒表"
+  },
+  "직접 기록": {
+    "en": "Manual log",
+    "ja": "手動記録",
+    "zh": "手动记录"
+  },
+  "매일": {
+    "en": "Every day",
+    "ja": "毎日",
+    "zh": "每天"
+  },
+  "매주": {
+    "en": "Every week",
+    "ja": "毎週",
+    "zh": "每周"
+  },
+  "필드 없음": {
+    "en": "No field",
+    "ja": "フィールドなし",
+    "zh": "无字段"
+  },
+  "비어 있음": {
+    "en": "Empty",
+    "ja": "空",
+    "zh": "空"
+  },
+  "(빈 문자열)": {
+    "en": "(empty string)",
+    "ja": "(空の文字列)",
+    "zh": "（空字符串）"
+  },
+  "연결 이름을 찾지 못함": {
+    "en": "Connection name not found",
+    "ja": "接続名が見つかりません",
+    "zh": "未找到连接名称"
+  },
+  "빈 목록": {
+    "en": "Empty list",
+    "ja": "空のリスト",
+    "zh": "空列表"
+  },
+  "{0}회: {1}": {
+    "en": "{0} times: {1}",
+    "ja": "{0}回：{1}",
+    "zh": "{0} 次：{1}"
+  },
+  "예": {
+    "en": "Yes",
+    "ja": "はい",
+    "zh": "是"
+  },
+  "아니요": {
+    "en": "No",
+    "ja": "いいえ",
+    "zh": "否"
+  },
+  "병합 자료를 먼저 읽어 주세요.": {
+    "en": "Please read the merged material first.",
+    "ja": "マージ資料を先にお読みください。",
+    "zh": "请先阅读合并后的材料。"
+  },
+  "작업을 취소했어요.": {
+    "en": "The operation was cancelled.",
+    "ja": "仕事をキャンセルしました。",
+    "zh": "操作被取消。"
+  },
+  "백그라운드 작업을 시작하지 못했어요.": {
+    "en": "Failed to start background task.",
+    "ja": "バックグラウンドジョブを開始できませんでした。",
+    "zh": "启动后台任务失败。"
+  },
+  "자료를 처리하지 못했어요. 다시 시도해 주세요.": {
+    "en": "The data could not be processed. Please try again.",
+    "ja": "資料を処理できませんでした。もう一度お試しください。",
+    "zh": "无法处理数据。请再试一次。"
+  },
+  "GIF 파일을 끝까지 읽지 못했어요. 파일이 손상됐는지 확인해 주세요.": {
+    "en": "Could not read the GIF file until the end. Please check if the file is damaged.",
+    "ja": "GIFファイルを最後まで読めませんでした。ファイルが破損していることを確認してください。",
+    "zh": "直到最后都无法读取 GIF 文件。请检查文件是否损坏。"
+  },
+  "GIF 파일이 아니에요.": {
+    "en": "It’s not a GIF file.",
+    "ja": "GIFファイルではありません。",
+    "zh": "这不是 GIF 文件。"
+  },
+  "GIF 크기를 읽지 못했어요.": {
+    "en": "Failed to read GIF size.",
+    "ja": "GIFサイズを読み込めませんでした。",
+    "zh": "读取 GIF 大小失败。"
+  },
+  "GIF 색상표가 없어 그림을 읽지 못했어요.": {
+    "en": "I couldn't read the picture because there was no GIF color table.",
+    "ja": "GIFカラーパレットがないため、画像を読み取れませんでした。",
+    "zh": "我看不懂图片，因为没有 GIF 颜色表。"
+  },
+  "GIF 프레임이 너무 많아요.": {
+    "en": "There are too many GIF frames.",
+    "ja": "GIFフレームが多すぎます。",
+    "zh": "GIF 帧太多。"
+  },
+  "GIF 프레임을 읽지 못했어요.": {
+    "en": "Failed to read GIF frame.",
+    "ja": "GIFフレームを読み込めませんでした。",
+    "zh": "读取 GIF 帧失败。"
+  },
+  "움직이는 GIF가 너무 커요. 크기나 프레임 수를 줄여 주세요.": {
+    "en": "The moving GIF is too big. Please reduce the size or number of frames.",
+    "ja": "動くGIFが大きすぎます。サイズやフレーム数を減らしてください。",
+    "zh": "移动的 GIF 太大。请减少帧的大小或数量。"
+  },
+  "구글 연결을 완료하지 못했어요.": {
+    "en": "Google connection could not be completed.",
+    "ja": "Googleの接続を完了できませんでした。",
+    "zh": "Google 连接无法完成。"
+  },
+  "구글 드라이브 권한을 허용해야 동기화할 수 있어요. 다시 연결해서 권한을 체크해 주세요.": {
+    "en": "You must allow Google Drive permissions to sync. Please reconnect and check permissions.",
+    "ja": "Googleドライブの権限を許可する必要があります同期できます。再接続して権限をチェックしてください。",
+    "zh": "您必须允许 Google 云端硬盘权限才能同步。请重新连接并检查权限。"
+  },
+  "구글 연결을 완료하지 못했어요. (HTTP {0})": {
+    "en": "Google connection could not be completed. (HTTP {0})",
+    "ja": "Googleの接続を完了できませんでした。 (HTTP{0})",
+    "zh": "Google 连接无法完成。 （HTTP {0}）"
+  },
+  "구글 연결 응답을 확인하지 못했어요. 다시 시도해 주세요.": {
+    "en": "Could not confirm Google connection response. Please try again.",
+    "ja": "Googleの接続応答を確認できませんでした。もう一度お試しください。",
+    "zh": "无法确认 Google 连接响应。请再试一次。"
+  },
+  "구글 연결을 취소했어요.": {
+    "en": "I canceled the Google connection.",
+    "ja": "Googleの接続をキャンセルしました。",
+    "zh": "我取消了 Google 连接。"
+  },
+  "구글이 로그인 유지 정보를 주지 않았어요. 연결을 끊고 다시 연결해 주세요.": {
+    "en": "Google did not provide information about staying logged in. Please disconnect and reconnect.",
+    "ja": "Googleがログイン管理情報を提供していません。接続を切断して再接続してください。",
+    "zh": "Google 未提供有关保持登录状态的信息。请断开连接并重新连接。"
+  },
+  "구글 로그인 도구를 불러오지 못했어요. 네트워크를 확인해 주세요.": {
+    "en": "The Google login tool failed to load. Please check your network.",
+    "ja": "Googleログインツールを読み込めませんでした。ネットワークを確認してください。",
+    "zh": "Google 登录工具加载失败。请检查您的网络。"
+  },
+  "구글 로그인 창이 닫혔어요.": {
+    "en": "The Google login window closed.",
+    "ja": "Googleログインウィンドウが閉じました。",
+    "zh": "Google 登录窗口已关闭。"
+  },
+  "구글 로그인 창을 열지 못했어요. 팝업 차단을 확인해 주세요.": {
+    "en": "Failed to open Google login window. Please check your pop-up blocking.",
+    "ja": "Googleログインウィンドウを開けませんでした。ポップアップブロックを確認してください。",
+    "zh": "无法打开 Google 登录窗口。请检查您的弹出窗口阻止情况。"
+  },
+  "이 환경에서는 아직 구글 드라이브에 연결할 수 없어요.": {
+    "en": "You cannot yet connect to Google Drive in this environment.",
+    "ja": "この環境ではまだGoogleドライブに接続できません。",
+    "zh": "您尚无法在此环境中连接到 Google 云端硬盘。"
+  },
+  "병합 조건이 바뀌었어요.": {
+    "en": "Merge conditions have changed.",
+    "ja": "マージ条件が変わりました。",
+    "zh": "合并条件已更改。"
+  },
+  "슬림 바": {
+    "en": "Slim bar",
+    "ja": "スリムバー",
+    "zh": "细条模式"
+  },
+  "작업 이름과 시간을 한 줄로 간결하게": {
+    "en": "Concise task name and time in one line",
+    "ja": "ジョブ名と時間を1行で簡潔に",
+    "zh": "简洁的任务名称和时间一行"
+  },
+  "가로 카드": {
+    "en": "Wide card",
+    "ja": "横型カード",
+    "zh": "横向卡片"
+  },
+  "캐릭터와 타이머를 나란히 간결하게": {
+    "en": "Character and timer side by side",
+    "ja": "キャラクターとタイマーを並べて簡潔に",
+    "zh": "角色与计时器并排简洁显示"
+  },
+  "캐릭터 카드": {
+    "en": "Character card",
+    "ja": "キャラクターカード",
+    "zh": "角色卡片"
+  },
+  "큰 캐릭터와 함께 집중하는 작은 카드": {
+    "en": "Compact card for focusing with a large character",
+    "ja": "大きなキャラクターと集中する小さなカード",
+    "zh": "搭配大角色专注的小卡片"
+  },
+  "전역 단축키를 설정하지 못했어요. 앱을 다시 시작해 주세요.": {
+    "en": "Failed to set global shortcut key. Please restart the app.",
+    "ja": "グローバルショートカットを設定できませんでした。アプリを再起動してください。",
+    "zh": "全局快捷键设置失败。请重新启动应用程序。"
+  },
+  "저장되지 않은 변경 사항이 있어요": {
+    "en": "There are unsaved changes",
+    "ja": "保存されていない変更があります",
+    "zh": "有未保存的更改"
+  },
+  "그래도 창을 닫을까요?": {
+    "en": "Should I still close the window?",
+    "ja": "それでもウィンドウを閉じますか？",
+    "zh": "我还应该关闭窗口吗？"
+  },
+  "다른 창에서 데이터가 변경됐어요. 현재 작업을 백업한 뒤 사용할 데이터를 선택해 주세요.": {
+    "en": "Data was changed in another window. Please back up your current work and then select the data you want to use.",
+    "ja": "別のウィンドウでデータが変更されました。現在のジョブをバックアップした後、使用するデータを選択してください。",
+    "zh": "数据在另一个窗口中被更改。请备份您当前的工作，然后选择您要使用的数据。"
+  },
+  "저장된 데이터의 저장 정보를 읽지 못했어요.": {
+    "en": "The storage information of the saved data could not be read.",
+    "ja": "保存したデータの保存情報を読み込めませんでした。",
+    "zh": "无法读取已保存数据的存储信息。"
+  },
+  "다른 창이 저장소 업데이트를 막고 있어요. 다른 창을 닫고 다시 시도해 주세요.": {
+    "en": "Another window is blocking the repository update. Please close other windows and try again.",
+    "ja": "別のウィンドウがリポジトリの更新を妨げています。別のウィンドウを閉じてもう一度やり直してください。",
+    "zh": "另一个窗口正在阻止存储库更新。请关闭其他窗口并重试。"
+  },
+  "저장을 완료하지 못했어요.": {
+    "en": "The save could not be completed.",
+    "ja": "保存を完了できませんでした。",
+    "zh": "保存无法完成。"
+  },
+  "자동 백업을 만들지 못했어요.": {
+    "en": "Failed to create automatic backup.",
+    "ja": "自動バックアップを作成できませんでした。",
+    "zh": "创建自动备份失败。"
+  },
+  "저장 파일을 읽지 못했어요. 손상 원본을 내보내거나 별도 백업에서 복원해 주세요.": {
+    "en": "Failed to read save file. Please export the damaged original or restore from a separate backup.",
+    "ja": "保存ファイルを読み込めませんでした。破損したソースをエクスポートするか、別のバックアップから復元してください。",
+    "zh": "读取保存文件失败。请导出损坏的原始文件或从单独的备份中恢复。"
+  },
+  "저장 파일을 읽지 못했어요.": {
+    "en": "Failed to read save file.",
+    "ja": "保存ファイルを読み込めませんでした。",
+    "zh": "读取保存文件失败。"
+  },
+  "백업 시각을 읽지 못했어요. 이 백업은 복원할 수 없어요.": {
+    "en": "Failed to read backup time. This backup cannot be restored.",
+    "ja": "バックアップ時間を読み取れませんでした。このバックアップは復元できません。",
+    "zh": "读取备份时间失败。该备份无法恢复。"
+  },
+  "백업을 읽지 못했어요.": {
+    "en": "Failed to read backup.",
+    "ja": "バックアップを読み込めませんでした。",
+    "zh": "读取备份失败。"
+  },
+  "MP3, WAV, OGG, M4A, FLAC, WEBM 파일을 골라 주세요.": {
+    "en": "Please select MP3, WAV, OGG, M4A, FLAC, WEBM files.",
+    "ja": "MP3、WAV、OGG、M4A、FLAC、WEBMファイルを選んでください。",
+    "zh": "请选择 MP3、WAV、OGG、M4A、FLAC、WEBM 文件。"
+  },
+  "소리 하나는 10MB 이하여야 해요.": {
+    "en": "One sound must be less than 10MB.",
+    "ja": "音一つは10MB以下でなければなりません。",
+    "zh": "一首声音必须小于10MB。"
+  },
+  "'{0}'을 재생할 수 없어요. 다른 형식으로 저장해 주세요.": {
+    "en": "‘{0}’ cannot be played. Please save it in a different format.",
+    "ja": "'{0}'を再生できません。別の形式で保存してください。",
+    "zh": "无法播放“{0}”。请以其他格式保存。"
+  },
+  "소리는 0.01초 이상, 5분 이하여야 해요.": {
+    "en": "The sound must be at least 0.01 seconds and under 5 minutes.",
+    "ja": "音は0.01秒以上、5分以下でなければなりません。",
+    "zh": "声音必须至少为 0.01 秒且少于 5 分钟。"
+  },
+  "새 소리": {
+    "en": "Bird sounds",
+    "ja": "新しい音",
+    "zh": "鸟叫声"
+  },
+  "사운드팩 파일이 너무 커요. 최대 60MB의 소리를 담을 수 있어요.": {
+    "en": "The sound pack file is too large. It can contain up to 60MB of sound.",
+    "ja": "サウンドパックファイルが大きすぎます。最大60MBの音を収めることができます。",
+    "zh": "声音包文件太大。它最多可包含 60MB 的声音。"
+  },
+  "사운드팩 JSON 파일을 읽지 못했어요.": {
+    "en": "Failed to read the sound pack JSON file.",
+    "ja": "サウンドパックJSONファイルを読み込めませんでした。",
+    "zh": "无法读取声音包 JSON 文件。"
+  },
+  "몰입로그 사운드팩 파일을 골라 주세요.": {
+    "en": "Please select the Molliplog sound pack file.",
+    "ja": "Molliplogサウンドパックファイルを選んでください。",
+    "zh": "请选择 Molliplog 声音包文件。"
+  },
+  "'{0}' 소리를 재생할 수 없어요.": {
+    "en": "The sound '{0}' cannot be played.",
+    "ja": "'{0}' 音を再生できません。",
+    "zh": "无法播放声音“{0}”。"
+  },
+  "'{0}' 소리의 길이 정보가 맞지 않아요.": {
+    "en": "The length information for the sound '{0}' is incorrect.",
+    "ja": "'{0}' 音の長さ情報が合っていません。",
+    "zh": "声音“{0}”的长度信息不正确。"
+  },
+  "다른 창에서 사운드가 바뀌었어요. 다시 불러온 뒤 저장해 주세요.": {
+    "en": "The sound changed in different windows. Please reload and save.",
+    "ja": "別のウィンドウでサウンドが変わりました。再度呼び出して保存してください。",
+    "zh": "不同窗口的声音有变化。请重新加载并保存。"
+  },
+  "사운드 저장소를 여는 중이에요. 다른 창을 닫고 다시 시도해 주세요.": {
+    "en": "Opening the sound storage. Please close other windows and try again.",
+    "ja": "サウンドストアを開いています。別のウィンドウを閉じてもう一度やり直してください。",
+    "zh": "打开声音存储。请关闭其他窗口并重试。"
+  },
+  "사운드 목록을 먼저 불러와 주세요.": {
+    "en": "Please load the sound list first.",
+    "ja": "サウンドリストを先に呼び出してください。",
+    "zh": "请先加载声音列表。"
+  },
+  "저장된 데이터를 읽지 못했어요. 원본을 보호하기 위해 자동 저장을 멈췄어요.": {
+    "en": "Failed to read saved data. I stopped auto-saving to protect the original.",
+    "ja": "保存したデータを読み込めませんでした。原稿を保護するために自動保存を停止しました。",
+    "zh": "读取保存数据失败。我停止自动保存以保护原始内容。"
+  },
+  "변경 사항을 저장하지 못했어요. 백업을 내보내고 저장 공간이나 브라우저 설정을 확인해 주세요.": {
+    "en": "Failed to save changes. Please export a backup and check your storage space or browser settings.",
+    "ja": "変更を保存できませんでした。バックアップをエクスポートし、保存スペースやブラウザの設定を確認してください。",
+    "zh": "无法保存更改。请导出备份并检查您的存储空间或浏览器设置。"
+  },
+  "몰입로그 백업 형식이 올바르지 않아요. 기존 데이터는 유지돼요.": {
+    "en": "Molliplog backup format is incorrect. Existing data is maintained.",
+    "ja": "Molliplogのバックアップ形式が正しくありません。既存のデータは維持されます。",
+    "zh": "Molliplog备份格式不正确。现有数据得到维护。"
+  },
+  "지원하지 않는 백업 버전이에요. 기존 데이터는 유지돼요.": {
+    "en": "This backup version is not supported. Existing data is maintained.",
+    "ja": "サポートしていないバックアップバージョンです。既存のデータは維持されます。",
+    "zh": "不支持此备份版本。现有数据得到维护。"
+  },
+  "JSON 백업 파일을 읽지 못했어요. 기존 데이터는 유지돼요.": {
+    "en": "Failed to read JSON backup file. Existing data is maintained.",
+    "ja": "JSONバックアップファイルを読み込めませんでした。既存のデータは維持されます。",
+    "zh": "读取 JSON 备份文件失败。现有数据得到维护。"
+  },
+  "작업": {
+    "en": "Operations",
+    "ja": "アクション",
+    "zh": "行动"
+  },
+  "구글 연결이 만료됐어요. 다시 연결해 주세요.": {
+    "en": "Google connection has expired. Please reconnect.",
+    "ja": "Googleの接続が期限切れです。再接続してください。",
+    "zh": "Google 连接已过期。请重新连接。"
+  },
+  "구글 드라이브 접근 권한을 확인해 주세요. 연결을 끊고 다시 연결하면 권한을 다시 물어봐요.": {
+    "en": "Please check your Google Drive access permissions. If you disconnect and reconnect, it will ask for permission again.",
+    "ja": "Googleドライブのアクセス権を確認してください。接続を切断して再接続したら、権限を尋ねてください。",
+    "zh": "请检查您的 Google 云端硬盘访问权限。如果您断开连接并重新连接，它将再次请求许可。"
+  },
+  "구글 드라이브가 잠시 응답하지 않아요. 잠시 뒤 다시 시도해 주세요.": {
+    "en": "Google Drive stops responding for a while. Please try again later.",
+    "ja": "Googleドライブがしばらく応答しません。しばらくしてからもう一度お試しください。",
+    "zh": "Google 云端硬盘暂时停止响应。请稍后重试。"
+  },
+  "구글 드라이브 요청을 완료하지 못했어요. (HTTP {0})": {
+    "en": "The Google Drive request could not be completed. (HTTP {0})",
+    "ja": "Googleドライブのリクエストを完了できませんでした。 (HTTP{0})",
+    "zh": "无法完成 Google 云端硬盘请求。 （HTTP {0}）"
+  },
+  "드라이브 파일 목록을 모두 읽지 못했어요. 다시 시도해 주세요.": {
+    "en": "The entire drive file list could not be read. Please try again.",
+    "ja": "ドライブファイルのリストをすべて読み込めませんでした。もう一度お試しください。",
+    "zh": "无法读取整个驱动器文件列表。请再试一次。"
+  },
+  "드라이브 파일 응답을 읽지 못했어요.": {
+    "en": "Failed to read drive file response.",
+    "ja": "ドライブファイルの応答を読み込めませんでした。",
+    "zh": "无法读取驱动器文件响应。"
+  },
+  "드라이브 페이지 정보를 읽지 못했어요.": {
+    "en": "Failed to read drive page information.",
+    "ja": "ドライブページ情報を読み取れませんでした。",
+    "zh": "读取驱动器页面信息失败。"
+  },
+  "드라이브 파일 목록이 반복돼요. 다시 시도해 주세요.": {
+    "en": "The drive file list is repeated. Please try again.",
+    "ja": "ドライブファイルのリストが繰り返されます。もう一度お試しください。",
+    "zh": "驱动器文件列表重复。请再试一次。"
+  },
+  "{0}. 기기의 메모리를 보호하려고 전체 확인을 중단했어요. 일부 파일만 합치지는 않았으며 드라이브 원본과 이 기기의 기록은 그대로예요. 현재 한 파일 64 MiB, 전체 원본 본문 128 MiB까지 확인할 수 있어요. 지금은 각 기기의 백업 내보내기·불러오기로 자료를 옮겨 주세요.": {
+    "en": "{0}. We stopped the entire check to protect your device's memory. Some files have not been merged, and the original drive and record of this device are intact. Currently, you can check up to 64 MiB of one file and 128 MiB of the entire original text. For now, please transfer the data using backup export/import for each device.",
+    "ja": "{0}。デバイスのメモリを保護しようと全体の確認を中断しました。一部のファイルだけが統合されておらず、ドライブソースと本機の記録はそのままです。現在1つのファイル64 MiB、フルオリジナルボディ128 MiBまで確認できます。今は各機器のバックアップエクスポート・インポートに資料を移してください。",
+    "zh": "{0}。我们停止了整个检查以保护您设备的内存。部分文件尚未合并，该设备的原始驱动器和记录完好无损。目前，您最多可以检查一个文件的 64 MiB 和整个原始文本的 128 MiB。目前，请使用每个设备的备份导出/导入来传输数据。"
+  },
+  "백업의 읽기 용량 한도를 넘었어요": {
+    "en": "The read capacity limit of the backup has been exceeded.",
+    "ja": "バックアップの読み取り容量制限を超えました",
+    "zh": "已超出备份的读取容量限制。"
+  },
+  "검사를 통과한 백업을 하나 이상 선택해 주세요.": {
+    "en": "Please select at least one backup that has passed the check.",
+    "ja": "検査に合格したバックアップを 1 つ以上選択してください。",
+    "zh": "请至少选择一个已通过检查的备份。"
+  },
+  "전체 백업의 읽기 용량 한도를 넘었어요": {
+    "en": "The read capacity limit of the entire backup has been exceeded.",
+    "ja": "フルバックアップの読み取り容量制限を超えました",
+    "zh": "已超出整个备份的读取容量限制。"
+  },
+  "읽지 못한 원본을 확인하고 정상 백업을 명시적으로 선택해 주세요.": {
+    "en": "Please check the unreadable source and explicitly select a normal backup.",
+    "ja": "読み取れなかった原稿を確認し、正常バックアップを明示的に選択してください。",
+    "zh": "请检查不可读的来源并明确选择正常备份。"
+  },
+  "새 원본을 추가하면 동기화 읽기 용량 한도를 넘어요": {
+    "en": "Adding a new source exceeds the sync read capacity limit",
+    "ja": "新しいソースを追加すると、同期読み取り容量の制限を超えています",
+    "zh": "添加新源超出同步读取容量限制"
+  },
+  "안전한 드라이브 업로드 주소를 받지 못했어요.": {
+    "en": "I did not receive a secure drive upload address.",
+    "ja": "安全なドライブアップロードアドレスを受け取りませんでした。",
+    "zh": "我没有收到安全驱动器上传地址。"
+  },
+  "드라이브가 업로드 구간을 확인하지 못했어요. 기존 백업은 유지돼요. 다시 동기화해 주세요.": {
+    "en": "The drive could not confirm the upload section. Existing backups are maintained. Please sync again.",
+    "ja": "ドライブがアップロード期間を確認できませんでした。既存のバックアップは維持されます。もう一度同期してください。",
+    "zh": "驱动器无法确认上传部分。保留现有备份。请再次同步。"
+  },
+  "업로드 결과를 확인하지 못했어요. 드라이브 상태를 다시 확인해 주세요.": {
+    "en": "Could not confirm the upload result. Please check the drive status again.",
+    "ja": "アップロード結果を確認できませんでした。ドライブの状態をもう一度確認してください。",
+    "zh": "无法确认上传结果。请再次检查驱动器状态。"
+  },
+  "업로드 자료를 먼저 준비해 주세요.": {
+    "en": "Please prepare upload materials first.",
+    "ja": "アップロード資料をまず準備してください。",
+    "zh": "请先准备好上传材料。"
+  },
+  "백업 형식을 확인하지 못했어요.": {
+    "en": "Failed to confirm backup format.",
+    "ja": "バックアップ形式を確認できませんでした。",
+    "zh": "无法确认备份格式。"
+  },
+  "드라이브 확인을 취소했어요.": {
+    "en": "I canceled the drive verification.",
+    "ja": "ドライブの確認をキャンセルしました。",
+    "zh": "我取消了驱动器验证。"
+  },
+  "백업 검사 작업을 실행하지 못했어요. 다시 시도해 주세요.": {
+    "en": "Failed to run backup check job. Please try again.",
+    "ja": "バックアップチェックジョブを実行できませんでした。もう一度お試しください。",
+    "zh": "无法运行备份检查作业。请再试一次。"
+  },
+  "드라이브 백업 JSON을 읽지 못했어요. 기존 기록은 유지돼요.": {
+    "en": "Failed to read drive backup JSON. Existing records are maintained.",
+    "ja": "ドライブバックアップJSONを読み込めませんでした。既存の記録は維持されます。",
+    "zh": "无法读取驱动器备份 JSON。保留现有记录。"
+  },
+  "업로드한 백업의 내용이 일치하지 않아요. 성공으로 처리하지 않았어요. 기존 파일은 유지돼요.": {
+    "en": "The contents of the uploaded backup do not match. I didn't treat it as a success. Existing files are maintained.",
+    "ja": "アップロードしたバックアップの内容が一致しません。成功として扱っていませんでした。既存のファイルは維持されます。",
+    "zh": "上传的备份内容不匹配。我并没有把它视为成功。现有文件得到维护。"
+  },
+  "동기화 작업을 취소했어요.": {
+    "en": "The synchronization operation was cancelled.",
+    "ja": "同期操作をキャンセルしました。",
+    "zh": "同步操作被取消。"
+  },
+  "업로드 자료를 처리하지 못했어요.": {
+    "en": "Failed to process upload data.",
+    "ja": "アップロードデータを処理できませんでした。",
+    "zh": "处理上传数据失败。"
+  },
+  "업로드 자료 검사가 아직 진행 중이에요.": {
+    "en": "Upload data checking is still in progress.",
+    "ja": "アップロードデータチェックはまだ進行中です。",
+    "zh": "上传数据检查仍在进行中。"
+  },
+  "업로드 자료를 준비하지 못했어요.": {
+    "en": "Could not prepare upload data.",
+    "ja": "アップロード資料を準備できませんでした。",
+    "zh": "无法准备上传数据。"
+  },
+  "1분 미만": {
+    "en": "Under 1 min",
+    "ja": "1分未満",
+    "zh": "不足1分钟"
+  },
+  "{0}시간": {
+    "en": "{0} h",
+    "ja": "{0}時間",
+    "zh": "{0}小时"
+  },
+  "{0}시간 {1}분": {
+    "en": "{0} h {1} min",
+    "ja": "{0}時間{1}分",
+    "zh": "{0}小时{1}分钟"
+  },
+  "오늘 집중 총합": {
+    "en": "Today's Focus Total",
+    "ja": "今日集中総合",
+    "zh": "今日专注总计"
+  },
+  "인증 이미지를 만들지 못했어요.": {
+    "en": "Failed to create authentication image.",
+    "ja": "認証イメージを作成できませんでした。",
+    "zh": "创建认证图像失败。"
+  },
+  "PNG를 만들지 못했어요.": {
+    "en": "Failed to create PNG.",
+    "ja": "PNGを作成できませんでした。",
+    "zh": "创建 PNG 失败。"
+  },
+  "저장한 배경을 읽지 못했어요. 다시 열어 주세요.": {
+    "en": "The saved background could not be read. Please open it again.",
+    "ja": "保存した背景を読めませんでした。もう一度開いてください。",
+    "zh": "无法读取保存的背景。请再次打开。"
+  },
+  "배경을 저장하지 못했어요. 저장 공간을 확인한 뒤 다시 선택해 주세요.": {
+    "en": "Failed to save background. Please check the storage space and select again.",
+    "ja": "背景を保存できませんでした。保存スペースを確認してからもう一度選択してください。",
+    "zh": "保存背景失败。请检查存储空间并重新选择。"
+  },
+  "캐릭터 팩 형식이 올바르지 않아요.": {
+    "en": "Invalid character pack format.",
+    "ja": "キャラクターパックの形式が正しくありません。",
+    "zh": "角色包格式不正确。"
+  },
+  "그림 하나에는 120장까지 넣을 수 있어요.": {
+    "en": "One picture can contain up to 120 pictures.",
+    "ja": "図の1つには120枚まで入れることができます。",
+    "zh": "一张图片最多可以包含120张图片。"
+  },
+  "그림 크기가 격자로 정확히 나누어져야 해요.": {
+    "en": "The picture size must be accurately divided into grids.",
+    "ja": "画像サイズを格子で正確に分割する必要があります。",
+    "zh": "图片尺寸必须精确划分为网格。"
+  },
+  "저장된 한 프레임은 256px 이하여야 해요.": {
+    "en": "One saved frame must be 256px or less.",
+    "ja": "保存された1フレームは256px以下でなければなりません。",
+    "zh": "保存的一帧必须为 256px 或更小。"
+  },
+  "모션은 그림 하나에 64개까지 넣을 수 있어요.": {
+    "en": "Up to 64 motions can be included in one picture.",
+    "ja": "モーションは図の一つに64個まで入れることができます。",
+    "zh": "一张图像中最多可包含 64 个动作。"
+  },
+  "모션 이름은 1~40자여야 해요.": {
+    "en": "Motion name must be 1 to 40 characters long.",
+    "ja": "モーション名は1〜40文字でなければなりません。",
+    "zh": "动作名称的长度必须为 1 到 40 个字符。"
+  },
+  "모션 하나에는 1~120장을 넣을 수 있어요.": {
+    "en": "One motion can have 1 to 120 frames.",
+    "ja": "1つのモーションには1～120フレーム入れられます。",
+    "zh": "单个动作可包含 1 至 120 帧。"
+  },
+  "모션 칸이 그림의 사용 가능한 칸을 벗어났어요.": {
+    "en": "A motion cell is outside the available cells of the image.",
+    "ja": "モーションのマスが画像の利用可能な範囲を超えています。",
+    "zh": "动作格超出了图片可用的格范围。"
+  },
+  "상태별 크기·위치 보정 형식이 올바르지 않아요.": {
+    "en": "The size/position correction format for each state is incorrect.",
+    "ja": "状態別サイズ・位置補正形式が正しくありません。",
+    "zh": "每个状态的尺寸/位置校正格式不正确。"
+  },
+  "상태별 크기는 50~150%, 위치는 -60~60 사이여야 해요.": {
+    "en": "The size of each state must be between 50 and 150%, and the position must be between -60 and 60.",
+    "ja": "状態別サイズは50～150%、位置は-60～60の間でなければなりません。",
+    "zh": "每个状态的大小必须在 50 到 150% 之间，位置必须在 -60 到 60 之间。"
+  },
+  "캐릭터 이름은 1~60자로 입력해 주세요.": {
+    "en": "Please enter 1 to 60 characters for the character name.",
+    "ja": "キャラクター名は1～60文字で入力してください。",
+    "zh": "请输入 1 至 60 个字符的角色名称。"
+  },
+  "그림 ID가 겹쳐요.": {
+    "en": "Picture IDs overlap.",
+    "ja": "画像IDが重なっています。",
+    "zh": "图片 ID 重叠。"
+  },
+  "캐릭터 저장 공간은 30MB까지 쓸 수 있어요.": {
+    "en": "Each character can use up to 30MB of storage.",
+    "ja": "キャラクターの保存容量は30MBまでです。",
+    "zh": "单个角色的存储空间上限为 30MB。"
+  },
+  "대기 그림을 지정해 주세요.": {
+    "en": "Please specify a standby picture.",
+    "ja": "待機画像を指定してください。",
+    "zh": "请指定待机图片。"
+  },
+  "상태에 연결된 그림을 찾지 못했어요.": {
+    "en": "Could not find picture associated with state.",
+    "ja": "ステータスにリンクされている画像が見つかりませんでした。",
+    "zh": "找不到与状态相关的图片。"
+  },
+  "한 상태에는 1~120장을 넣을 수 있어요.": {
+    "en": "One state can have 1 to 120 frames.",
+    "ja": "1つの状態には1～120フレーム入れられます。",
+    "zh": "单个状态可包含 1 至 120 帧。"
+  },
+  "상태 프레임이 그림의 사용 가능한 칸을 벗어났어요.": {
+    "en": "The status frame is outside the available space in the picture.",
+    "ja": "ステータスフレームが画像の空き枠を超えています。",
+    "zh": "状态框超出了图片中的可用空间。"
+  },
+  "캐릭터는 {0}개까지 보관할 수 있어요.": {
+    "en": "You can store up to {0} characters.",
+    "ja": "キャラクターは{0}個まで保管できます。",
+    "zh": "最多可保存 {0} 个角色。"
+  },
+  "캐릭터 ID가 겹쳐요.": {
+    "en": "Character IDs overlap.",
+    "ja": "キャラクターIDが重なっています。",
+    "zh": "角色ID重叠。"
+  },
+  "캐릭터 보관함은 128MB까지 쓸 수 있어요.": {
+    "en": "The character library can use up to 128MB.",
+    "ja": "キャラクターライブラリは128MBまで使用できます。",
+    "zh": "角色库最多可使用 128MB。"
+  },
+  "선택한 캐릭터를 찾지 못했어요.": {
+    "en": "Could not find the selected character.",
+    "ja": "選択したキャラクターが見つかりませんでした。",
+    "zh": "找不到所选角色。"
+  },
+  "{0} {1}행": {
+    "en": "Line {0} {1}",
+    "ja": "{0} {1}行",
+    "zh": "第 {0} {1} 行"
+  },
+  "{0} 전체": {
+    "en": "{0} All",
+    "ja": "{0} 全体",
+    "zh": "{0} 全部"
+  },
+  "캐릭터 그림 크기가 달라요.": {
+    "en": "The size of the character pictures is different.",
+    "ja": "キャラクターの絵のサイズが異なります。",
+    "zh": "角色图片的尺寸不同。"
+  },
+  "CharacterProvider 안에서 캐릭터를 사용할 수 있어요.": {
+    "en": "Characters must be used inside CharacterProvider.",
+    "ja": "キャラクターは CharacterProvider 内で使用してください。",
+    "zh": "必须在 CharacterProvider 内使用角色。"
+  },
+  "캐릭터 보관함을 읽지 못했어요.": {
+    "en": "Failed to read character archive.",
+    "ja": "キャラクターライブラリを読めませんでした。",
+    "zh": "读取角色存档失败。"
+  },
+  "캐릭터 보관함을 먼저 다시 불러와 주세요.": {
+    "en": "Please reload the character archive first.",
+    "ja": "キャラクターライブラリを先に呼び戻してください。",
+    "zh": "请先重新加载角色存档。"
+  },
+  "캐릭터를 저장하지 못했어요. 기존 캐릭터는 유지돼요.": {
+    "en": "Could not save the character. Existing characters are maintained.",
+    "ja": "キャラクターを保存できませんでした。既存のキャラクターは維持されます。",
+    "zh": "无法保存角色。现有角色将被保留。"
+  },
+  "다른 창에서 이 캐릭터를 고치거나 지웠어요. 편집 창을 닫고 최신 캐릭터를 다시 열어 주세요.": {
+    "en": "Another window edited or deleted this character. Close the editor and reopen the latest version.",
+    "ja": "別のウィンドウでこのキャラクターが変更または削除されました。編集画面を閉じて最新のキャラクターを開き直してください。",
+    "zh": "另一个窗口已修改或删除该角色。请关闭编辑窗口并重新打开最新版本。"
+  },
+  "캐릭터 보관함을 불러오는 중이에요.": {
+    "en": "Loading the character archive.",
+    "ja": "キャラクターライブラリを呼んでいます。",
+    "zh": "加载角色存档。"
+  },
+  "캐릭터 선택이 바뀌었어요.": {
+    "en": "Character selection has changed.",
+    "ja": "キャラクター選択が変わりました。",
+    "zh": "角色选择已更改。"
+  },
+  "{0} · {1} — 몰입로그": {
+    "en": "{0} · {1} — Molliplog",
+    "ja": "{0} · {1} - Molliplog",
+    "zh": "{0} · {1} — Molliplog"
+  },
+  "전역 단축키를 등록하지 못했어요: {0}": {
+    "en": "Failed to register global shortcut: {0}",
+    "ja": "グローバルショートカットを登録できませんでした：{0}",
+    "zh": "无法注册全局快捷方式：{0}"
+  },
+  "저장 문제를 해결한 뒤 미니 모드를 사용할 수 있어요.": {
+    "en": "You can use mini mode after solving the save problem.",
+    "ja": "保存の問題を解決した後、ミニモードを使用できます。",
+    "zh": "解决保存问题后即可使用迷你模式。"
+  },
+  "창 모드를 바꾸지 못했어요. 다시 시도해 주세요.": {
+    "en": "Could not change window mode. Please try again.",
+    "ja": "ウィンドウモードを変更できませんでした。もう一度お試しください。",
+    "zh": "无法更改窗口模式。请再试一次。"
+  },
+  "저장소를 열지 못했어요. 원본을 보호하기 위해 자동 저장을 멈췄어요. {0}": {
+    "en": "Failed to open the repository. I stopped auto-saving to protect the original. {0}",
+    "ja": "リポジトリを開けませんでした。原稿を保護するために自動保存を停止しました。 {0}",
+    "zh": "无法打开存储库。我停止自动保存以保护原始内容。 {0}"
+  },
+  "저장소 연결이 종료됐어요.": {
+    "en": "The storage connection was terminated.",
+    "ja": "リポジトリ接続が終了しました。",
+    "zh": "存储连接已终止。"
+  },
+  "변경 사항을 저장하지 못했어요. 현재 데이터를 백업하고 저장 공간이나 권한을 확인해 주세요.": {
+    "en": "Failed to save changes. Please back up your current data and check your storage space and permissions.",
+    "ja": "変更を保存できませんでした。現在のデータをバックアップし、ストレージスペースや権限を確認してください。",
+    "zh": "无法保存更改。请备份您当前的数据并检查您的存储空间和权限。"
+  },
+  "최신 저장본을 읽지 못했어요. 현재 데이터는 유지돼요.": {
+    "en": "Failed to read latest save. Current data is maintained.",
+    "ja": "最新のストレージを読み込めませんでした。現在のデータは維持されます。",
+    "zh": "无法读取最新保存。保留当前数据。"
+  },
+  "다른 창의 저장 데이터를 읽지 못했어요.": {
+    "en": "Failed to read saved data from other windows.",
+    "ja": "他のウィンドウの保存データを読み込めませんでした。",
+    "zh": "无法从其他窗口读取保存的数据。"
+  },
+  "프로그램·입력 상태를 확인하지 못해 시간 측정을 기다리고 있어요. 자동으로 다시 연결해요.": {
+    "en": "Waiting for time measurement because the program/input status could not be confirmed. It automatically reconnects.",
+    "ja": "プログラム・入力状態が確認できず、時間測定を待っています。自動的に再接続します。",
+    "zh": "由于无法确认程序/输入状态，正在等待时间测量。它会自动重新连接。"
+  },
+  "프로그램·입력 감지를 연결하지 못했어요. 자동으로 다시 연결해요.": {
+    "en": "Failed to connect program/input detection. It automatically reconnects.",
+    "ja": "プログラム・入力検知を接続できませんでした。自動的に再接続します。",
+    "zh": "连接程序/输入检测失败。它会自动重新连接。"
+  },
+  "집중 끝": {
+    "en": "End of concentration",
+    "ja": "集中終了",
+    "zh": "集中结束"
+  },
+  " 시작": {
+    "en": " started",
+    "ja": " 開始",
+    "zh": " 开始"
+  },
+  "{0} · {1} {2}분{3}": {
+    "en": "{0} · {1} {2} minutes{3}",
+    "ja": "{0} · {1} {2}分{3}",
+    "zh": "{0} · {1} {2} 分钟{3}"
+  },
+  "휴식 끝": {
+    "en": "End of break",
+    "ja": "休憩終了",
+    "zh": "休息结束"
+  },
+  "{0} · 다시 집중할 시간이에요": {
+    "en": "{0} · Time to refocus",
+    "ja": "{0}・また集中する時間です",
+    "zh": "{0} · 是时候重新集中注意力了"
+  },
+  "타이머 끝": {
+    "en": "Timer ends",
+    "ja": "タイマー終了",
+    "zh": "计时器结束"
+  },
+  "{0} · {1}분이 지났어요": {
+    "en": "{0} · {1} minutes have passed",
+    "ja": "{0}・{1}分が過ぎました",
+    "zh": "{0} · {1} 分钟已过去"
+  },
+  "집중 목표 달성": {
+    "en": "Achieving focused goals",
+    "ja": "集中目標達成",
+    "zh": "实现重点目标"
+  },
+  "{0} · 초과 집중을 이어가요. 준비되면 휴식을 시작하세요.": {
+    "en": "{0} · Continue to focus excessively. When you're ready, start relaxing.",
+    "ja": "{0} ・過剰集中を続けます。準備ができたら休憩を始めてください。",
+    "zh": "{0} · 继续过度集中注意力。准备好后，开始放松。"
+  },
+  "짧은 휴식": {
+    "en": "Short break",
+    "ja": "短い休憩",
+    "zh": "短休息"
+  },
+  "긴 휴식": {
+    "en": "Long break",
+    "ja": "長い休憩",
+    "zh": "长休息"
+  },
+  "실행 중": {
+    "en": "Running",
+    "ja": "実行中",
+    "zh": "运行中"
+  },
+  "입력 대기": {
+    "en": "Wait for input",
+    "ja": "入力待ち",
+    "zh": "等待输入"
+  },
+  "프로그램 대기": {
+    "en": "Program standby",
+    "ja": "プログラム待ち",
+    "zh": "程序待机"
+  },
+  "타이머 시작": {
+    "en": "Start timer",
+    "ja": "タイマー開始",
+    "zh": "启动计时器"
+  },
+  "다시 시작": {
+    "en": "Restart",
+    "ja": "再起動",
+    "zh": "重启"
+  },
+  "스톱워치 저장": {
+    "en": "Save stopwatch",
+    "ja": "ストップウォッチを保存",
+    "zh": "保存秒表"
+  },
+  "단계 바꾸기": {
+    "en": "Change steps",
+    "ja": "ステップの変更",
+    "zh": "更改步骤"
+  },
+  "휴식 완료": {
+    "en": "Rest complete",
+    "ja": "休憩完了",
+    "zh": "休息完成"
+  },
+  "타이머 완료": {
+    "en": "Timer completed",
+    "ja": "タイマー完了",
+    "zh": "计时器完成"
+  },
+  "집중 중 반복": {
+    "en": "Repeat while concentrating",
+    "ja": "集中中繰り返し",
+    "zh": "集中注意力重复"
+  },
+  "사운드팩 정보가 올바르지 않아요. 파일과 재생 구간을 확인해 주세요.": {
+    "en": "Sound pack information is incorrect. Please check the file and playback section.",
+    "ja": "サウンドパック情報が正しくありません。ファイルと再生区間を確認してください。",
+    "zh": "声音包信息不正确。请检查文件和播放部分。"
+  },
+  "사운드 목록을 다시 불러온 뒤 저장해 주세요.": {
+    "en": "Please reload the sound list and save it.",
+    "ja": "サウンドリストを再度呼び出して保存してください。",
+    "zh": "请重新加载声音列表并保存。"
+  },
+  "다른 창에서 이 사운드팩을 고치거나 지웠어요. 편집 창을 닫고 최신 사운드팩을 다시 열어 주세요.": {
+    "en": "I edited or deleted this sound pack in another window. Close the editing window and reopen the latest sound pack.",
+    "ja": "別のウィンドウでこのサウンドパックを修正または消去しました。編集ウィンドウを閉じて、最新のサウンドパックをもう一度開きます。",
+    "zh": "我在另一个窗口中编辑或删除了该声音包。关闭编辑窗口并重新打开最新的声音包。"
+  },
+  "StoreProvider 안에서만 쓸 수 있어요": {
+    "en": "Can only be used within StoreProvider",
+    "ja": "StoreProvider内でのみ書けます。",
+    "zh": "只能在 StoreProvider 内使用"
+  },
+  "측정 시간을 기록하고 초기화했어요": {
+    "en": "Recorded and initialized the measurement time",
+    "ja": "測定時間を記録して初期化しました",
+    "zh": "记录并初始化测量时间"
+  },
+  "기록 꺼짐 상태로 초기화했어요": {
+    "en": "Reset with logging turned off.",
+    "ja": "記録オフ状態でリセットしました。",
+    "zh": "已重置为关闭记录状态。"
+  },
+  "데이터를 저장하고 있어요…": {
+    "en": "Saving data…",
+    "ja": "データを保存しています…",
+    "zh": "保存数据..."
+  },
+  "언어": {
+    "en": "Language",
+    "ja": "言語",
+    "zh": "语言"
+  },
+  "앱 언어": {
+    "en": "App language",
+    "ja": "アプリの言語",
+    "zh": "应用语言"
+  },
+  "시스템 언어": {
+    "en": "System language",
+    "ja": "システムの言語",
+    "zh": "系统语言"
+  },
+  "시스템 언어를 따르거나 사용할 언어를 직접 선택하세요.": {
+    "en": "Follow your system language or choose a language.",
+    "ja": "システムの言語に合わせるか、使用する言語を選択できます。",
+    "zh": "跟随系统语言，或选择要使用的语言。"
+  },
+  "몰입로그 열기": {
+    "en": "Open Molliplog",
+    "ja": "Molliplogを開く",
+    "zh": "打开 Molliplog"
+  },
+  "타이머 시작 / 일시정지": {
+    "en": "Start / pause timer",
+    "ja": "タイマーを開始 / 一時停止",
+    "zh": "开始 / 暂停计时"
+  },
+  "미니 모드 전환": {
+    "en": "Toggle mini mode",
+    "ja": "ミニモード切替",
+    "zh": "切换迷你模式"
+  },
+  "종료": {
+    "en": "Quit",
+    "ja": "終了",
+    "zh": "退出"
+  },
+  "스탑워치": {
+    "en": "Stopwatch",
+    "ja": "ストップウォッチ",
+    "zh": "秒表"
+  },
+  "집중 모드": {
+    "en": "Focus",
+    "ja": "集中モード",
+    "zh": "专注模式"
+  },
+  "직접 입력": {
+    "en": "Manual entry",
+    "ja": "手動入力",
+    "zh": "手动输入"
+  },
+  "집중과 휴식 반복": {
+    "en": "Alternate focus and breaks",
+    "ja": "集中と休憩を繰り返す",
+    "zh": "交替专注与休息"
+  },
+  "흐른 시간 재기": {
+    "en": "Measure elapsed time",
+    "ja": "経過時間を計測",
+    "zh": "测量经过时间"
+  },
+  "정한 시간 거꾸로": {
+    "en": "Count down from a set time",
+    "ja": "設定した時間をカウントダウン",
+    "zh": "从设定时间倒计时"
+  },
+  "말차라떼": {
+    "en": "Matcha",
+    "ja": "抹茶ラテ",
+    "zh": "抹茶拿铁"
+  },
+  "개발": {
+    "en": "Development",
+    "ja": "開発",
+    "zh": "开发"
+  },
+  "기획": {
+    "en": "Planning",
+    "ja": "企画",
+    "zh": "规划"
+  },
+  "기타": {
+    "en": "Others",
+    "ja": "その他",
+    "zh": "其他"
+  },
+  "디자인": {
+    "en": "Design",
+    "ja": "デザイン",
+    "zh": "设计"
+  },
+  "회의": {
+    "en": "Meeting",
+    "ja": "会議",
+    "zh": "会议"
+  },
+  "학습": {
+    "en": "Learning",
+    "ja": "学習",
+    "zh": "学习"
+  },
+  "작업체크": {
+    "en": "Job check",
+    "ja": "ワークチェック",
+    "zh": "工作检查"
+  },
+  "다른 창에서 캐릭터가 바뀌었어요. 목록을 다시 불러온 뒤 저장해 주세요.": {
+    "en": "The character changed in another window. Please reload the list and save it.",
+    "ja": "別のウィンドウでキャラクターが変わりました。リストを再度呼び出して保存してください。",
+    "zh": "角色在另一个窗口中发生了变化。请重新加载列表并保存。"
+  },
+  "드라이브 파일을 읽지 못했어요. 상태를 다시 확인해 주세요.": {
+    "en": "Failed to read drive file. Please check the status again.",
+    "ja": "ドライブファイルを読み込めませんでした。状態を再確認してください。",
+    "zh": "读取驱动器文件失败。请再次检查状态。"
+  },
+  "가져올 파일을 선택해 주세요.": {
+    "en": "Please select the file to import.",
+    "ja": "インポートするファイルを選択してください。",
+    "zh": "请选择要导入的文件。"
+  },
+  "선택한 팩 파일이 너무 커요.": {
+    "en": "The selected pack file is too large.",
+    "ja": "選択したパックファイルが大きすぎます。",
+    "zh": "所选包文件太大。"
+  },
+  "이미 파일 선택 창이 열려 있어요.": {
+    "en": "The file selection window is already open.",
+    "ja": "すでにファイル選択ウィンドウが開いています。",
+    "zh": "文件选择窗口已打开。"
+  },
+  "파일 선택 창을 열지 못했어요: 내부 오류": {
+    "en": "Failed to open file selection window: Internal error",
+    "ja": "ファイル選択ウィンドウを開けませんでした：内部エラー",
+    "zh": "无法打开文件选择窗口：内部错误"
+  },
+  "파일 이름을 읽지 못했어요.": {
+    "en": "Failed to read file name.",
+    "ja": "ファイル名を読み込めませんでした。",
+    "zh": "读取文件名失败。"
+  },
+  "이전 파일 처리가 끝난 뒤 다시 선택해 주세요.": {
+    "en": "Please select again after processing the previous file.",
+    "ja": "前のファイル処理が終了してからもう一度選択してください。",
+    "zh": "请在处理完前一个文件后再次选择。"
+  },
+  "Windows 앱에서 사용할 수 있어요.": {
+    "en": "Can be used in Windows apps.",
+    "ja": "Windowsアプリで使用できます。",
+    "zh": "可在 Windows 应用程序中使用。"
+  },
+  "파일을 다시 선택해 주세요.": {
+    "en": "Please select the file again.",
+    "ja": "ファイルをもう一度選択してください。",
+    "zh": "请再次选择文件。"
+  },
+  "캐릭터 그림 고르기": {
+    "en": "Choosing a character picture",
+    "ja": "キャラクターイラストを選ぶ",
+    "zh": "选择人物图片"
+  },
+  "소리 파일 고르기": {
+    "en": "Selecting a sound file",
+    "ja": "サウンドファイルを選ぶ",
+    "zh": "选择声音文件"
+  },
+  "배경 이미지 고르기": {
+    "en": "Choosing a background image",
+    "ja": "背景画像を選ぶ",
+    "zh": "选择背景图像"
+  },
+  "몰입로그 팩 (*.json)": {
+    "en": "Molliplog Pack (*.json)",
+    "ja": "Molliplogパック(*.json)",
+    "zh": "Molliplog包 (*.json)"
+  },
+  "그림 · 아틀라스 (*.png;*.webp;*.gif;*.json)": {
+    "en": "Picture/Atlas (*.png;*.webp;*.gif;*.json)",
+    "ja": "絵・アトラス(*.png;*.webp;*.gif;*.json)",
+    "zh": "图片/图集 (*.png;*.webp;*.gif;*.json)"
+  },
+  "소리 (*.mp3;*.wav;*.ogg;*.m4a;*.flac;*.webm)": {
+    "en": "Sound (*.mp3;*.wav;*.ogg;*.m4a;*.flac;*.webm)",
+    "ja": "サウンド(*.mp3;*.wav;*.ogg;*.m4a;*.flac;*.webm)",
+    "zh": "声音 (*.mp3;*.wav;*.ogg;*.m4a;*.flac;*.webm)"
+  },
+  "이미지 (*.png;*.jpg;*.jpeg;*.webp)": {
+    "en": "Image (*.png;*.jpg;*.jpeg;*.webp)",
+    "ja": "画像（*.png;*.jpg;*.jpeg;*.webp）",
+    "zh": "图片 (*.png;*.jpg;*.jpeg;*.webp)"
+  },
+  "모든 파일 (*.*)": {
+    "en": "All files (*.*)",
+    "ja": "すべてのファイル(*.*)",
+    "zh": "所有文件(*.*)"
+  },
+  "저장 폴더에 접근할 수 없어요. 설정 → 사진 저장에서 폴더를 다시 선택해 주세요.": {
+    "en": "I can't access the save folder. Please select the folder again in Settings → Photo storage.",
+    "ja": "保存フォルダにアクセスできません。設定→写真保存でフォルダをもう一度選択してください。",
+    "zh": "我无法访问保存文件夹。请在设置 → 照片存储中再次选择该文件夹。"
+  },
+  "사진 저장 폴더 설정이 올바르지 않아요. 기본 폴더로 되돌리거나 다시 선택해 주세요.": {
+    "en": "The photo storage folder setting is incorrect. Please revert to the default folder or select it again.",
+    "ja": "写真保存フォルダの設定が正しくありません。デフォルトフォルダに戻すか、もう一度選択してください。",
+    "zh": "照片存储文件夹设置不正确。请恢复到默认文件夹或再次选择它。"
+  },
+  "폴더 선택은 Windows 앱에서 사용할 수 있어요.": {
+    "en": "Folder selection is available in Windows apps.",
+    "ja": "フォルダの選択はWindowsアプリで利用できます。",
+    "zh": "Windows 应用程序中可以选择文件夹。"
+  },
+  "캡처 저장 폴더 선택": {
+    "en": "Select capture storage folder",
+    "ja": "キャプチャ保存フォルダを選択",
+    "zh": "选择抓图存储文件夹"
+  },
+  "시작 프로그램 설정을 열지 못했어요 ({0})": {
+    "en": "Failed to open startup settings ({0})",
+    "ja": "スタートアッププログラムの設定を開けませんでした（{0}）",
+    "zh": "无法打开启动设置 ({0})"
+  },
+  "시작 프로그램 설정을 읽지 못했어요 ({0})": {
+    "en": "Failed to read startup settings ({0})",
+    "ja": "スタートアッププログラムの設定を読み込めませんでした（{0}）",
+    "zh": "无法读取启动设置 ({0})"
+  },
+  "시작 프로그램 설정을 바꾸지 못했어요 ({0})": {
+    "en": "Failed to change startup program settings ({0})",
+    "ja": "スタートアッププログラムの設定を変更できませんでした（{0}）",
+    "zh": "无法更改启动程序设置 ({0})"
+  },
+  "이 운영체제에서는 지원하지 않아요": {
+    "en": "Not supported on this operating system",
+    "ja": "このオペレーティングシステムではサポートされていません",
+    "zh": "此操作系统不支持"
+  },
+  "사진 폴더를 찾지 못했어요: {0}": {
+    "en": "Could not find photo folder: {0}",
+    "ja": "フォトフォルダが見つかりませんでした：{0}",
+    "zh": "找不到照片文件夹：{0}"
+  },
+  "사진 저장 설정을 읽지 못했어요: {0}": {
+    "en": "Failed to read photo storage settings: {0}",
+    "ja": "写真の保存設定を読み込めませんでした：{0}",
+    "zh": "无法读取照片存储设置：{0}"
+  },
+  "사진 저장 폴더 설정을 저장하지 못했어요: {0}": {
+    "en": "Failed to save photo storage folder settings: {0}",
+    "ja": "写真の保存フォルダ設定を保存できませんでした：{0}",
+    "zh": "无法保存照片存储文件夹设置：{0}"
+  },
+  "폴더 선택 창을 열지 못했어요: {0}": {
+    "en": "Failed to open folder selection window: {0}",
+    "ja": "フォルダ選択ウィンドウを開けませんでした：{0}",
+    "zh": "无法打开文件夹选择窗口：{0}"
+  },
+  "사진 저장 폴더를 열지 못했어요: {0}": {
+    "en": "Failed to open photo storage folder: {0}",
+    "ja": "写真保存フォルダを開けませんでした：{0}",
+    "zh": "无法打开照片存储文件夹：{0}"
+  },
+  "캐릭터 목록 형식이 올바르지 않아요.": {
+    "en": "Invalid character list format.",
+    "ja": "キャラクター一覧の形式が正しくありません。",
+    "zh": "角色列表格式不正确。"
+  },
+  "캐릭터 파일을 처리하지 못했어요: {0}": {
+    "en": "Could not process character file: {0}",
+    "ja": "キャラクターファイルを処理できませんでした：{0}",
+    "zh": "无法处理角色文件：{0}"
+  },
+  "캐릭터 목록 정보는 1MB 이하여야 해요.": {
+    "en": "Character list metadata must be 1MB or less.",
+    "ja": "キャラクター一覧のデータは1MB以下にしてください。",
+    "zh": "角色列表信息不能超过 1MB。"
+  },
+  "캐릭터 저장 폴더가 올바르지 않아요.": {
+    "en": "The character storage folder is incorrect.",
+    "ja": "キャラクター保存フォルダが正しくありません。",
+    "zh": "角色存储文件夹不正确。"
+  },
+  "캐릭터 저장 폴더 밖에는 접근할 수 없어요.": {
+    "en": "I can't access anything other than the character storage folder.",
+    "ja": "キャラクター保存フォルダしかアクセスできません。",
+    "zh": "除了角色存储文件夹之外，我无法访问任何其他内容。"
+  },
+  "캐릭터 파일 형식 또는 크기가 올바르지 않아요.": {
+    "en": "Invalid character file format or size.",
+    "ja": "キャラクターファイルの形式またはサイズが正しくありません。",
+    "zh": "角色文件格式或大小不正确。"
+  },
+  "캐릭터 파일이 너무 커요.": {
+    "en": "The character file is too large.",
+    "ja": "キャラクターファイルが大きすぎます。",
+    "zh": "角色文件过大。"
+  },
+  "캐릭터 파일 경로가 올바르지 않아요.": {
+    "en": "Invalid character file path.",
+    "ja": "キャラクターファイルのパスが正しくありません。",
+    "zh": "角色文件路径不正确。"
+  },
+  "캐릭터 저장소를 열지 못했어요.": {
+    "en": "Could not open character storage.",
+    "ja": "キャラクターストレージを開けませんでした。",
+    "zh": "无法打开角色存储。"
+  },
+  "다른 창에서 캐릭터가 바뀌었어요. 목록을 다시 불러와 주세요.": {
+    "en": "The character changed in another window. Please reload the list.",
+    "ja": "別のウィンドウでキャラクターが変わりました。リストをもう一度呼び出してください。",
+    "zh": "角色在另一个窗口中发生了变化。请重新加载列表。"
+  },
+  "캐릭터 그림 파일을 찾지 못했어요.": {
+    "en": "The character picture file could not be found.",
+    "ja": "キャラクター絵ファイルが見つかりませんでした。",
+    "zh": "找不到角色图片文件。"
+  },
+  "30MB 이하 PNG 또는 WebP 그림만 저장할 수 있어요.": {
+    "en": "Only PNG or WebP images under 30MB can be saved.",
+    "ja": "30MB以下のPNGまたはWebP画像のみ保存できます。",
+    "zh": "只能保存 30MB 以下的 PNG 或 WebP 图像。"
+  },
+  "기존 그림은 덮어쓸 수 없어요. 새 그림 ID를 사용해 주세요.": {
+    "en": "Existing pictures cannot be overwritten. Please use a new picture ID.",
+    "ja": "既存の画像は上書きできません。新しい画像IDを使用してください。",
+    "zh": "无法覆盖现有图像。请使用新的带照片 ID。"
+  },
+  "캐릭터 그림 경로가 올바르지 않아요.": {
+    "en": "The character picture path is incorrect.",
+    "ja": "キャラクター絵パスが正しくありません。",
+    "zh": "人物图片路径不正确。"
+  },
+  "캐릭터 그림 형식이 올바르지 않아요.": {
+    "en": "Invalid character image format.",
+    "ja": "キャラクター画像の形式が正しくありません。",
+    "zh": "角色图片格式不正确。"
+  },
+  "사용 중인 캐릭터 그림은 지울 수 없어요.": {
+    "en": "Character pictures in use cannot be deleted.",
+    "ja": "使用中のキャラクターの絵は消せません。",
+    "zh": "无法删除正在使用的角色图片。"
+  },
+  "작업표시줄 아이콘을 만들지 못했어요.": {
+    "en": "Failed to create taskbar icon.",
+    "ja": "タスクバーのアイコンを作成できませんでした。",
+    "zh": "创建任务栏图标失败。"
+  },
+  "캐릭터 아이콘은 64×64 RGBA 그림이어야 해요.": {
+    "en": "Character icons must be 64×64 RGBA pictures.",
+    "ja": "キャラクターアイコンは64×64 RGBAの絵でなければなりません。",
+    "zh": "角色图标必须是64×64 RGBA图片。"
+  },
+  "기본 아이콘을 찾지 못했어요.": {
+    "en": "Could not find default icon.",
+    "ja": "デフォルトのアイコンが見つかりませんでした。",
+    "zh": "找不到默认图标。"
+  },
+  "앱 창을 찾지 못했어요.": {
+    "en": "The app window was not found.",
+    "ja": "アプリウィンドウが見つかりませんでした。",
+    "zh": "找不到应用程序窗口。"
+  },
+  "트레이 아이콘을 찾지 못했어요.": {
+    "en": "Couldn't find tray icon.",
+    "ja": "トレイのアイコンが見つかりませんでした。",
+    "zh": "找不到托盘图标。"
+  },
+  "전역 단축키를 해제하지 못했어요: {0}": {
+    "en": "Failed to disable global shortcut: {0}",
+    "ja": "グローバルショートカットを無効にできませんでした：{0}",
+    "zh": "无法禁用全局快捷方式：{0}"
+  },
+  "선택한 파일을 읽지 못했어요: {0}": {
+    "en": "Failed to read selected file: {0}",
+    "ja": "選択したファイルを読み込めませんでした：{0}",
+    "zh": "无法读取所选文件：{0}"
+  },
+  "파일 선택 창을 열지 못했어요: {0}": {
+    "en": "Failed to open file selection window: {0}",
+    "ja": "ファイル選択ウィンドウを開けませんでした：{0}",
+    "zh": "无法打开文件选择窗口：{0}"
+  },
+  "한 번에 {0}개까지 선택해 주세요.": {
+    "en": "Please select up to {0} at a time.",
+    "ja": "一度に{0}個まで選択してください。",
+    "zh": "请一次最多选择 {0} 个。"
+  },
+  "무입력 대기 시간을 확인해 주세요.": {
+    "en": "Please check the no input waiting time.",
+    "ja": "無入力待ち時間を確認してください。",
+    "zh": "请检查无输入等待时间。"
+  },
+  "실행 파일 이름을 확인해 주세요.": {
+    "en": "Please check the executable file name.",
+    "ja": "実行ファイル名を確認してください。",
+    "zh": "请检查可执行文件名。"
+  },
+  "실행 중인 프로그램을 읽지 못했어요. 새로고침하거나 실행 파일 이름을 직접 입력해 주세요.": {
+    "en": "Failed to read the running program. Please refresh or enter the executable file name directly.",
+    "ja": "実行中のプログラムを読み込めませんでした。更新するか、実行可能ファイル名を直接入力してください。",
+    "zh": "读取正在运行的程序失败。请刷新或直接输入可执行文件名。"
+  },
+  "사운드 저장 파일을 읽지 못했어요. 원본 파일은 그대로 보관하고 있어요.": {
+    "en": "Failed to read sound save file. The original file is kept as is.",
+    "ja": "サウンド保存ファイルを読み込めませんでした。元のファイルはそのまま保管しています。",
+    "zh": "读取声音保存文件失败。原始文件保持原样。"
+  },
+  "기록 파일을 처리하지 못했어요: {0}": {
+    "en": "Failed to process history file: {0}",
+    "ja": "履歴ファイルを処理できませんでした：{0}",
+    "zh": "处理历史文件失败：{0}"
+  },
+  "저장 파일이 손상됐어요. 원본을 보존하고 자동 저장을 멈췄어요.": {
+    "en": "The save file is damaged. I preserved the original and stopped auto-saving.",
+    "ja": "保存ファイルが破損しています。原稿を保存して自動保存を停止しました。",
+    "zh": "保存文件已损坏。我保留了原件并停止了自动保存。"
+  },
+  "기록 저장 경로가 폴더가 아니거나 외부 링크예요.": {
+    "en": "The record storage path is not a folder or is an external link.",
+    "ja": "履歴保存パスがフォルダではないか外部リンクです。",
+    "zh": "记录存储路径不是文件夹或者是外部链接。"
+  },
+  "기록 파일 경로가 올바르지 않아요.": {
+    "en": "The history file path is incorrect.",
+    "ja": "履歴ファイルのパスが正しくありません。",
+    "zh": "历史文件路径不正确。"
+  },
+  "이전 정상 저장본": {
+    "en": "Previous normal save",
+    "ja": "以前の通常の保存",
+    "zh": "之前的正常保存"
+  },
+  "백업이 더 이상 없어요. 목록을 새로고침해 주세요.": {
+    "en": "There are no more backups. Please refresh the list.",
+    "ja": "バックアップはもうありません。リストを更新してください。",
+    "zh": "没有更多备份。请刷新列表。"
+  },
+  "기록 저장소 잠금을 얻지 못했어요.": {
+    "en": "Failed to obtain history store lock.",
+    "ja": "履歴ストレージロックを取得できませんでした。",
+    "zh": "获取历史存储锁失败。"
+  },
+  "잘못된 캡처 파일 이름이에요.": {
+    "en": "Invalid capture file name.",
+    "ja": "無効なキャプチャファイル名です。",
+    "zh": "捕获文件名无效。"
+  },
+  "캡처 이미지를 확인하지 못했어요.": {
+    "en": "Could not confirm the captured image.",
+    "ja": "キャプチャ画像を確認できませんでした。",
+    "zh": "无法确认拍摄的图像。"
+  },
+  "캡처를 저장하지 못했어요: {0}": {
+    "en": "Failed to save capture: {0}",
+    "ja": "キャプチャを保存できませんでした：{0}",
+    "zh": "无法保存捕获：{0}"
+  },
+  "같은 이름의 캡처가 너무 많아요. 잠시 후 다시 눌러 주세요.": {
+    "en": "There are too many captures with the same name. Please press it again after a while.",
+    "ja": "同じ名前のキャプチャが多すぎます。しばらくしてもう一度押してください。",
+    "zh": "有太多同名的捕获。请稍后再按一次。"
+  },
+  "아이콘 그림 크기가 올바르지 않아요.": {
+    "en": "Icon picture size is incorrect.",
+    "ja": "アイコンの画像サイズが正しくありません。",
+    "zh": "图标图片尺寸不正确。"
+  },
+  "한국어": {
+    "en": "Korean",
+    "ja": "韓国語",
+    "zh": "韩语"
+  },
+  "축하": {
+    "en": "Congratulations",
+    "ja": "おめでとう",
+    "zh": "恭喜"
+  },
+  "성공": {
+    "en": "Success",
+    "ja": "成功",
+    "zh": "成功"
+  },
+  "기쁨": {
+    "en": "Joy",
+    "ja": "喜び",
+    "zh": "喜悦"
+  },
+  "점프": {
+    "en": "Jump",
+    "ja": "ジャンプ",
+    "zh": "跳跃"
+  },
+  "만세": {
+    "en": "Long Live",
+    "ja": "万歳",
+    "zh": "万岁"
+  },
+  "환호": {
+    "en": "Cheers",
+    "ja": "歓声",
+    "zh": "干杯"
+  },
+  "빈화면": {
+    "en": "Blank screen",
+    "ja": "空の画面",
+    "zh": "黑屏"
+  },
+  "잠자": {
+    "en": "Sleep",
+    "ja": "睡眠",
+    "zh": "睡眠"
+  },
+  "졸려": {
+    "en": "I’m sleepy",
+    "ja": "眠い",
+    "zh": "我困了"
+  },
+  "졸음": {
+    "en": "Drowsiness",
+    "ja": "眠気",
+    "zh": "困倦"
+  },
+  "수면": {
+    "en": "Sleep",
+    "ja": "睡眠",
+    "zh": "睡眠"
+  },
+  "낮잠": {
+    "en": "Nap",
+    "ja": "昼寝",
+    "zh": "午睡"
+  },
+  "피곤": {
+    "en": "Tired",
+    "ja": "疲れ",
+    "zh": "累了"
+  },
+  "멈추": {
+    "en": "Stop",
+    "ja": "停止",
+    "zh": "停止"
+  },
+  "일시": {
+    "en": "Date and time",
+    "ja": "日時",
+    "zh": "日期和时间"
+  },
+  "고민": {
+    "en": "Concerns",
+    "ja": "悩み",
+    "zh": "担忧"
+  },
+  "생각": {
+    "en": "Thoughts",
+    "ja": "考え",
+    "zh": "想法"
+  },
+  "쉬기": {
+    "en": "Rest",
+    "ja": "休憩",
+    "zh": "休息"
+  },
+  "쉬는": {
+    "en": "Rest",
+    "ja": "休む",
+    "zh": "休息"
+  },
+  "쉼": {
+    "en": "Rest",
+    "ja": "休止",
+    "zh": "休息"
+  },
+  "앉": {
+    "en": "Sit",
+    "ja": "座る",
+    "zh": "坐"
+  },
+  "커피": {
+    "en": "Coffee",
+    "ja": "コーヒー",
+    "zh": "咖啡"
+  },
+  "간식": {
+    "en": "Snack",
+    "ja": "おやつ",
+    "zh": "小吃"
+  },
+  "공부": {
+    "en": "Study",
+    "ja": "勉強",
+    "zh": "学习"
+  },
+  "일하": {
+    "en": "Ilha",
+    "ja": "仕事",
+    "zh": "伊利亚"
+  },
+  "걷": {
+    "en": "Walking",
+    "ja": "ウォーキング",
+    "zh": "步行"
+  },
+  "달리": {
+    "en": "Dali",
+    "ja": "違い",
+    "zh": "大理"
+  },
+  "코딩": {
+    "en": "Coding",
+    "ja": "コーディング",
+    "zh": "编码"
+  },
+  "타이핑": {
+    "en": "Typing",
+    "ja": "タイピング",
+    "zh": "打字"
+  },
+  "독서": {
+    "en": "Reading",
+    "ja": "読書",
+    "zh": "阅读"
+  },
+  "서있": {
+    "en": "Standing",
+    "ja": "立って",
+    "zh": "站立"
+  },
+  "숨쉬": {
+    "en": "Breathe",
+    "ja": "息子",
+    "zh": "呼吸"
+  },
+  "시작 날짜": {
+    "en": "Start date",
+    "ja": "開始日",
+    "zh": "开始日期"
+  },
+  "종료 날짜": {
+    "en": "End date",
+    "ja": "終了日",
+    "zh": "结束日期"
+  },
+  "끝": {
+    "en": "End",
+    "ja": "終了",
+    "zh": "结束"
+  },
+  "랩 구간(초)": {
+    "en": "Lap segments (s)",
+    "ja": "ラップ区間（秒）",
+    "zh": "分段（秒）"
+  },
+  "'{0}' 소리를 제거할까요?": {
+    "en": "Remove '{0}'?",
+    "ja": "「{0}」を削除しますか？",
+    "zh": "要移除“{0}”吗？"
+  },
+  "PNG · JPG · WebP, 장당 최대 10MB · 최대 12장(총 40MB).": {
+    "en": "PNG, JPG, WebP · up to 10MB each, 12 images (40MB total).",
+    "ja": "PNG・JPG・WebP、1枚10MBまで・最大12枚（合計40MB）。",
+    "zh": "PNG · JPG · WebP，单张最大10MB，最多12张（共40MB）。"
+  },
+  "{0} 사운드팩 내보내기": {
+    "en": "Export {0} sound pack",
+    "ja": "{0}を書き出す",
+    "zh": "导出{0}声音包"
+  },
+  "{0} 사운드팩 사용": {
+    "en": "Use {0} sound pack",
+    "ja": "{0}を使う",
+    "zh": "使用{0}声音包"
+  },
+  "{0} 사운드팩 삭제": {
+    "en": "Delete {0} sound pack",
+    "ja": "{0}を削除",
+    "zh": "删除{0}声音包"
+  },
+  "{0} 사운드팩 편집": {
+    "en": "Edit {0} sound pack",
+    "ja": "{0}を編集",
+    "zh": "编辑{0}声音包"
+  },
+  "{0} 소리 이름": {
+    "en": "{0} clip name",
+    "ja": "{0}の音の名前",
+    "zh": "{0}音频名称"
+  },
+  "{0} 이름 바꾸기": {
+    "en": "Rename {0}",
+    "ja": "{0}の名前を変更",
+    "zh": "重命名{0}"
+  },
+  "{0} 중지": {
+    "en": "Stop {0}",
+    "ja": "{0}を停止",
+    "zh": "停止{0}"
+  },
+  "{0}%": {
+    "en": "{0}%",
+    "ja": "{0}%",
+    "zh": "{0}%"
+  },
+  "{0}/{1}개 · 전체 {2}MB / {3}MB": {
+    "en": "{0}/{1} clips · Total {2}MB / {3}MB",
+    "ja": "{0}/{1}件・合計 {2}MB / {3}MB",
+    "zh": "{0}/{1}个音频 · 共 {2}MB / {3}MB"
+  },
+  "{0}/{1}장 · {2} / {3}MB": {
+    "en": "{0}/{1} images · {2} / {3}MB",
+    "ja": "{0}/{1}枚・{2} / {3}MB",
+    "zh": "{0}/{1}张 · {2} / {3}MB"
+  },
+  "{0}/{1}팩 · {2}MB / {3}MB": {
+    "en": "{0}/{1} packs · {2}MB / {3}MB",
+    "ja": "{0}/{1}パック・{2}MB / {3}MB",
+    "zh": "{0}/{1}个声音包 · {2}MB / {3}MB"
+  },
+  "{0}: 사운드 전체 크기는 60MB 이하여야 해요.": {
+    "en": "{0}: Total sound storage cannot exceed 60MB.",
+    "ja": "{0}: サウンド合計容量は60MB以下にしてください。",
+    "zh": "{0}：声音总大小不能超过60MB。"
+  },
+  "{0}: 소리 하나는 10MB 이하여야 해요.": {
+    "en": "{0}: Each sound file must be 10MB or smaller.",
+    "ja": "{0}: 1ファイルあたり10MB以下にしてください。",
+    "zh": "{0}：单个音频文件不能超过10MB。"
+  },
+  "{0}: 팩 하나에는 소리 30개까지 넣을 수 있어요.": {
+    "en": "{0}: A pack can hold up to 30 sounds.",
+    "ja": "{0}: 1パックに入れられる音は30個までです。",
+    "zh": "{0}：每个声音包最多可添加30个音频。"
+  },
+  "{0}개 연결": {
+    "en": "{0} linked",
+    "ja": "{0}件設定中",
+    "zh": "已关联{0}项"
+  },
+  "{0}개 파일을 넣지 못했어요. {1}": {
+    "en": "Could not add {0} file(s). {1}",
+    "ja": "{0}件のファイルを追加できませんでした。{1}",
+    "zh": "有{0}个文件未能添加。{1}"
+  },
+  "{0}개는 추가했고 {1}개는 넣지 못했어요. {2}": {
+    "en": "Added {0}, skipped {1}. {2}",
+    "ja": "{0}件を追加し、{1}件は追加できませんでした。{2}",
+    "zh": "已添加{0}个，{1}个未能添加。{2}"
+  },
+  "{0}장을 불러오지 못했어요: {1}": {
+    "en": "Could not load {0} image(s): {1}",
+    "ja": "{0}枚の画像を読み込めませんでした: {1}",
+    "zh": "无法加载{0}张图片：{1}"
+  },
+  "{0}장을 추가했지만 {1}장은 불러오지 못했어요: {2}": {
+    "en": "Added {0} image(s), failed {1}: {2}",
+    "ja": "{0}枚を追加しましたが、{1}枚は読み込めませんでした: {2}",
+    "zh": "已添加{0}张图片，{1}张加载失败：{2}"
+  },
+  "글자색에 맞는 테마로": {
+    "en": "Match theme",
+    "ja": "文字色に合わせる",
+    "zh": "切换匹配主题"
+  },
+  "기본 테마": {
+    "en": "Default theme",
+    "ja": "標準テーマ",
+    "zh": "默认主题"
+  },
+  "노을빛": {
+    "en": "Sunset",
+    "ja": "夕焼け",
+    "zh": "晚霞"
+  },
+  "높이면 배경이 차분해져 글자 대비가 더 선명해져요.": {
+    "en": "Higher shade calms the image for sharper text contrast.",
+    "ja": "上げると背景が落ち着き、文字がよりくっきり見えます。",
+    "zh": "调高后背景更柔和沉稳，文字对比更清晰。"
+  },
+  "다시 불러오기": {
+    "en": "Reload",
+    "ja": "再読み込み",
+    "zh": "重新加载"
+  },
+  "다시 확인": {
+    "en": "Retry",
+    "ja": "再確認",
+    "zh": "重试"
+  },
+  "미리보기": {
+    "en": "Preview",
+    "ja": "プレビュー",
+    "zh": "预览"
+  },
+  "바뀐 테마에서 잘 보이지 않는 글자색이라 기본 글자색으로 표시해요": {
+    "en": "Using default text color so it stays readable in the new theme.",
+    "ja": "新しいテーマで見えにくい文字色のため、標準の文字色で表示します。",
+    "zh": "当前文字颜色在新主题下不易辨认，已暂用默认文字颜色。"
+  },
+  "바다 안개": {
+    "en": "Ocean Mist",
+    "ja": "海の霧",
+    "zh": "海雾"
+  },
+  "밝기 {0}%": {
+    "en": "Brightness {0}%",
+    "ja": "明るさ {0}%",
+    "zh": "亮度 {0}%"
+  },
+  "밤하늘": {
+    "en": "Night Sky",
+    "ja": "夜空",
+    "zh": "夜空"
+  },
+  "배경 보관함 용량(최대 {0}MB)을 초과했어요. 다른 이미지를 삭제한 뒤 다시 추가해 주세요.": {
+    "en": "Background storage limit ({0}MB) exceeded. Remove an image first.",
+    "ja": "背景ストレージ上限（最大{0}MB）を超えました。他の画像を削除してから追加してください。",
+    "zh": "已超出背景库容量上限（最大{0}MB），请先删除其他图片后再添加。"
+  },
+  "배경 이미지는 최대 {0}장까지 저장할 수 있어요.": {
+    "en": "You can store up to {0} background images.",
+    "ja": "背景画像は最大{0}枚まで保存できます。",
+    "zh": "最多可保存{0}张背景图片。"
+  },
+  "배경 저장소를 열지 못했어요.": {
+    "en": "Could not open background storage.",
+    "ja": "背景ストレージを開けませんでした。",
+    "zh": "无法打开背景存储。"
+  },
+  "배경 저장소를 읽지 못했어요.": {
+    "en": "Could not read background storage.",
+    "ja": "背景ストレージを読み込めませんでした。",
+    "zh": "无法读取背景存储。"
+  },
+  "보관함 이미지: {0}": {
+    "en": "Saved image: {0}",
+    "ja": "保存済みの画像: {0}",
+    "zh": "已保存图片：{0}"
+  },
+  "사용": {
+    "en": "Use",
+    "ja": "使う",
+    "zh": "使用"
+  },
+  "사용 중": {
+    "en": "Active",
+    "ja": "使用中",
+    "zh": "使用中"
+  },
+  "사운드 저장 경로가 폴더가 아니거나 외부 링크예요.": {
+    "en": "Sound storage path is not a regular folder.",
+    "ja": "サウンド保存先が通常のフォルダではありません。",
+    "zh": "声音存储路径不是有效文件夹。"
+  },
+  "사운드 파일 경로가 올바르지 않아요.": {
+    "en": "Sound file path is invalid.",
+    "ja": "サウンドファイルのパスが正しくありません。",
+    "zh": "声音文件路径无效。"
+  },
+  "사운드 파일을 처리하지 못했어요: {0}": {
+    "en": "Could not process sound file: {0}",
+    "ja": "サウンドファイルを処理できませんでした: {0}",
+    "zh": "无法处理声音文件：{0}"
+  },
+  "사운드팩 이름은 {0}자 이하여야 해요.": {
+    "en": "Sound pack name must be {0} characters or fewer.",
+    "ja": "サウンドパック名は{0}文字以内にしてください。",
+    "zh": "声音包名称不能超过{0}个字符。"
+  },
+  "사운드팩 이름을 입력해 주세요.": {
+    "en": "Enter a sound pack name.",
+    "ja": "サウンドパック名を入力してください。",
+    "zh": "请输入声音包名称。"
+  },
+  "사운드팩에는 소리를 1개 이상 넣어 주세요.": {
+    "en": "Add at least one sound to the pack.",
+    "ja": "サウンドパックには1つ以上の音を入れてください。",
+    "zh": "请至少向声音包添加1个音频。"
+  },
+  "사운드팩은 최대 {0}개까지 저장할 수 있어요.": {
+    "en": "You can save up to {0} sound packs.",
+    "ja": "サウンドパックは最大{0}個まで保存できます。",
+    "zh": "最多可保存{0}个声音包。"
+  },
+  "선명도 {0}% · 음영 {1}%": {
+    "en": "Clarity {0}% · Shade {1}%",
+    "ja": "鮮明度 {0}%・暗さ {1}%",
+    "zh": "清晰度 {0}% · 遮罩 {1}%"
+  },
+  "선택한 글자색은 배경과 대비가 낮아 읽기 어려울 수 있어요.": {
+    "en": "This text color has low contrast and may be hard to read.",
+    "ja": "選んだ文字色は背景とのコントラストが低く、読みにくい場合があります。",
+    "zh": "所选文字颜色对比度较低，可能不易阅读。"
+  },
+  "소리 이름은 {0}자 이하여야 해요.": {
+    "en": "Sound name must be {0} characters or fewer.",
+    "ja": "音の名前は{0}文字以内にしてください。",
+    "zh": "音频名称不能超过{0}个字符。"
+  },
+  "소리 이름을 입력해 주세요.": {
+    "en": "Enter a sound name.",
+    "ja": "音の名前を入力してください。",
+    "zh": "请输入音频名称。"
+  },
+  "시간 눈금 버튼을 눌러 15분 기록을 추가해요. 기록 블록을 누르면 고칠 수 있어요.": {
+    "en": "Tap an hour button to add 15 minutes, or tap a block to edit it.",
+    "ja": "時刻ボタンで15分の記録を追加できます。ブロックをタップすると編集できます。",
+    "zh": "点击时间刻度按钮可添加15分钟记录，点击记录块可编辑。"
+  },
+  "알림음이 재생 중이에요": {
+    "en": "Sound is playing",
+    "ja": "通知音を再生中",
+    "zh": "正在播放提示音"
+  },
+  "앞 2초": {
+    "en": "First 2s",
+    "ja": "先頭2秒",
+    "zh": "前2秒"
+  },
+  "앞 5초": {
+    "en": "First 5s",
+    "ja": "先頭5秒",
+    "zh": "前5秒"
+  },
+  "오로라": {
+    "en": "Aurora",
+    "ja": "オーロラ",
+    "zh": "极光"
+  },
+  "이 기기에 저장한 소리와 재생 연결이 모두 지워져요.": {
+    "en": "All sounds and cue links in this pack will be removed from this device.",
+    "ja": "この端末に保存した音と再生設定がすべて削除されます。",
+    "zh": "此声音包中保存的音频和触发关联都将从此设备删除。"
+  },
+  "이 소리는 {0}개 상황에 연결되어 있어요. 제거하면 연결도 함께 해제돼요.": {
+    "en": "Used in {0} cue(s). Removing it will clear those links too.",
+    "ja": "この音は{0}件のイベントに設定されています。削除すると設定も解除されます。",
+    "zh": "此音频已关联{0}个事件，移除后相关设置也会一并清除。"
+  },
+  "이미지 추가": {
+    "en": "Add images",
+    "ja": "画像を追加",
+    "zh": "添加图片"
+  },
+  "자동 실행 상태를 확인하지 못했어요.": {
+    "en": "Could not check startup status.",
+    "ja": "自動起動の状態を確認できませんでした。",
+    "zh": "无法检查开机自启状态。"
+  },
+  "재생 구간은 0초~{0}초 사이이고 0.01초 이상이어야 해요.": {
+    "en": "Playback range must be within 0–{0}s and at least 0.01s long.",
+    "ja": "再生区間は0〜{0}秒の範囲で、0.01秒以上にしてください。",
+    "zh": "播放区间须在0至{0}秒之间，且时长不少于0.01秒。"
+  },
+  "재생 구간이 올바르지 않아요. 시작과 끝 위치를 확인해 주세요.": {
+    "en": "Invalid playback range. Check the start and end times.",
+    "ja": "再生区間が正しくありません。開始と終了の位置を確認してください。",
+    "zh": "播放区间无效，请检查开始和结束位置。"
+  },
+  "재생 중지": {
+    "en": "Stop playback",
+    "ja": "再生を停止",
+    "zh": "停止播放"
+  },
+  "저장된 사운드팩": {
+    "en": "Saved sound packs",
+    "ja": "保存済みパック",
+    "zh": "已保存的声音包"
+  },
+  "저장한 배경 보관함": {
+    "en": "Saved backgrounds",
+    "ja": "保存した背景",
+    "zh": "已保存的背景"
+  },
+  "전체 길이 {0}": {
+    "en": "Full length {0}",
+    "ja": "全体 {0}",
+    "zh": "总时长 {0}"
+  },
+  "종이 결": {
+    "en": "Paper",
+    "ja": "紙の質感",
+    "zh": "纸张纹理"
+  },
+  "중지": {
+    "en": "Stop",
+    "ja": "停止",
+    "zh": "停止"
+  },
+  "테마 빛": {
+    "en": "Theme Glow",
+    "ja": "テーマの光",
+    "zh": "主题光晕"
+  },
+  "편집": {
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑"
+  },
+  "업데이트": {
+    "en": "Updates",
+    "ja": "アップデート",
+    "zh": "更新"
+  },
+  "현재 버전": {
+    "en": "Current version",
+    "ja": "現在のバージョン",
+    "zh": "当前版本"
+  },
+  "최신 버전": {
+    "en": "Up to date",
+    "ja": "最新バージョン",
+    "zh": "已是最新"
+  },
+  "확인 중…": {
+    "en": "Checking…",
+    "ja": "確認中…",
+    "zh": "检查中…"
+  },
+  "지금 확인": {
+    "en": "Check now",
+    "ja": "今すぐ確認",
+    "zh": "立即检查"
+  },
+  "새 버전 자동 확인": {
+    "en": "Auto-check updates",
+    "ja": "自動で更新を確認",
+    "zh": "自动检查更新"
+  },
+  "새 버전이 나왔어요": {
+    "en": "New version available",
+    "ja": "新しいバージョンがあります",
+    "zh": "发现新版本"
+  },
+  "새 버전 안내": {
+    "en": "Update notice",
+    "ja": "アップデート案内",
+    "zh": "更新提示"
+  },
+  "새 버전 v{0}": {
+    "en": "New version v{0}",
+    "ja": "新バージョン v{0}",
+    "zh": "新版本 v{0}"
+  },
+  "새 버전 v{0} 안내": {
+    "en": "Update notice for v{0}",
+    "ja": "新バージョン v{0} の案内",
+    "zh": "新版本 v{0} 提示"
+  },
+  "새 버전 v{0} 보기": {
+    "en": "View new version v{0}",
+    "ja": "新バージョン v{0} を見る",
+    "zh": "查看新版本 v{0}"
+  },
+  "새 버전 v{0}이 나왔어요": {
+    "en": "New version v{0} is available",
+    "ja": "新しいバージョン v{0} があります",
+    "zh": "发现新版本 v{0}"
+  },
+  "개발새우에서 받기": {
+    "en": "Get on ShrimpDev",
+    "ja": "ShrimpDev で入手",
+    "zh": "前往 ShrimpDev 获取"
+  },
+  "나중에": {
+    "en": "Later",
+    "ja": "あとで",
+    "zh": "稍后再说"
+  },
+  "이번 버전 건너뛰기": {
+    "en": "Skip this version",
+    "ja": "このバージョンをスキップ",
+    "zh": "跳过此版本"
+  },
+  "자동 확인 끄기": {
+    "en": "Turn off auto-check",
+    "ja": "自動確認をオフにする",
+    "zh": "关闭自动检查"
+  },
+  "알림 다시 켜기": {
+    "en": "Show notice again",
+    "ja": "通知をもう一度表示",
+    "zh": "重新显示提醒"
+  },
+  "v{0} 건너뜀": {
+    "en": "v{0} skipped",
+    "ja": "v{0} スキップ中",
+    "zh": "已跳过 v{0}"
+  },
+  "v{0} 알림을 건너뛰었어요": {
+    "en": "Skipped update notice for v{0}",
+    "ja": "v{0} の通知をスキップしました",
+    "zh": "已跳过 v{0} 更新提醒"
+  },
+  "이 버전의 제목 표시줄 알림을 건너뛰었어요.": {
+    "en": "Title bar alerts for this version are skipped.",
+    "ja": "このバージョンのタイトルバー通知をスキップしています。",
+    "zh": "已跳过此版本的标题栏提醒。"
+  },
+  "이번 실행에서는 제목 표시줄 알림을 숨겼어요.": {
+    "en": "Title bar alert is hidden for this session.",
+    "ja": "今回の起動中はタイトルバー通知を隠しています。",
+    "zh": "本次运行已隐藏标题栏提醒。"
+  },
+  "자동 업데이트 확인을 껐어요. 설정에서 언제든 다시 켤 수 있어요": {
+    "en": "Auto update check turned off. You can re-enable it anytime in Settings",
+    "ja": "自動アップデート確認をオフにしました。設定からいつでもオンにできます",
+    "zh": "已关闭自动检查更新，可随时在设置中重新开启"
+  },
+  "앱을 켤 때 개발새우에서 새 버전만 가볍게 확인해요. 끄면 직접 확인할 때만 연결돼요.": {
+    "en": "Checks ShrimpDev lightly for new versions on startup. When off, it only connects when you check manually.",
+    "ja": "起動時に ShrimpDev で新しいバージョンのみを軽く確認します。オフにすると手動確認時だけ接続します。",
+    "zh": "启动时仅轻量检查 ShrimpDev 是否有新版本。关闭后仅在手动检查时联网。"
+  },
+  "마지막 확인 · {0}": {
+    "en": "Last checked · {0}",
+    "ja": "最終確認 · {0}",
+    "zh": "上次检查 · {0}"
+  },
+  "최신 버전을 사용 중이에요": {
+    "en": "You’re using the latest version",
+    "ja": "最新バージョンを使っています",
+    "zh": "当前已是最新版本"
+  },
+  "업데이트를 확인하지 못했어요. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.": {
+    "en": "Could not check for updates. Check your internet connection and try again.",
+    "ja": "アップデートを確認できませんでした。インターネット接続を確認してからもう一度お試しください。",
+    "zh": "无法检查更新，请检查网络连接后重试。"
+  },
+  "브라우저를 열지 못했어요. shrimpdev.win에서 직접 받아 주세요": {
+    "en": "Could not open the browser. Please download directly from shrimpdev.win",
+    "ja": "ブラウザーを開けませんでした。shrimpdev.win から直接ダウンロードしてください",
+    "zh": "无法打开浏览器，请直接前往 shrimpdev.win 下载"
+  },
+  "몰입로그 배포 페이지 주소가 아니에요.": {
+    "en": "Invalid Molliplog release page URL.",
+    "ja": "Molliplog の公式配布ページ URL ではありません。",
+    "zh": "不是 Molliplog 官方发布页面地址。"
+  },
+  "이 기기에서는 외부 브라우저를 열 수 없어요.": {
+    "en": "External browsers cannot be opened on this device.",
+    "ja": "この端末では外部ブラウザーを開けません。",
+    "zh": "此设备无法打开外部浏览器。"
+  },
+  "드라이브 백업 {0}개 · 사용량 {1} / {2} MB": {
+    "en": "{0} Drive backups · {1} / {2} MB used",
+    "ja": "ドライブバックアップ {0}件 · 使用量 {1} / {2} MB",
+    "zh": "{0} 个云端备份 · 已用 {1} / {2} MB"
+  },
+  "저장 충돌을 먼저 해결한 뒤 동기화해 주세요.": {
+    "en": "Resolve the save conflict before syncing.",
+    "ja": "先に保存の競合を解決してから同期してください。",
+    "zh": "请先解决保存冲突后再同步。"
+  },
+  "오래된 드라이브 백업을 정리할까요?": {
+    "en": "Clean up old Drive backups?",
+    "ja": "古いドライブバックアップを整理しますか？",
+    "zh": "要清理旧的云端备份吗？"
+  },
+  "현재 합친 기록을 새 백업 1개로 안전하게 올려 검증한 뒤, 이전 드라이브 파일 {0}개를 삭제해 용량을 비워요.": {
+    "en": "Your merged records will be uploaded and verified as one new backup first, then {0} older Drive files will be deleted to free up space.",
+    "ja": "統合した記録を新しいバックアップ1件として安全にアップロードして確認した後、古いドライブファイル{0}件を削除して容量を空けます。",
+    "zh": "系统会先将当前合并的记录安全上传为 1 个新备份并验证，然后删除 {0} 个旧的云端文件以释放空间。"
+  },
+  "정리하기": {
+    "en": "Clean up",
+    "ja": "整理する",
+    "zh": "清理"
+  },
+  "드라이브 백업을 정리했어요": {
+    "en": "Cleaned up Drive backups",
+    "ja": "ドライブバックアップを整理しました",
+    "zh": "已清理云端备份"
+  },
+  "새 백업을 확인하고 이전 파일 {0}개를 정리했어요. {1}개는 삭제하지 못해 남아 있어요.": {
+    "en": "Verified the new backup and removed {0} older files. {1} could not be deleted and remain.",
+    "ja": "新しいバックアップを確認し、古いファイル{0}件を整理しました。{1}件は削除できず残っています。",
+    "zh": "已验证新备份并清理了 {0} 个旧文件，另有 {1} 个文件未能删除。"
+  },
+  "새 백업을 확인하고 이전 파일 {0}개를 정리했어요.": {
+    "en": "Verified the new backup and removed {0} older files.",
+    "ja": "新しいバックアップを確認し、古いファイル{0}件を整理しました。",
+    "zh": "已验证新备份并清理了 {0} 个旧文件。"
+  },
+  "드라이브는 정리했지만 이 기기에 저장하지 못했어요. 저장 안내에서 다시 시도해 주세요.": {
+    "en": "Cleaned up Drive backups, but could not save on this device. Please retry from the storage notice.",
+    "ja": "ドライブは整理しましたが、この端末に保存できませんでした。保存案内から再試行してください。",
+    "zh": "已清理云端备份，但未能保存到此设备，请在保存提示中重试。"
+  },
+  "오래된 백업 정리": {
+    "en": "Clean up old backups",
+    "ja": "古いバックアップを整理",
+    "zh": "清理旧备份"
+  },
+  "열린 팝업에서 구글 계정을 고르고 허용해 주세요. ": {
+    "en": "Choose your Google account and grant access in the popup window. ",
+    "ja": "開いたポップアップでGoogleアカウントを選んで許可してください。",
+    "zh": "请在弹出的窗口中选择 Google 账号并允许访问。"
+  },
+  "백업 검사 {0} / {1}개 · 받은 본문 {2} MB · 캐시 {3} MB": {
+    "en": "Checking backups {0} / {1} · Downloaded {2} MB · Cache {3} MB",
+    "ja": "バックアップ確認 {0} / {1}件 · 受信 {2} MB · キャッシュ {3} MB",
+    "zh": "检查备份 {0} / {1} 个 · 已下载 {2} MB · 缓存 {3} MB"
+  },
+  "업로드 확인 {0} / {1} MB": {
+    "en": "Verifying upload {0} / {1} MB",
+    "ja": "アップロード確認 {0} / {1} MB",
+    "zh": "校验上传 {0} / {1} MB"
+  },
+  "이전 드라이브 백업 정리 중 ({0} / {1})…": {
+    "en": "Cleaning up older Drive backups ({0} / {1})…",
+    "ja": "古いドライブバックアップを整理中 ({0} / {1})…",
+    "zh": "正在清理旧的云端备份 ({0} / {1})…"
+  },
+  "응답 시간이 지났어요. 네트워크 상태를 확인하고 다시 시도해 주세요.": {
+    "en": "The request timed out. Check your network connection and try again.",
+    "ja": "応答がタイムアウトしました。ネットワーク状態を確認してもう一度お試しください。",
+    "zh": "请求超时，请检查网络连接后重试。"
+  },
+  "이 기기 연결은 끊었지만 구글 계정의 권한 철회를 확인하지 못했어요. 네트워크 연결 후 구글 계정 설정에서 확인해 주세요.": {
+    "en": "Disconnected this device, but could not confirm revoking Google account access. Check your Google account settings once online.",
+    "ja": "この端末の連携は解除しましたが、Googleアカウントの権限取り消しを確認できませんでした。ネットワーク接続後にGoogleアカウント設定でご確認ください。",
+    "zh": "已断开此设备连接，但未能确认是否已撤销 Google 账号权限。联网后请在 Google 账号设置中查看。"
+  },
+  "이 원본에는 다른 백업에 없는 수정·삭제가 있을 수 있어요. 자동으로 제외해 합치지 않아요. 아래에서 검사를 통과한 백업을 직접 선택하면 선택한 자료만 합쳐요. 자동 백업은 만들지 않으니 반영 전에 필요하면 백업 내보내기로 현재 자료를 미리 저장해 두세요.": {
+    "en": "This source may contain edits or deletions not present in other backups, so it is not excluded automatically. Choose verified backups below to merge only the ones you select. No automatic backup is created, so export your current data first if needed.",
+    "ja": "この元データには他のバックアップにない変更・削除が含まれる可能性があるため、自動では除外して統合しません。下で検証に通過したバックアップを直接選ぶと、選択したデータのみ統合します。自動バックアップは作成されないため、反映前に必要であればバックアップのエクスポートで現在のデータを保存しておいてください。",
+    "zh": "此源数据可能包含其他备份中没有的修改或删除，因此不会自动排除并合并。在下方手动选择通过检查的备份后，将仅合并所选数据。应用前不会创建自动备份，如有需要请先通过导出备份保存当前数据。"
+  },
+  "계산 시간이 너무 오래 걸려 중단했어요.": {
+    "en": "Stopped because the calculation took too long.",
+    "ja": "計算に時間がかかりすぎたため中断しました。",
+    "zh": "由于计算耗时过长，操作已中止。"
+  },
+  "선택한 배경 이미지를 찾을 수 없어요. 다시 불러와 주세요.": {
+    "en": "Could not find the selected background image. Please reload it.",
+    "ja": "選択した背景画像が見つかりませんでした。もう一度読み込んでください。",
+    "zh": "找不到所选背景图片，请重新加载。"
+  },
+  "인증 이미지를 저장했어요": {
+    "en": "Saved proof image",
+    "ja": "タイム証明画像を保存しました",
+    "zh": "已保存认证图片"
+  },
+  "이 기기에서 바로 측정": {
+    "en": "Track directly on this device",
+    "ja": "この端末で直接計測",
+    "zh": "在此设备直接计时"
+  },
+  "기록 안 함": {
+    "en": "Not recorded",
+    "ja": "記録しない",
+    "zh": "不记录"
+  },
+  "백업 파일을 저장했어요": {
+    "en": "Saved backup file",
+    "ja": "バックアップファイルを保存しました",
+    "zh": "已保存备份文件"
+  },
+  "CSV 파일을 저장했어요": {
+    "en": "Saved CSV file",
+    "ja": "CSVファイルを保存しました",
+    "zh": "已保存 CSV 文件"
+  },
+  "날짜를 고르면 하루 타임라인을 볼 수 있어요.": {
+    "en": "Choose a date to view the daily timeline.",
+    "ja": "日付を選ぶと1日のタイムラインを表示できます。",
+    "zh": "选择日期即可查看单日时间线。"
+  },
+  "오늘 보기": {
+    "en": "View today",
+    "ja": "今日を見る",
+    "zh": "查看今天"
+  },
+  "현재 하루 목표 {0} 기준": {
+    "en": "Based on current daily goal ({0})",
+    "ja": "現在の1日の目標（{0}）基準",
+    "zh": "基于当前每日目标（{0}）"
+  },
+  "타이머 시간은 1~1440분 사이로 입력해 주세요.": {
+    "en": "Enter a timer duration between 1 and 1440 minutes.",
+    "ja": "タイマー時間は1〜1440分の間で入力してください。",
+    "zh": "请输入 1 到 1440 分钟之间的计时时长。"
+  },
+  "프로젝트 이름을 입력해 주세요.": {
+    "en": "Please enter a project name.",
+    "ja": "プロジェクト名を入力してください。",
+    "zh": "请输入项目名称。"
+  },
+  "집중 시간은 1~180분 사이로 입력해 주세요.": {
+    "en": "Enter a focus duration between 1 and 180 minutes.",
+    "ja": "集中時間は1〜180分の間で入力してください。",
+    "zh": "请输入 1 到 180 分钟之间的专注时长。"
+  },
+  "짧은 휴식은 1~60분 사이로 입력해 주세요.": {
+    "en": "Enter a short break between 1 and 60 minutes.",
+    "ja": "短い休憩は1〜60分の間で入力してください。",
+    "zh": "请输入 1 到 60 分钟之间的短休息时长。"
+  },
+  "긴 휴식은 1~120분 사이로 입력해 주세요.": {
+    "en": "Enter a long break between 1 and 120 minutes.",
+    "ja": "長い休憩は1〜120分の間で入力してください。",
+    "zh": "请输入 1 到 120 分钟之间的长休息时长。"
+  },
+  "작업 횟수는 1~12회 사이로 입력해 주세요.": {
+    "en": "Enter a session count between 1 and 12.",
+    "ja": "集中回数は1〜12回の間で入力してください。",
+    "zh": "请输入 1 到 12 次之间的专注次数。"
+  },
+  "대기 시간은 1~7200초 사이로 입력해 주세요.": {
+    "en": "Enter a wait time between 1 and 7200 seconds.",
+    "ja": "待機時間は1〜7200秒の間で入力してください。",
+    "zh": "请输入 1 到 7200 秒之间的等待时间。"
+  },
+  "배경 이미지를 삭제할까요?": {
+    "en": "Delete this background image?",
+    "ja": "背景画像を削除しますか？",
+    "zh": "要删除这张背景图片吗？"
+  },
+  "삭제한 배경 이미지는 되돌릴 수 없어요.": {
+    "en": "Deleted background images cannot be restored.",
+    "ja": "削除した背景画像は元に戻せません。",
+    "zh": "删除后的背景图片无法恢复。"
+  },
+  "캐릭터 이름을 입력해 주세요.": {
+    "en": "Please enter a character name.",
+    "ja": "キャラクター名を入力してください。",
+    "zh": "请输入角色名称。"
+  },
+  "저장 중": {
+    "en": "Saving",
+    "ja": "保存中",
+    "zh": "保存中"
+  },
+  "이 단계를 건너뛰었어요": {
+    "en": "Skipped this phase",
+    "ja": "このステップをスキップしました",
+    "zh": "已跳过此阶段"
+  },
+  "프로젝트 색상": {
+    "en": "Project color",
+    "ja": "プロジェクトカラー",
+    "zh": "项目颜色"
+  },
+  "1단계: 먼저 지금 기록을 파일로 백업해 두세요.": {
+    "en": "Step 1: Back up your current records to a file first.",
+    "ja": "ステップ1：まず現在の記録をファイルにバックアップしてください。",
+    "zh": "第 1 步：请先将当前记录备份到文件。"
+  },
+  "이 기기의 배경·사운드팩·구글 연결과 자동 실행 설정은 그대로 남습니다.": {
+    "en": "This device's backgrounds, sound packs, Google connection, and autostart setting will remain.",
+    "ja": "この端末の背景・サウンドパック・Google連携・自動起動の設定はそのまま残ります。",
+    "zh": "此设备的背景、音效包、Google 连接和开机自启设置将保留不变。"
+  },
+  "끄면 기본 알림음을 포함한 타이머 소리가 나지 않아요.": {
+    "en": "When off, timer sounds including the default chime will not play.",
+    "ja": "オフにすると、基本の通知音を含むタイマー音が鳴らなくなります。",
+    "zh": "关闭后，包括默认提示音在内的计时器声音都不会播放。"
+  },
+  "다른 창에서 실행 중: {0}": {
+    "en": "Running in another window: {0}",
+    "ja": "別のウィンドウで実行中：{0}",
+    "zh": "正在其他窗口中运行：{0}"
+  },
+  "캐릭터 표시": {
+    "en": "Show character",
+    "ja": "キャラクターを表示",
+    "zh": "显示角色"
+  },
+  "끄면 타이머와 화면에 표시되는 몰리와 캐릭터를 숨겨요.": {
+    "en": "When off, Molly and custom characters are hidden from the timer and views.",
+    "ja": "オフにすると、タイマーや各画面のモリーとキャラクターを非表示にします。",
+    "zh": "关闭后，将隐藏计时器和界面中的莫莉及自定义角色。"
+  },
+  "자동 실행 설정을 저장하지 못했어요.": {
+    "en": "Could not save the autostart setting.",
+    "ja": "自動起動の設定を保存できませんでした。",
+    "zh": "无法保存开机自启设置。"
+  },
+  "감시 프로그램": {
+    "en": "Monitored programs",
+    "ja": "監視プログラム",
+    "zh": "监控程序"
+  },
+  "무입력 대기 시간(초)": {
+    "en": "Idle timeout (sec)",
+    "ja": "無操作待機時間（秒）",
+    "zh": "无操作等待时间（秒）"
+  },
+  "무입력 대기 시간(분)": {
+    "en": "Idle timeout (min)",
+    "ja": "無操作待機時間（分）",
+    "zh": "无操作等待时间（分）"
+  },
+  "타이머 방식": {
+    "en": "Timer mode",
+    "ja": "タイマー方式",
+    "zh": "计时方式"
+  },
+  "초과 집중": {
+    "en": "Overtime focus",
+    "ja": "超過集中",
+    "zh": "超时专注"
+  },
+  "뽀모도로 규칙": {
+    "en": "Pomodoro rules",
+    "ja": "ポモドーロ設定",
+    "zh": "番茄钟规则"
+  },
+  "글자 색": {
+    "en": "Text color",
+    "ja": "文字色",
+    "zh": "文字颜色"
+  },
+  "긴 휴식 간격": {
+    "en": "Long break interval",
+    "ja": "長い休憩の間隔",
+    "zh": "长休息间隔"
+  },
+  "시스템 알림": {
+    "en": "System notifications",
+    "ja": "システム通知",
+    "zh": "系统通知"
+  },
+  "미니 모드 크기": {
+    "en": "Mini mode size",
+    "ja": "ミニモードサイズ",
+    "zh": "迷你模式大小"
+  },
+  "집중 시간": {
+    "en": "Focus duration",
+    "ja": "集中時間",
+    "zh": "专注时长"
+  },
+  "항상 위": {
+    "en": "Always on top",
+    "ja": "常に最前面",
+    "zh": "始终置顶"
+  },
+  "권한이 부족해 시작 프로그램 설정을 바꿀 수 없어요.": {
+    "en": "Insufficient permissions to change the startup setting.",
+    "ja": "権限が不足しているため、自動起動の設定を変更できません。",
+    "zh": "权限不足，无法更改开机自启设置。"
+  },
+  "시작 프로그램 설정을 열지 못했어요. Windows 설정에서 다시 확인해 주세요.": {
+    "en": "Could not open startup settings. Please check them in Windows Settings.",
+    "ja": "自動起動の設定を開けませんでした。Windowsの設定で再度ご確認ください。",
+    "zh": "无法打开开机自启设置，请在 Windows 设置中重新检查。"
+  },
+  "시작 프로그램 설정을 읽지 못했어요. Windows 설정에서 다시 확인해 주세요.": {
+    "en": "Could not read startup settings. Please check them in Windows Settings.",
+    "ja": "自動起動の設定を読み込めませんでした。Windowsの設定で再度ご確認ください。",
+    "zh": "无法读取开机自启设置，请在 Windows 设置中重新检查。"
+  },
+  "시작 프로그램 설정을 바꾸지 못했어요. Windows 설정에서 다시 확인해 주세요.": {
+    "en": "Could not update startup settings. Please check them in Windows Settings.",
+    "ja": "自動起動の設定を変更できませんでした。Windowsの設定で再度ご確認ください。",
+    "zh": "无法更改开机自启设置，请在 Windows 设置中重新检查。"
+  },
+  "현재 앱 경로를 확인하지 못했어요.": {
+    "en": "Could not determine the current app path.",
+    "ja": "現在のアプリの場所を確認できませんでした。",
+    "zh": "无法确定当前应用的路径。"
+  },
+  "토큰 크기가 너무 커요.": {
+    "en": "The sign-in token is too large.",
+    "ja": "トークンのサイズが大きすぎます。",
+    "zh": "登录令牌过大。"
+  },
+  "로그인 정보를 안전하게 암호화하지 못했어요.": {
+    "en": "Could not securely encrypt sign-in credentials.",
+    "ja": "ログイン情報を安全に暗号化できませんでした。",
+    "zh": "无法安全加密登录信息。"
+  },
+  "암호화된 로그인 정보를 읽지 못했어요.": {
+    "en": "Could not read the encrypted sign-in credentials.",
+    "ja": "暗号化されたログイン情報を読み込めませんでした。",
+    "zh": "无法读取加密的登录信息。"
+  },
+  "저장된 로그인 정보를 복호화하지 못했어요.": {
+    "en": "Could not decrypt the saved sign-in credentials.",
+    "ja": "保存されたログイン情報を復号できませんでした。",
+    "zh": "无法解密已保存的登录信息。"
+  },
+  "저장된 로그인 정보 형식이 올바르지 않아요.": {
+    "en": "The saved sign-in credentials format is invalid.",
+    "ja": "保存されたログイン情報の形式が正しくありません。",
+    "zh": "已保存的登录信息格式无效。"
+  },
+  "저장된 로그인 정보를 읽지 못했어요.": {
+    "en": "Could not read the saved sign-in credentials.",
+    "ja": "保存されたログイン情報を読み込めませんでした。",
+    "zh": "无法读取已保存的登录信息。"
+  }
+}

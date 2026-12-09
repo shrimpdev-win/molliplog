@@ -1,0 +1,21 @@
+/* Native fonts include the glyphs and line-breaking conventions of each language. */
+:root:lang(en) { --font: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif; --cute: var(--font); }
+:root:lang(ja) { --font: 'Yu Gothic UI', Meiryo, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif; --cute: var(--font); }
+:root:lang(zh) { --font: 'Microsoft YaHei UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; --cute: var(--font); }
+:root:not(:lang(ko)) body { word-break: normal; overflow-wrap: break-word; }
+.language-settings .select-wrap { width: 100%; min-width: 0; }
+.language-settings .select { width: 100%; }
+:root:not(:lang(ko)) .settings-navigation-options .btn {
+  height: auto;
+  padding-block: 6px;
+  line-height: 1.25;
+  white-space: normal;
+}
+:root:not(:lang(ko)) :is(.settings-grid, .settings-dialog) .btn {
+  max-width: 100%;
+  height: auto;
+  min-height: var(--settings-control-height);
+  padding-block: 6px;
+  white-space: normal;
+  text-align: center;
+}

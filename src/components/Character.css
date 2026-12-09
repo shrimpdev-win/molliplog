@@ -1,0 +1,10 @@
+.character { position: relative; display: block; flex: none; overflow: hidden; pointer-events: none; }
+.character-motion { position: absolute; inset: 0; }
+.character-sprite { position: absolute; display: block; background-repeat: no-repeat; }
+.character-shadow { position: absolute; left: 24%; top: 90%; width: 52%; height: 8%; border-radius: 50%; background: #3d2a26; opacity: .08; }
+.character-motion.bounce { animation: character-bounce 1.8s ease-in-out infinite alternate; }
+.character[data-motion="off"] .character-motion { animation: none; }
+@keyframes character-bounce { from { transform: translateY(0); } to { transform: translateY(-3%); } }
+@media (prefers-reduced-motion: reduce) { .character-motion.bounce { animation: none; } }
+.character { aspect-ratio: 1; }
+:where(.character) { width: var(--character-size); height: var(--character-size); }

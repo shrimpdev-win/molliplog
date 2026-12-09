@@ -1,0 +1,97 @@
+.settings-navigation {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  padding: 4px 0;
+  background: var(--surface);
+  border-radius: 12px;
+  margin: 0;
+}
+/* 고정 바로가기는 페이지 위쪽 여백(약 18px) 아래에 붙으므로 그 여백 + 바로가기 높이 + 12px 틈을 둔다 */
+.settings-grid :is([id], h2) { scroll-margin-top: calc(var(--settings-nav-height, 44px) + 30px); }
+.settings-navigation-trigger { width: 100%; justify-content: space-between; gap: 8px; min-height: 36px; border-radius: 12px; }
+.settings-navigation-label { display: flex; align-items: baseline; gap: 6px; min-width: 0; overflow: hidden; }
+.settings-navigation-label > span:first-child { flex: none; }
+.settings-navigation-current { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--accent-text); font-size: 12px; }
+.settings-navigation-current::before { content: '·'; margin-right: 6px; color: var(--sub); }
+.settings-navigation-trigger > svg { flex: none; }
+.settings-navigation-popover { padding: 10px; width: 270px; }
+.settings-navigation-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.settings-navigation-options .btn { min-height: 36px; border-radius: 10px; font-size: 12px; }
+.settings-navigation-options .btn[aria-current='location'] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-text); }
+.settings-navigation-close { grid-column: 1 / -1; min-height: 32px; }
+.mini-layout-options { display: flex; flex-direction: column; gap: var(--settings-item-gap); }
+.mini-layout-card { position: relative; padding: var(--settings-item-gap); border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.mini-layout-card[data-selected='true'] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.mini-layout-option { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 0 0; border: 0; background: transparent; color: var(--ink); text-align: left; }
+.mini-layout-option::after { content: ''; position: absolute; z-index: 1; inset: 0; border-radius: 16px; }
+.mini-layout-option:focus-visible { outline: none; }
+.mini-layout-option:focus-visible::after { outline: 3px solid var(--focus); outline-offset: 2px; }
+.mini-layout-preview { display: flex; justify-content: center; width: 100%; pointer-events: none; }
+.mini-layout-viewport { position: relative; overflow: hidden; border-radius: 10px; box-shadow: 0 0 0 1px var(--line), 0 3px 10px #00000008; }
+.mini-layout-scaled { position: absolute; top: 0; left: 0; transform-origin: top left; }
+.mini-layout-scaled .mini-embedded { position: relative; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+.mini-layout-description { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.mini-layout-description strong { font-size: 14px; }
+.mini-layout-description small { font-size: 11px; line-height: 1.4; color: var(--sub); }
+.mini-layout-selected { flex: none; width: 16px; color: var(--accent-text); }
+
+/* A separate stack in each column keeps shorter cards from leaving empty rows. */
+.settings-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--settings-section-gap);
+  min-width: 0;
+}
+.settings-grid .panel {
+  padding: var(--settings-inset);
+  gap: var(--settings-item-gap);
+  border-width: 1px;
+  border-radius: var(--r-lg, 20px);
+}
+/* 설정 카드 글자 위계: 카드 제목(h2 17px) > 묶음 제목(h3 14px, 흐린 색) > 설명(.muted 12px) */
+.settings-grid .panel h2 {
+  font-size: 17px;
+  line-height: 1.35;
+}
+.settings-grid .panel h3 { font-size: 14px; line-height: 1.45; color: var(--sub); }
+.settings-grid .field-row {
+  min-height: var(--settings-control-height);
+  gap: var(--settings-item-gap);
+}
+.settings-grid .field-row > :is(.lbl, label, span:first-child) { min-width: 0; }
+/* 스위치 줄: 라벨이 길어 줄바꿈되어도 스위치는 항상 오른쪽 끝 같은 자리에 둔다 */
+.settings-grid .field-row:has(> .toggle) { flex-wrap: nowrap; align-items: center; gap: 10px; }
+.settings-grid .field-row:has(> .toggle) > :is(.lbl, label, span:first-child) { flex: 1 1 0; }
+/* 세그먼트: 가로 스크롤 대신 남는 폭을 나눠 쓰고, 좁으면 다음 줄로 내려 전체 폭을 쓴다(300px 영어·일본어 넘침 방지) */
+.settings-grid .seg { display: flex; flex: 1 1 auto; max-width: 100%; min-width: 0; overflow: visible; }
+.settings-grid .seg-btn { flex: 1 1 0; min-width: 0; height: auto; min-height: 36px; padding-inline: 8px; white-space: normal; line-height: 1.25; }
+.touch .settings-grid .seg-btn { min-height: 40px; }
+.settings-grid .proj-row { min-width: 0; }
+.settings-grid .proj-row .text-input { min-width: 0; flex: 1; }
+.settings-grid .snapshot-row { border-width: 1px; border-radius: 12px; }
+.capture-path { width: 100%; resize: none; min-height: 74px; height: auto; background: var(--soft); color: var(--ink-2); overflow-wrap: anywhere; font-size: 12px; line-height: 1.6; }
+.capture-settings .btn-row { flex-wrap: wrap; }
+.text-color-options { display: flex; flex-wrap: wrap; gap: var(--settings-field-gap); }
+.text-color-options .swatch { border: 1px solid var(--field); }
+.swatch-chip.accent-custom.custom { border-color: var(--accent); background: var(--accent-softer); color: var(--accent-text); }
+.swatch-chip .color-pick-face { width: 20px; height: 20px; }
+.permission-state { flex: none; padding: 4px 10px; border-radius: 999px; font-size: 12px; background: var(--soft); color: var(--sub); }
+.permission-state[data-state='granted'] { background: var(--accent-softer); color: var(--accent-text); }
+.danger-zone { display: grid; gap: var(--settings-field-gap); padding-top: var(--settings-item-gap); border-top: 1px dashed var(--line); justify-items: start; }
+.danger-zone .muted { margin: 0; }
+#display-settings .display-group + .display-group { margin-top: var(--settings-item-gap, 16px); padding-top: var(--settings-item-gap, 16px); border-top: 1px solid var(--line); }
+#display-settings .settings-section-head .muted { margin: 0; }
+@media (max-width: 359px) {
+  /* 좁은 창에서는 테마 색 칩이 한 줄에 하나씩 쌓이지 않도록 몰리 미리보기를 숨긴다 */
+  .theme-pick .theme-molly { display: none; }
+}
+
+/* 선택된 버튼(크기 프리셋 등): 공통 스타일이 오기 전에도 눌린 상태가 또렷하게 보이도록 보강한다 */
+.settings-grid .btn[aria-pressed='true'] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-text); }
+.autostart-error { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.autostart-error .settings-error { flex: 1 1 160px; min-width: 0; }
+/* 첫 화면 골격의 줄 높이를 실제 설정 줄(40px)과 같게 맞춰 불러온 뒤 화면이 밀리지 않게 한다 */
+.settings-placeholder .settings-grid .field-row { min-height: var(--settings-control-height, 40px); }
+.settings-placeholder .settings-grid .settings-value-placeholder { height: 28px; }

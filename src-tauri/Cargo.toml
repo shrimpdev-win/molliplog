@@ -1,0 +1,40 @@
+[package]
+name = "molliplog"
+version = "0.2.47"
+description = "Molliplog — Windows desktop focus timer and work log (Pomodoro, stopwatch, countdown)"
+authors = ["shrimpdev <shrimpdev001@gmail.com>"]
+license = "GPL-3.0-only"
+repository = "https://github.com/shrimpdev-win/molliplog"
+homepage = "https://shrimpdev.win/en/programs/molliplog/"
+edition = "2021"
+
+[lib]
+# 모바일 빌드에는 staticlib/cdylib 가 필요하다
+name = "molliplog_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+# Opt-in for isolated runtime verification of optimized builds. Normal release
+# builds keep their production identifier and storage paths.
+review-profile = []
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+serde_json = "1"
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-notification = "2"
+tauri-plugin-store = "2"
+tauri-plugin-http = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+
+[target.'cfg(any(target_os = "windows", target_os = "macos", target_os = "linux"))'.dependencies]
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Globalization", "Win32_System_Registry", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_System_StationsAndDesktops", "Win32_System_Diagnostics_ToolHelp", "Win32_System_RemoteDesktop"] }
+windows = { version = "0.62", features = ["Win32_UI_Shell_PropertiesSystem", "Win32_UI_Shell_Common", "Win32_System_Com_StructuredStorage", "Win32_System_Variant", "Win32_Storage_FileSystem"] }

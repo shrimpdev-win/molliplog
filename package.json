@@ -1,0 +1,57 @@
+{
+  "name": "molliplog",
+  "private": true,
+  "version": "0.2.47",
+  "description": "Molliplog — Local-first Windows desktop focus timer and work log (Pomodoro, stopwatch, countdown)",
+  "license": "GPL-3.0-only",
+  "author": "shrimpdev <shrimpdev001@gmail.com>",
+  "homepage": "https://shrimpdev.win/en/programs/molliplog/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shrimpdev-win/molliplog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shrimpdev-win/molliplog/issues"
+  },
+  "keywords": [
+    "pomodoro",
+    "stopwatch",
+    "timer",
+    "focus",
+    "time-tracker",
+    "tauri",
+    "windows",
+    "desktop-app"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.12.4",
+    "@tauri-apps/plugin-http": "^2.8.3",
+    "@tauri-apps/plugin-notification": "^2.7.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource/gowun-dodum": "^5.3.0",
+    "@fontsource/jua": "^5.3.0",
+    "@playwright/test": "^1.64.1",
+    "@tauri-apps/cli": "^2.12.4",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "fake-indexeddb": "^6.2.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  }
+}

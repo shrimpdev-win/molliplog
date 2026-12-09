@@ -1,0 +1,62 @@
+# Changelog
+
+All notable changes to **Molliplog** are documented in this file.
+
+## 0.2.47 - 2026-12-09
+
+First public open-source release under `GPL-3.0-only`, paired with a comprehensive security, reliability, and UX hardening pass.
+
+### Security & Native Reliability
+
+- Encrypt Google Drive OAuth refresh tokens on Windows using **DPAPI** (`CryptProtectData` / `CryptUnprotectData`), automatically migrating existing local entries and zeroing sensitive buffers after use.
+- Harden the local OAuth redirect listener with strict `state` matching, single `Host` header validation, concurrent connection caps, non-blocking preconnect tolerance, and explicit URL/port checks.
+- Replace shell-based startup registration with direct Win32 Registry API (`RegOpenKeyExW` / `RegSetValueExW` / `RegDeleteValueW`) verification and user-friendly localized error reporting.
+- Restrict frontend capabilities by removing unused direct `store:default` IPC permissions while keeping Rust-side storage strictly bounded and symlink-safe.
+- Improve Windows program tracking for UWP (`ApplicationFrameHost.exe`) child apps and guard timer elapsed calculations against backwards system-clock jumps.
+- Stream native pack/image file picks with size limits and consistent error deduplication.
+
+### UX, Sync & Internationalization
+
+- Add manual cleanup of older Google Drive sync snapshots when remote backups exceed storage budgets (`128 MB` guidance).
+- Require explicit confirmation (`alertdialog`) before deleting custom background images and surface invalid JSON backup errors persistently inline inside the backup panel.
+- Enforce `1–1440` minute validation in countdown project settings, keep 4-button dialog footers wrapping cleanly at `300 px`, and refine scaled mini-mode hit areas and compact confirmation layout.
+- Allow restoring the main window by double-clicking empty space in mini mode.
+- Expand and align **English**, **Korean**, **Japanese**, and **Simplified Chinese** translations across UI controls, sync conflict prompts, and native Rust error messages.
+
+## 0.2.46 - 2026-12-05
+
+- Refined the header and mini-mode update notification button size and softer green styling.
+- Simplified the update dialog and settings update card to focus on version info and the download action.
+
+## 0.2.45 - 2026-12-05
+
+- Added unobtrusive update notifications linked to the official `shrimpdev.win` release page, with options to dismiss, skip a version, disable automatic checks, or check manually in Settings.
+
+## 0.2.44 - 2026-12-04
+
+- Added a custom background gallery supporting up to 12 stored images (`40 MB` total) and 6 built-in light/dark-aware presets.
+- Improved contrast across dark/pastel background combinations, sound-pack multi-file import, and 4-language UI polish.
+
+## 0.2.43 - 2026-12-02
+
+- Improved multi-monitor window recovery, keyboard accessibility across mini confirmation dialogs, idle-time calculation accuracy, and animated image error handling.
+
+## 0.2.42 - 2026-11-27
+
+- Added optional per-project automatic timer start when a watched Windows program launches.
+
+## 0.2.41 - 2026-11-27
+
+- Added stopwatch lap recording controls across all three mini modes (Character Card, Horizontal Card, and Slim Bar).
+
+## 0.2.40 - 2026-11-21
+
+- Added customizable capture save folder selection in Settings and per-project option to include stopwatch laps in Time Proof PNGs.
+
+## 0.2.38 - 2026-11-17
+
+- Added offline four-language localization (**Korean**, **English**, **Japanese**, **Simplified Chinese**) following system locale by default.
+
+## 0.2.36 - 2026-11-14
+
+- Added multi-program tracking per project and second-granularity idle auto-pause settings.

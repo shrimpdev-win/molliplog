@@ -1,0 +1,69 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Molliplog",
+  "version": "0.2.47",
+  "identifier": "com.molliplog.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "몰입로그",
+        "width": 360,
+        "height": 760,
+        "minWidth": 300,
+        "minHeight": 520,
+        "maxWidth": 360,
+        "maxHeight": 760,
+        "center": true,
+        "resizable": true,
+        "maximizable": false,
+        "decorations": false,
+        "shadow": false,
+        "transparent": true,
+        "backgroundColor": "#00000000"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'",
+      "devCsp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost ws:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "molliplog",
+    "shortDescription": "몰입로그 — 집중 타이머와 작업 기록 매니저",
+    "longDescription": "뽀모도로, 스톱워치, 카운트다운 타이머와 프로젝트별 작업 기록, 맞춤 배경·사운드팩·캐릭터를 지원하는 Windows 데스크톱 집중 매니저입니다.",
+    "copyright": "Copyright © 2026 shrimpdev",
+    "homepage": "https://shrimpdev.win/en/programs/molliplog/",
+    "targets": "all",
+    "windows": {
+      "nsis": {
+        "languages": [
+          "Korean",
+          "English"
+        ],
+        "displayLanguageSelector": false,
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "sidebarImage": "installer/sidebar.bmp",
+        "headerImage": "installer/header.bmp",
+        "installerHooks": "installer/branding.nsh",
+        "template": "installer/template.nsi"
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

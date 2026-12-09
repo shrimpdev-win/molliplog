@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 몰입로그 앱 아이콘: 크림색 바탕 위의 몰리. npx tauri icon app-icon.svg 로 아이콘을 다시 만든다 -->
+  <rect x="64" y="88" width="896" height="896" rx="216" fill="#F4C9BB"/>
+  <rect x="64" y="56" width="896" height="896" rx="216" fill="#FFF1EA"/>
+  <g transform="translate(128 112) scale(6.4)">
+    <ellipse cx="60" cy="111" rx="31" ry="5" fill="#3D2A26" opacity="0.08"/>
+    <g fill="#EF6D63" stroke="#3D2A26" stroke-opacity="0.1" stroke-width="1.5">
+      <ellipse cx="18" cy="84" rx="6.5" ry="8.5" transform="rotate(28 18 84)"/>
+      <ellipse cx="102" cy="84" rx="6.5" ry="8.5" transform="rotate(-28 102 84)"/>
+    </g>
+    <path d="M60 28c27 0 46 17 46 41s-19 37-46 37-46-13-46-37 19-41 46-41z" fill="#EF6D63"/>
+    <ellipse cx="60" cy="90" rx="31" ry="14" fill="#FFFFFF" opacity="0.14"/>
+    <ellipse cx="35" cy="50" rx="9" ry="5.5" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 35 50)"/>
+    <path d="M60 30c0-6 1.5-10 4.5-13.5" stroke="#3F9A5C" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M63.5 18c6-7.5 15.5-8.5 22-5.5-3 7.5-13 11.5-22 5.5z" fill="#5DB97A"/>
+    <path d="M60.5 23c-5-6.5-13.5-7.5-19-4.5 3 6.5 11.5 9.5 19 4.5z" fill="#73CC8E"/>
+    <ellipse cx="33" cy="77" rx="8" ry="4.5" fill="#FF9F96" opacity="0.8"/>
+    <ellipse cx="87" cy="77" rx="8" ry="4.5" fill="#FF9F96" opacity="0.8"/>
+    <circle cx="45" cy="67" r="5.6" fill="#3D2A26"/>
+    <circle cx="75" cy="67" r="5.6" fill="#3D2A26"/>
+    <circle cx="46.9" cy="65" r="1.9" fill="#FFFFFF"/>
+    <circle cx="76.9" cy="65" r="1.9" fill="#FFFFFF"/>
+    <path d="M54 77q6 6 12 0" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

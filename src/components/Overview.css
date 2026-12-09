@@ -1,0 +1,23 @@
+.stats-page { container: stats-page / inline-size; }
+.stats-page .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.stats-page .kpi { min-width: 0; padding: 16px; border-width: 1px; border-radius: 16px; display: grid; grid-template-rows: auto 1fr auto; gap: 8px; }
+.stats-page .kpi-label { line-height: 1.4; word-break: keep-all; }
+.stats-page .kpi-value { align-self: center; font-size: clamp(22px, 3.5cqi, 30px); line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.stats-page .kpi-note { min-height: 3em; font-size: 11px; line-height: 1.5; word-break: keep-all; overflow-wrap: anywhere; }
+@container stats-page (min-width: 800px) { .stats-page .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container stats-page (max-width: 280px) { .stats-page .kpis { grid-template-columns: minmax(0, 1fr); } }
+/* 기록 분석 차트: 세로축 폭은 눈금 글자 길이(--axis)에 맞추고, 숫자는 같은 폭으로 정렬한다 */
+.stats-page .chart { margin-left: var(--axis, 34px); }
+.stats-page .x-labels { margin-left: var(--axis, 34px); }
+.stats-page .grid-line span { left: calc(-1 * var(--axis, 34px)); width: calc(var(--axis, 34px) - 4px); }
+.stats-page :is(.bar-val, .x-labels span, .bd-val, .bd-pct, .split-legend b, .cal-v) { font-variant-numeric: tabular-nums; }
+.stats-page .chart-empty { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; margin: 0; padding: 0 12px; color: var(--sub); font-size: 12px; text-align: center; pointer-events: none; }
+/* 막대가 많은 좁은 차트: 간격을 더 줄여 막대가 사라지지 않게 하고, 겹치는 값 글자는 최대·현재 막대만 남긴다 */
+@container stats-page (max-width: 340px) {
+  .stats-page .chart-wrap[data-density='dense'] { --gap: 1px !important; }
+  .stats-page .chart-wrap[data-density='many'] { --gap: 3px !important; }
+}
+@container stats-page (max-width: 480px) {
+  .stats-page .chart-wrap:is([data-density='many'], [data-density='dense']) .bar-val.minor { visibility: hidden; }
+}
+.stats-page .bar-fill { min-width: 2px; }

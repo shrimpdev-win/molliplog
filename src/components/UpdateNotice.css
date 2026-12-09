@@ -1,0 +1,425 @@
+/* ───────── 업데이트 알림 (1안: 제목 표시줄 초록 ↓ + 팝오버 + 미니 + 설정 카드) ───────── */
+:root {
+  /* 부드러운 민트·세이지 그린 팔레트: 텍스트/아이콘 대비 AA(4.5:1+) 유지 */
+  --upd: #56b881;
+  --upd-text: #1f7644;
+  --upd-fill: #64c18b;
+  --upd-fill-edge: #49ab73;
+  --on-upd: #103821;
+  --upd-soft: #e2f4e9;
+  --upd-btn-bg: #dcf3e5;
+  --upd-btn-hover: #cbead7;
+  --upd-line: #9ad4b1;
+}
+
+:root[data-theme='dark'] {
+  --upd: #58be85;
+  --upd-text: #7be0a5;
+  --upd-fill: #58bf84;
+  --upd-fill-edge: #3e9d67;
+  --on-upd: #0d2617;
+  --upd-soft: #1f392a;
+  --upd-btn-bg: #223f2f;
+  --upd-btn-hover: #2b4e3a;
+  --upd-line: #3f7b59;
+}
+
+/* 제목 표시줄 초록 ↓ 원형 버튼 — 기존 버튼보다 작고 여유 있게 배치 */
+.tb-btn.tb-upd {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1.5px solid var(--upd-line);
+  background: var(--upd-btn-bg);
+  color: var(--upd-text);
+  flex: none;
+  box-shadow: none;
+}
+
+.tb-btn.tb-upd:hover:not(:disabled) {
+  background: var(--upd-btn-hover);
+  color: var(--upd-text);
+  transform: translateY(-1px);
+}
+
+.tb-btn.tb-upd:focus-visible {
+  outline-offset: 1px;
+}
+
+.tb-btn.tb-upd::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 1.5px solid var(--upd);
+  opacity: 0;
+  animation: upd-pulse 2.8s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes upd-pulse {
+  0% { opacity: 0.56; transform: scale(0.94); }
+  70%, 100% { opacity: 0; transform: scale(1.14); }
+}
+
+/* 타이머 실행 중이거나 팝오버가 열려 있을 때는 펄스를 멈춰 집중을 방해하지 않는다 */
+.tb-btn.tb-upd[data-running='true']::after,
+.tb-btn.tb-upd[aria-expanded='true']::after {
+  animation: none;
+  opacity: 0;
+}
+
+[data-artwork='true'] .tb-btn.tb-upd {
+  border: 1.5px solid var(--upd-line);
+  box-shadow: 0 1px 4px rgb(0 0 0 / .16);
+}
+
+/* 300~360px 네이티브 창(높이 42px)에서 버튼이 가장자리에 닿지 않고 여유 있게 보이도록 크기를 맞춘다 */
+@media (max-width: 380px) {
+  .native-titlebar:has(.tb-upd) .tb-right {
+    gap: 4px;
+    padding-right: 10px;
+  }
+  .native-titlebar:has(.tb-upd) .tb-btn,
+  .native-titlebar:has(.tb-upd) .win-btn {
+    width: 32px;
+    height: 32px;
+  }
+  .native-titlebar:has(.tb-upd) .tb-btn.tb-upd {
+    width: 28px;
+    height: 28px;
+  }
+  .touch .native-titlebar:has(.tb-upd) .tb-right {
+    gap: 3px;
+    padding-right: 8px;
+  }
+  .touch .native-titlebar:has(.tb-upd) .tb-btn,
+  .touch .native-titlebar:has(.tb-upd) .win-btn {
+    width: 32px;
+    height: 32px;
+  }
+  .touch .native-titlebar:has(.tb-upd) .tb-btn.tb-upd {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 340px) {
+  .native-titlebar:has(.tb-upd) .tb-left {
+    padding-left: 10px;
+    gap: 5px;
+  }
+  .native-titlebar:has(.tb-upd) .tb-left .logo {
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .native-titlebar:has(.tb-upd) .tb-right {
+    gap: 3px;
+    padding-right: 10px;
+  }
+  .native-titlebar:has(.tb-upd) .tb-btn,
+  .native-titlebar:has(.tb-upd) .win-btn {
+    width: 28px;
+    height: 28px;
+  }
+  .native-titlebar:has(.tb-upd) .tb-btn.tb-upd {
+    width: 26px;
+    height: 26px;
+  }
+  .touch .native-titlebar:has(.tb-upd) .tb-right {
+    gap: 2px;
+    padding-right: 8px;
+  }
+  .touch .native-titlebar:has(.tb-upd) .tb-btn,
+  .touch .native-titlebar:has(.tb-upd) .win-btn {
+    width: 30px;
+    height: 30px;
+  }
+  .touch .native-titlebar:has(.tb-upd) .tb-btn.tb-upd {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* 팝오버 */
+.update-popover {
+  width: min(284px, calc(100vw - 16px));
+  padding: 0;
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--line);
+  box-shadow: var(--shadow-pop);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.upd-pop-body {
+  padding: 13px 14px 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: 0;
+}
+
+.upd-pop-body:focus {
+  outline: none;
+}
+
+.upd-pop-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.upd-badge-ico {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--upd-soft);
+  color: var(--upd-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.upd-pop-head h2 {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.upd-close {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--sub);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upd-close:hover {
+  background: var(--soft-2);
+  color: var(--ink);
+}
+
+.upd-ver-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.upd-chip-old,
+.upd-chip-new {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.upd-chip-old {
+  background: var(--soft);
+  color: var(--ink-2);
+  border: 1px solid var(--line);
+}
+
+.upd-chip-new {
+  background: var(--upd-soft);
+  color: var(--upd-text);
+  border: 1px solid var(--upd-line);
+}
+
+.upd-ver-arrow {
+  color: var(--sub);
+  font-size: 12px;
+}
+
+.upd-date {
+  font-size: 11.5px;
+  color: var(--sub);
+  margin-left: auto;
+}
+
+.upd-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 38px;
+  padding: 6px 14px;
+  border: 1px solid var(--upd-fill-edge);
+  border-radius: 999px;
+  background: var(--upd-fill);
+  color: var(--on-upd);
+  box-shadow: 0 2px 0 var(--upd-fill-edge);
+  font-family: var(--cute);
+  font-size: 13.5px;
+  line-height: 1.25;
+  transition: transform 0.12s ease-out, filter 0.15s;
+}
+
+.upd-cta:hover {
+  filter: brightness(1.04);
+}
+
+.upd-cta:active {
+  transform: scale(var(--press-scale, 0.96));
+}
+
+.upd-ext {
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.upd-optout-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.upd-secondary {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 32px;
+  height: auto;
+  padding: 4px 10px;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.25;
+  font-size: 12px;
+}
+
+.upd-optout-foot {
+  display: flex;
+  justify-content: center;
+  padding-top: 2px;
+}
+
+.upd-mute {
+  min-height: 26px;
+  padding: 2px 8px;
+  font-size: 11.5px;
+  color: var(--sub);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.upd-mute:hover {
+  color: var(--ink);
+}
+
+/* 미니 모드 모서리 초록 ↓ 배지 — 설정·펼치기 아이콘과 크기·무게감을 맞춘다 */
+.mini-expand.mini-update-btn {
+  top: 7px;
+  right: calc(16px + var(--mini-corner) * 2);
+  width: calc(var(--mini-corner) - 2px);
+  height: calc(var(--mini-corner) - 2px);
+  border: 1.5px solid var(--upd-line);
+  border-radius: 50%;
+  background: var(--upd-btn-bg);
+  color: var(--upd-text);
+  box-shadow: none;
+}
+
+.mini-expand.mini-update-btn:hover,
+.mini-expand.mini-update-btn:focus-visible {
+  background: var(--upd-btn-hover);
+  color: var(--upd-text);
+  filter: none;
+}
+
+.mini[data-artwork='true'] .mini-expand.mini-update-btn {
+  border-color: var(--upd-line);
+  box-shadow: 0 1px 4px rgb(0 0 0 / .18);
+}
+
+.balanced-mini:has(.mini-update-btn) .mini-status-row {
+  padding-right: calc(var(--mini-corner) * 3 + 16px);
+}
+
+/* 설정 화면 업데이트 카드 */
+.upd-settings-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.upd-status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: var(--soft);
+  color: var(--sub);
+  border: 1px solid var(--line);
+}
+
+.upd-status-pill.available {
+  background: var(--upd-soft);
+  color: var(--upd-text);
+  border-color: var(--upd-line);
+}
+
+.upd-settings-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding: 11px 12px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--upd-line);
+}
+
+.upd-settings-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.upd-settings-cta-row .upd-cta {
+  width: auto;
+  flex: 1 1 160px;
+}
+
+.upd-check-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tb-btn.tb-upd::after {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}

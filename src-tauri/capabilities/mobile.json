@@ -1,0 +1,11 @@
+{
+  "$schema": "../gen/schemas/mobile-schema.json",
+  "identifier": "mobile",
+  "description": "Android · iOS: 창 제어 없이 기본 권한만",
+  "windows": ["main"],
+  "platforms": ["android", "iOS"],
+  "permissions": [
+    "core:default", "notification:default",
+    { "identifier": "http:default", "allow": [{ "url": "https://www.googleapis.com/drive/v3/*" }, { "url": "https://www.googleapis.com/upload/drive/v3/*" }, { "url": "https://oauth2.googleapis.com/token" }, { "url": "https://oauth2.googleapis.com/revoke" }, { "url": "https://shrimpdev.win/api/version/molliplog" }, { "url": "https://shrimpdev.win/api/version/molliplog/*" }] }
+  ]
+}

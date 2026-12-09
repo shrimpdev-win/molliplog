@@ -1,0 +1,81 @@
+/* Shared spacing for settings pages and project dialogs.
+   Field content: 8px; separate settings: 16px; sections: 24px.
+   Containers own spacing; children do not add vertical margins. */
+:root {
+  --settings-field-gap: 8px;
+  --settings-item-gap: 16px;
+  --settings-section-gap: 24px;
+  --settings-inset: 24px;
+  --settings-control-height: 40px;
+  /* 고정 설정 바로가기(트리거 36px + 위아래 4px) 높이. 이동한 제목이 바로 아래에 붙도록 맞춘다 */
+  --settings-nav-height: 44px;
+}
+
+:is(.settings-grid, .settings-dialog) :is(.field, .field-col) {
+  gap: var(--settings-field-gap);
+}
+
+:is(.settings-grid, .settings-dialog) .muted { font-size: 12px; line-height: 1.5; }
+:is(.settings-grid, .settings-dialog) :is(input.text-input, .select, .num-field) {
+  height: var(--settings-control-height);
+}
+:is(.settings-grid, .settings-dialog) .btn-row { gap: var(--settings-field-gap); }
+:is(.settings-grid, .settings-dialog) .btn:not(.small) { min-height: var(--settings-control-height); }
+.page.settings-page { gap: var(--settings-section-gap); }
+
+.settings-stack { display: grid; gap: var(--settings-item-gap); min-width: 0; }
+.settings-section-head { display: grid; gap: var(--settings-field-gap); min-width: 0; }
+.settings-section-head h3 { margin: 0; font: 14px/1.45 var(--cute); color: var(--sub); }
+.settings-options { display: grid; gap: var(--settings-field-gap); }
+.settings-options .check-row { min-height: 32px; gap: var(--settings-field-gap); }
+.settings-options .check-row input { flex: none; }
+
+.settings-dialog .dialog-head {
+  padding: var(--settings-inset) var(--settings-inset) var(--settings-item-gap);
+  gap: var(--settings-item-gap);
+  align-items: flex-start;
+}
+.settings-dialog .dialog-head h2 { min-width: 0; overflow-wrap: anywhere; }
+.settings-dialog .dialog-head > button { flex: none; }
+.settings-dialog .dialog-form {
+  padding: 0 var(--settings-inset) var(--settings-inset);
+  gap: var(--settings-section-gap);
+}
+.settings-dialog .dialog-foot {
+  padding-top: var(--settings-item-gap);
+  border-top: 1px solid var(--line);
+  gap: var(--settings-field-gap);
+  flex-wrap: wrap;
+}
+.project-timer-settings { display: grid; gap: var(--settings-item-gap); min-width: 0; }
+.preset-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--settings-item-gap);
+}
+.project-program-settings, .project-idle-settings {
+  border-top: 1px solid var(--line);
+  padding-top: var(--settings-section-gap);
+}
+.project-program-settings .select { width: 100%; min-width: 0; }
+.idle-toggle-control { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; flex-shrink: 0; }
+.program-selections { display: grid; gap: var(--settings-field-gap); min-width: 0; }
+.program-selection-row { display: flex; align-items: center; gap: var(--settings-field-gap); min-width: 0; }
+.program-selection-row .select { flex: 1; }
+.program-selection-row .program-remove { width: var(--settings-control-height); height: var(--settings-control-height); flex: none; }
+.program-list-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--settings-field-gap); }
+.program-manual-row { display: flex; align-items: center; gap: var(--settings-field-gap); }
+.program-manual-row input { flex: 1; min-width: 0; }
+.program-manual-row .btn { flex-shrink: 0; }
+
+@media (max-width: 640px) {
+  :root { --settings-inset: 16px; }
+}
+/* 기본 창(300~360px)에서는 페이지와 패널 안쪽 여백이 겹쳐 입력칸이 너무 좁아진다 */
+@media (max-width: 380px) {
+  :root { --settings-inset: 12px; }
+  .settings-grid .proj-row { gap: 4px; }
+  .settings-grid .proj-row .icon-btn { width: 36px; flex: none; }
+}
+.touch { --settings-control-height: 44px; --settings-nav-height: 52px; }
+.touch .settings-options .check-row { min-height: 44px; }

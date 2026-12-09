@@ -1,0 +1,102 @@
+.records-page { gap: 16px; }
+.records-page .page-head { margin-bottom: 0; gap: 8px; flex-wrap: nowrap; }
+.records-page .page-head > div { flex: 1; min-width: 0; }
+.records-page .page-head p { margin-top: 4px; font-size: 12px; }
+.records-page .page-head > .btn { flex: none; align-self: center; padding-inline: 10px; font-size: 12px; }
+.records-page .report-period { display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
+.records-page .report-period > .seg { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; }
+.records-page .report-period .seg-btn { min-width: 0; padding-inline: 4px; font-size: 13px; }
+.records-page .range-nav { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.records-page .range-label { min-width: 0; font-size: 12px; text-align: center; font-variant-numeric: tabular-nums; }
+.records-page .record-summary { display: flex; flex-direction: column; align-items: stretch; gap: 9px; padding: 18px; margin: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--soft); }
+.record-summary-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--sub); font-size: 12px; }
+.record-total { font-family: var(--cute); font-size: clamp(28px, 8vw, 38px); line-height: 1.2; font-weight: 400; color: var(--ink); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.record-leading { display: flex; align-items: center; gap: 6px; color: var(--sub); font-size: 11px; line-height: 1.5; }
+.record-leading .dot { flex: none; }
+.record-leading b { color: var(--ink-2); font-weight: 600; overflow-wrap: anywhere; }
+.record-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; padding-top: 5px; }
+.record-week-day { display: flex; flex-direction: column; gap: 5px; align-items: stretch; min-width: 0; padding: 4px; border: 0; border-radius: 8px; background: transparent; font: 11px var(--font); color: var(--sub); font-variant-numeric: tabular-nums; }
+.record-week-day:hover { background: var(--surface); }
+.record-week-day[data-today] { color: var(--accent-text); font-weight: 700; }
+.record-week-track { height: 44px; display: flex; align-items: flex-end; justify-content: center; }
+.record-week-track > span { width: 65%; min-width: 8px; height: var(--height); border-radius: 5px 5px 2px 2px; background: var(--accent); }
+.record-week-track > span[data-empty] { background: var(--line); }
+.record-analysis-toggle { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.record-analysis-toggle > summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer; font-size: 13px; font-family: var(--cute); }
+.record-analysis-toggle > summary::after { content: '+'; color: var(--sub); font-family: var(--font); font-size: 18px; }
+.record-analysis-toggle[open] > summary::after { content: '−'; }
+.record-analysis-toggle > summary > span { margin-left: auto; color: var(--sub); font: 10px var(--font); }
+.record-analysis { display: flex; flex-direction: column; gap: 14px; padding-top: 14px; }
+.record-analysis .panel { padding: 12px; border-width: 1px; border-radius: 14px; }
+.record-analysis .kpi { padding: 12px; }
+.record-analysis .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* 좁은 기록 화면에서 "2시간 40분"이 두 줄로 갈라지지 않게 크기를 맞춘다 */
+.record-analysis .kpi { min-width: 0; }
+.records-page .record-analysis .kpi-value { font-size: clamp(20px, 7vw, 26px); }
+@media (max-width: 359px) { .records-page .record-analysis .kpis { grid-template-columns: minmax(0, 1fr); } }
+.record-list-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.record-list-head h2 { font-size: 16px; scroll-margin-top: 12px; }
+.record-tools { font-size: 11px; color: var(--sub); }
+.record-tools[open] { width: 100%; }
+.record-tools:not([open]) .record-tools-panel { display: none; }
+.record-tools summary { cursor: pointer; text-align: right; }
+.record-tools-panel { display: flex; flex-direction: column; align-items: stretch; gap: 10px; margin-top: 10px; }
+/* 보기 방식: 300px에서도 버튼 두 개가 패널 폭 안에서 나눠 쓰도록 한다(가로 넘침 방지) */
+.record-tools-panel .seg { display: flex; align-self: stretch; width: 100%; max-width: 100%; min-width: 0; overflow: visible; }
+.record-tools-panel .seg-btn { flex: 1 1 0; min-width: 0; height: auto; min-height: 36px; padding-inline: 8px; white-space: normal; line-height: 1.25; }
+.records-page .report-filters { margin: -8px 0 0; }
+.records-page .query-filter-actions { justify-content: space-between; align-items: center; }
+.records-page .query-advanced { background: var(--soft); border: 1px solid var(--line); border-radius: 14px; }
+.records-page .query-advanced .log-search { margin: 0 0 10px; min-width: 0; }
+.records-page .query-advanced .log-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.records-page .query-advanced .log-filters > .filter-picker { width: 100%; }
+/* 날짜 칸 두 개가 나란히 들어갈 폭(약 150px씩)이 없으면 한 줄에 하나씩 놓아 날짜가 말줄임되지 않게 한다 */
+.records-page .query-advanced .log-filters > .field { min-width: 0; flex: 1 1 150px; }
+.query-extra { font-size: 12px; }
+.query-extra summary { cursor: pointer; color: var(--sub); margin: 10px 0; }
+.query-extra .select { max-width: 100%; }
+.records-page .query-active { margin-top: 6px; font-size: 11px; }
+.records-page .day-group { margin: 0; }
+.records-page .day-group h2 { scroll-margin-top: 12px; }
+.records-page .day-group h2 { margin: 0; padding-bottom: 6px; font-size: 12px; font-weight: 400; color: var(--sub); }
+.records-page .log-row { display: grid; grid-template-columns: minmax(0, 1fr) 32px; gap: 6px; padding: 3px 0; align-items: center; border-radius: 10px; }
+.record-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 8px; width: 100%; padding: 12px 4px; border: 0; border-radius: 10px; color: var(--ink); background: transparent; font-family: var(--font); text-align: left; }
+/* 행 전체(지우기 버튼 칸 포함)를 한 덩어리로 강조해 어느 기록을 가리키는지 분명하게 한다 */
+.records-page .log-row:has(.record-entry:hover:not(:disabled)) { background: var(--soft); }
+.records-page .record-delete:hover:not(:disabled) { color: var(--danger, var(--accent-text)); }
+.record-entry:disabled { opacity: 1; }
+.records-page .log-name { grid-column: 1; grid-row: 1; min-width: 0; gap: 6px; font-size: 13px; }
+.records-page .log-name .txt { white-space: normal; overflow-wrap: anywhere; line-height: 1.4; }
+.records-page .log-meta { grid-column: 1 / -1; grid-row: 2; padding: 0; font-size: 11px; line-height: 1.4; overflow-wrap: anywhere; }
+.records-page .log-dur { grid-column: 2; grid-row: 1; align-self: start; font-family: var(--cute); font-size: 14px; line-height: 1.4; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.records-page .log-dur small { font-family: var(--font); font-size: 10px; }
+.records-page .log-note { grid-column: 1 / -1; grid-row: 3; margin: 0; font-size: 11px; color: var(--sub); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.records-page .record-delete { width: 28px; height: 32px; color: var(--sub); }
+.records-page .record-delete:hover { color: var(--ink); }
+.touch .records-page .log-row { grid-template-columns: minmax(0, 1fr) 44px; gap: 8px; }
+.touch .records-page .record-delete { width: 44px; height: 44px; }
+.records-page .log-help { border-top: 1px solid var(--line); padding-top: 12px; font-size: 11px; color: var(--sub); line-height: 1.6; }
+.records-page .log-help summary { cursor: pointer; }
+.records-page .log-help p { margin-top: 8px; }
+.records-page .report-exports { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 11px; }
+.records-page .report-exports > .btn-row { width: 100%; }
+.records-page .report-exports .btn-row > p { width: 100%; }
+.records-page .empty-state { padding: 20px 8px; gap: 12px; font-size: 13px; }
+.record-pagination { display: grid; gap: 10px; }
+.record-page-jump { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; color: var(--sub); font-size: 12px; }
+.record-page-jump label { display: flex; align-items: center; gap: 8px; }
+.record-page-jump .text-input { width: 64px; min-width: 0; height: 32px; padding: 4px 8px; text-align: center; font-variant-numeric: tabular-nums; }
+.record-page-jump [role=alert] { width: 100%; text-align: center; color: var(--accent-text); }
+@media (max-width: 640px) {
+  .records-page { gap: 14px; }
+  .records-page .record-summary { padding: 16px; }
+  .records-page .result-pagination { gap: 8px; font-size: 12px; }
+  .records-page .result-pagination .btn { padding-inline: 8px; }
+}
+/* 분석 카드 반경·테두리를 인사이트 카드와 같은 값으로 맞춘다 */
+.record-analysis .panel { border-radius: var(--r-md, 14px); }
+.records-page .log-meta, .records-page .range-label, .record-leading { font-variant-numeric: tabular-nums; }
+/* 하루 타임라인: 24px보다 낮은 블록은 이름 한 줄만 작게 보여 반쯤 잘린 글자가 남지 않게 한다 */
+.records-page .timeline-session.short { flex-direction: row; align-items: center; padding-block: 0; font-size: 10px; line-height: 1.1; white-space: nowrap; text-overflow: ellipsis; }
+.records-page .timeline-session.short > span { display: none; }
+.records-page .timeline-session span { font-variant-numeric: tabular-nums; }

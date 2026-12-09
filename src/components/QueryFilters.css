@@ -1,0 +1,39 @@
+.report-filters { margin: 4px 0 8px; }
+.report-period, .report-options { display: flex; gap: 8px 14px; flex-wrap: wrap; align-items: center; }
+.report-period .seg { flex-wrap: wrap; }
+.report-options { margin-top: 12px; font-size: 12px; }
+.query-scope { margin-top: 8px; font-size: 12px; line-height: 1.6; }
+.query-advanced { margin-top: 10px; padding: 14px 16px; border: 2px solid var(--line); border-radius: 18px; background: var(--surface-2); }
+.report-filters .log-filters { margin: 0 0 12px; flex-wrap: wrap; }
+.report-filters .field { min-width: 130px; }
+.query-search-row { display: flex; gap: 10px; align-items: end; margin-top: 10px; }
+.query-search-row .log-search { flex: 1; }
+.query-filter-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.query-advanced-toggle { display: inline-flex; }
+.query-advanced-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+.query-active { margin-top: 8px; font-size: 12px; color: var(--accent-text); overflow-wrap: anywhere; }
+.filter-pop { width: max-content; max-width: min(340px, calc(100vw - 16px)); }
+.filter-close { align-self: flex-end; margin: 6px; }
+/* 좁은 창·영어에서 버튼 글자가 세로로 쪼개지지 않게 한 줄로 두고, 넘치면 줄을 바꾼다 */
+.result-pagination { display: flex; flex-wrap: wrap; gap: 8px 12px; justify-content: center; align-items: center; padding: 12px 0 4px; }
+.result-pagination .btn { flex: 0 1 auto; min-width: 0; padding-inline: 10px; white-space: nowrap; }
+.result-pagination > span { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.report-compare { padding: 4px 0; font-size: 13px; color: var(--accent-text); font-family: var(--cute); }
+.panel-options { margin: 0; font-size: 12.5px; color: var(--sub); }
+.panel-options summary { cursor: pointer; font-family: var(--cute); }
+.panel-options label { display: inline-flex; align-items: center; gap: 6px; margin: 8px 14px 0 0; white-space: nowrap; }
+.panel-options label input { flex: none; margin: 0; }
+.stats-footer, .log-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding-top: 12px; border-top: 2px dashed var(--line); }
+.log-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.log-dur small { display: block; font-size: 10px; color: var(--muted); }
+.bar-col { position: relative; }
+.chart-records { position: absolute; inset: 0; z-index: 2; border: 0; background: transparent; cursor: pointer; }
+.chart-records:focus-visible { outline: 2px solid var(--focus); }
+@media (max-width: 640px) {
+  .query-search-row { flex-direction: column; align-items: stretch; }
+  .query-filter-actions { justify-content: space-between; }
+  .query-advanced { padding: 12px; }
+  .report-filters .log-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .report-filters .field { min-width: 0; }
+}
+@media (max-width: 480px) { .report-period .seg { width: 100%; } .report-filters .log-search { min-width: 100%; } .report-filters .field { flex: 1; } }
