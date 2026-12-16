@@ -107,7 +107,7 @@ export function Character({ mood = 'idle', size = 96, className, pack: preview, 
   if (!selected || !view) {
     // While the custom character (or the library itself) is still loading, hold its space empty instead of showing Molly.
     if (waiting) return <span className={classes} style={sizing} aria-hidden="true" data-character-loading="" />;
-    return <Molly mood={mood} size={size} className={className} />;
+    return <Molly mood={mood} size={size} className={className} variant={context?.builtinId} />;
   }
   const { image: shownImage, clip: shownClip, url } = view;
   // The state's own adjustment sits on top of the whole character's fit.

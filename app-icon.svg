@@ -1,25 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <!-- 몰입로그 앱 아이콘: 크림색 바탕 위의 몰리. npx tauri icon app-icon.svg 로 아이콘을 다시 만든다 -->
-  <rect x="64" y="88" width="896" height="896" rx="216" fill="#F4C9BB"/>
-  <rect x="64" y="56" width="896" height="896" rx="216" fill="#FFF1EA"/>
-  <g transform="translate(128 112) scale(6.4)">
-    <ellipse cx="60" cy="111" rx="31" ry="5" fill="#3D2A26" opacity="0.08"/>
-    <g fill="#EF6D63" stroke="#3D2A26" stroke-opacity="0.1" stroke-width="1.5">
-      <ellipse cx="18" cy="84" rx="6.5" ry="8.5" transform="rotate(28 18 84)"/>
-      <ellipse cx="102" cy="84" rx="6.5" ry="8.5" transform="rotate(-28 102 84)"/>
+  <!-- 몰입로그 앱 아이콘: 크림색 바탕 위의 크림 고양이 몰리. npx tauri icon app-icon.svg 로 아이콘을 다시 만든다 -->
+  <defs>
+    <clipPath id="molly-cat-body">
+      <path d="M60 27 C41 27, 27 38, 27 55 C27 64, 30 70, 31 75 C29 89, 37 99, 47 100 L47 103 C47 107, 55 107, 56 101 L64 101 C65 107, 73 107, 73 103 L73 100 C83 99, 91 89, 89 75 C90 70, 93 64, 93 55 C93 38, 79 27, 60 27 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="64" y="88" width="896" height="896" rx="216" fill="#F2C8BA"/>
+  <rect x="64" y="56" width="896" height="896" rx="216" fill="#FFF2EA"/>
+  <g transform="translate(106 86) scale(6.75)">
+    <ellipse cx="60" cy="109" rx="26" ry="4.5" fill="#3D2A26" opacity="0.1"/>
+    <path d="M84 88 C99 86, 108 74, 103 63 C100 57, 92 60, 93 67 C94 73, 90 79, 83 80" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M33 43 C27 23, 35 16, 49 29" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M36 39 C33 27, 38 23, 46 30" fill="#F8C2BE"/>
+    <path d="M87 43 C93 23, 85 16, 71 29" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M84 39 C87 27, 82 23, 74 30" fill="#F8C2BE"/>
+    <path d="M31 79 C23 83, 24 92, 31 91" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M89 74 C99 69, 103 60, 97 56 C92 54, 88 60, 87 67" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 27 C41 27, 27 38, 27 55 C27 64, 30 70, 31 75 C29 89, 37 99, 47 100 L47 103 C47 107, 55 107, 56 101 L64 101 C65 107, 73 107, 73 103 L73 100 C83 99, 91 89, 89 75 C90 70, 93 64, 93 55 C93 38, 79 27, 60 27 Z" fill="#FFFDF8"/>
+    <g clip-path="url(#molly-cat-body)">
+      <path d="M22 90 Q60 100 98 90 L98 112 L22 112 Z" fill="#EFE3D5"/>
+      <path d="M55 27 L55 34 M60 27 L60 36 M65 27 L65 34" stroke="#E5D3C2" stroke-width="2.6" stroke-linecap="round"/>
     </g>
-    <path d="M60 28c27 0 46 17 46 41s-19 37-46 37-46-13-46-37 19-41 46-41z" fill="#EF6D63"/>
-    <ellipse cx="60" cy="90" rx="31" ry="14" fill="#FFFFFF" opacity="0.14"/>
-    <ellipse cx="35" cy="50" rx="9" ry="5.5" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 35 50)"/>
-    <path d="M60 30c0-6 1.5-10 4.5-13.5" stroke="#3F9A5C" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <path d="M63.5 18c6-7.5 15.5-8.5 22-5.5-3 7.5-13 11.5-22 5.5z" fill="#5DB97A"/>
-    <path d="M60.5 23c-5-6.5-13.5-7.5-19-4.5 3 6.5 11.5 9.5 19 4.5z" fill="#73CC8E"/>
-    <ellipse cx="33" cy="77" rx="8" ry="4.5" fill="#FF9F96" opacity="0.8"/>
-    <ellipse cx="87" cy="77" rx="8" ry="4.5" fill="#FF9F96" opacity="0.8"/>
-    <circle cx="45" cy="67" r="5.6" fill="#3D2A26"/>
-    <circle cx="75" cy="67" r="5.6" fill="#3D2A26"/>
-    <circle cx="46.9" cy="65" r="1.9" fill="#FFFFFF"/>
-    <circle cx="76.9" cy="65" r="1.9" fill="#FFFFFF"/>
-    <path d="M54 77q6 6 12 0" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M60 27 C41 27, 27 38, 27 55 C27 64, 30 70, 31 75 C29 89, 37 99, 47 100 L47 103 C47 107, 55 107, 56 101 L64 101 C65 107, 73 107, 73 103 L73 100 C83 99, 91 89, 89 75 C90 70, 93 64, 93 55 C93 38, 79 27, 60 27 Z" fill="none" stroke="#3D2A26" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M71 78 L77 92 C78 94, 74 96, 71 95 L65 82 Z" fill="#EE5D52" stroke="#3D2A26" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M31 73 Q60 82 89 73 C91 77 90 81 86 82 Q60 90 34 82 C30 81 29 77 31 73 Z" fill="#EE5D52" stroke="#3D2A26" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M40 79 Q60 85 80 79" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.45" fill="none"/>
+    <circle cx="71" cy="80" r="4.6" fill="#C4463D" stroke="#3D2A26" stroke-width="2.6"/>
+    <g opacity="0.62">
+      <ellipse cx="38" cy="61" rx="6" ry="3.5" fill="#FF9CA3"/>
+      <ellipse cx="82" cy="61" rx="6" ry="3.5" fill="#FF9CA3"/>
+      <path d="M35.5 62.5l1.8-3M38.5 62.5l1.8-3M79.5 62.5l1.8-3M82.5 62.5l1.8-3" stroke="#D9626B" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g stroke="#3D2A26" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M23 57 L30 58 M23 62 L30 61.5"/>
+      <path d="M97 57 L90 58 M97 62 L90 61.5"/>
+    </g>
+    <ellipse cx="46.5" cy="54.5" rx="3.8" ry="4.4" fill="#3D2A26"/>
+    <ellipse cx="73.5" cy="54.5" rx="3.8" ry="4.4" fill="#3D2A26"/>
+    <circle cx="47.7" cy="52.8" r="1.3" fill="#FFFFFF"/>
+    <circle cx="74.7" cy="52.8" r="1.3" fill="#FFFFFF"/>
+    <path d="M44 47.5 Q46.5 46.2 49 47.5 M71 47.5 Q73.5 46.2 76 47.5" stroke="#3D2A26" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+    <ellipse cx="60" cy="58.2" rx="2.1" ry="1.4" fill="#E89396"/>
+    <path d="M54.5 61 Q57.2 64.5 60 61.5 Q62.8 64.5 65.5 61" stroke="#3D2A26" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </g>
 </svg>

@@ -2,6 +2,30 @@
 
 All notable changes to **Molliplog** are documented in this file.
 
+## 0.2.49 - 2026-12-16
+
+Introduced a redesigned standalone Windows custom installer (**Molly Pocket Card**) with live mascot feedback, four-language setup UI, system light/dark theme sync, and mixed-DPI window calibration.
+
+### Windows Installer
+
+- Replace the default legacy setup wizard UI with the **Molly Pocket Card** custom WebView2 installer (`installer/`), featuring live Cream Cat Molly moods (`idle`, `focus`, `cheer`, `paused`), automatic fresh/upgrade/reinstall detection, and existing autostart/desktop-shortcut state preservation.
+- Add instant four-language switching (**Korean**, **English**, **Japanese**, **Simplified Chinese**) following system locale by default, automatic Windows light/dark theme sync, and an inline `GPL-3.0-only` license viewer inside the installer.
+- Verify the embedded NSIS payload via SHA-256 inside an exclusively locked, symlink-safe temporary directory before executing silent in-place installation while keeping `%APPDATA%\com.molliplog.app` records and settings intact; automatically fall back to the verified interactive NSIS wizard if WebView2 Runtime is unavailable, and support headless `/S` silent passthrough.
+- Add closed-loop mixed-DPI / multi-monitor `fitSize` window calibration so the setup window opens at its exact intended compact size (`376×452` logical px) across high-DPI and mixed-DPI Windows displays.
+- Add `scripts/build-windows-installer.ps1` and extend `scripts/check-windows-release.ps1` to verify `installer/Cargo.toml` version alignment.
+
+## 0.2.48 - 2026-12-10
+
+Complete mascot redesign introducing three built-in Molly styles, refreshed app icon and installer artwork, and prop-focused theme color harmony.
+
+### Characters & Branding
+
+- Redesign the default mascot **Molly** into a hand-drawn ink-line cream cat (`#3D2A26` cocoa outline) whose scarf and props follow the active theme accent while keeping natural contrast in both light and dark themes.
+- Add two additional built-in Molly options directly in **Settings → Character** without importing external files: **Ink-Line Molly** (hand-drawn tomato redesign) and **Pixel Molly** (handcrafted 24×24 pixel art with 4-frame animations across all 6 timer states driven by `characterClock`).
+- Synchronize built-in character selection across main and mini windows and update the Windows taskbar/tray icon automatically when switching between built-in variants.
+- Regenerate `app-icon.svg`, Windows/macOS/mobile icon sets, `public/favicon.png`, and NSIS installer artwork (`sidebar.bmp`, `header.bmp`) with the new default Molly artwork.
+- Add four-language translations (**Korean**, **English**, **Japanese**, **Simplified Chinese**) and unit/E2E coverage for the new built-in character system.
+
 ## 0.2.47 - 2026-12-09
 
 First public open-source release under `GPL-3.0-only`, paired with a comprehensive security, reliability, and UX hardening pass.

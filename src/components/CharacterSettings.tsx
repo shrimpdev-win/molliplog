@@ -9,6 +9,7 @@ import {
 import { confirmDialog } from '../lib/confirm';
 import { focusDialogOpener } from '../lib/dialogFocus';
 import { nativePackPicker, packFileSources, withNativePackFiles, type PackFileSource } from '../lib/packPicker';
+import { BUILTIN_CHARACTERS } from '../state/builtinCharacter';
 import {
   CHARACTER_LIMITS, CHARACTER_MOODS, DEFAULT_FIT, autoAssign, isAuthoredSheet, makeClip, newCharacterId, suggestStates, validateCharacterPack,
   type CharacterClip, type CharacterImage, type CharacterPack,
@@ -53,7 +54,7 @@ type Editor = { pack: CharacterPack; blobs?: Map<string, Blob>; isNew: boolean }
 export function CharacterSettings() {
   useLocale();
   const characters = useCharacters();
-  const { library, loading, usageBytes } = characters;
+  const { library, builtinId, loading, usageBytes } = characters;
   const [editor, setEditor] = useState<Editor | null>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
@@ -95,11 +96,14 @@ export function CharacterSettings() {
     {notice && <p className="character-notice" role="status">{notice}</p>}
     {loading && <p role="status">{tr("캐릭터를 불러오는 중이에요…")}</p>}
     <div className="character-library" role="group" aria-label={tr("사용할 캐릭터")}>
-      <div className="character-card">
-        <button className="character-pick" disabled={loading || busy} aria-pressed={library.activeId === null} onClick={() => void act(() => characters.selectPack(null))}>
-          <Molly size={64} /><span>{tr("몰리(기본)")}</span>{library.activeId === null && <span className="character-selected">{tr("✓ 사용 중")}</span>}
-        </button>
-      </div>
+      {BUILTIN_CHARACTERS.map((builtin) => {
+        const active = library.activeId === null && builtinId === builtin.id;
+        return <div key={builtin.id} className="character-card" data-builtin-id={builtin.id}>
+          <button className="character-pick" disabled={loading || busy} aria-pressed={active} onClick={() => void act(() => characters.selectBuiltin(builtin.id))}>
+            <Molly variant={builtin.id} size={64} /><span>{tr(builtin.label)}</span>{active && <span className="character-selected">{tr("✓ 사용 중")}</span>}
+          </button>
+        </div>;
+      })}
       {library.packs.map((pack) => <div key={pack.id} className="character-card" data-pack-id={pack.id}>
         <button className="character-pick" disabled={loading || busy} aria-pressed={library.activeId === pack.id} onClick={() => void act(() => characters.selectPack(pack.id))}>
           <Character pack={pack} size={64} /><span>{pack.name}</span>{library.activeId === pack.id && <span className="character-selected">{tr("✓ 사용 중")}</span>}

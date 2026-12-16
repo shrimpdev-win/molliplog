@@ -16,9 +16,15 @@ $releasePackageLock = $releaseLockJson | ConvertFrom-Json
 $releaseConfig = Get-Content -LiteralPath (Join-Path $releaseRoot 'src-tauri/tauri.conf.json') -Raw -Encoding utf8 | ConvertFrom-Json
 $releaseCargo = Get-Content -LiteralPath (Join-Path $releaseRoot 'src-tauri/Cargo.toml') -Raw -Encoding utf8
 $releaseCargoLock = Get-Content -LiteralPath (Join-Path $releaseRoot 'src-tauri/Cargo.lock') -Raw -Encoding utf8
+$releaseInstallerCargoPath = Join-Path $releaseRoot 'installer/Cargo.toml'
 $releaseCargoVersion = [regex]::Match($releaseCargo, '(?ms)^\[package\]\s*.*?^version\s*=\s*"([^"]+)"').Groups[1].Value
 $releaseLockedCargoVersion = [regex]::Match($releaseCargoLock, '(?m)^name = "molliplog"\r?\nversion = "([^"]+)"').Groups[1].Value
 $releaseVersions = @($releasePackage.version, $releasePackageLock.version, $releasePackageLock.rootVersion, $releaseConfig.version, $releaseCargoVersion, $releaseLockedCargoVersion)
+if (Test-Path -LiteralPath $releaseInstallerCargoPath -PathType Leaf) {
+  $releaseInstallerCargo = Get-Content -LiteralPath $releaseInstallerCargoPath -Raw -Encoding utf8
+  $releaseInstallerVersion = [regex]::Match($releaseInstallerCargo, '(?ms)^\[package\]\s*.*?^version\s*=\s*"([^"]+)"').Groups[1].Value
+  $releaseVersions += $releaseInstallerVersion
+}
 if (@($releaseVersions | Where-Object { $_ -ne $releasePackage.version }).Count -gt 0) { throw 'Package, lockfile, Rust and installer versions must all match.' }
 if (-not (Test-Path -LiteralPath $releaseBundlePath -PathType Container)) { throw 'Build the Windows installer first.' }
 $releaseArtifactVersion = '_' + $releasePackage.version + '_'

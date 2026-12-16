@@ -215,67 +215,92 @@ h2 {
   overflow: visible;
 }
 
-.molly-body,
-.molly-limb {
-  fill: var(--mascot);
+.molly-pixel {
+  image-rendering: pixelated;
 }
 
-.molly-limb {
-  stroke: rgba(61, 42, 38, 0.1);
-  stroke-width: 1.5;
+:root[data-theme='dark'] .molly[data-builtin='tomato'] {
+  filter: drop-shadow(0 0 1px rgba(255, 244, 236, 0.34));
 }
 
 .molly-shadow {
   fill: #3d2a26;
-  opacity: 0.08;
+  opacity: 0.1;
 }
 
-.molly-band {
-  fill: var(--mascot);
-  font-family: var(--cute);
-  font-size: 9px;
-}
-
-.molly-zzz text,
-.molly-q {
+.molly-zzz text {
   fill: var(--sub);
   font-family: var(--cute);
 }
 
-.molly-bubble {
-  fill: var(--surface);
-  stroke: var(--edge);
-  stroke-width: 2;
-}
-
 .molly-bob,
 .molly-eyes,
-.molly-float,
-.molly-sparkle {
+.molly-tail,
+.molly-sprout,
+.molly-pencil,
+.molly-steam,
+.molly-sleep-bubble,
+.molly-confetti,
+.molly-float {
   transform-box: fill-box;
   transform-origin: 50% 100%;
 }
 
 .molly-eyes {
   transform-origin: center;
-  animation: molly-blink 4.2s infinite;
+  animation: molly-blink 4.4s infinite;
+}
+
+.molly-tail {
+  transform-origin: 12% 85%;
+  animation: molly-tail 2.4s ease-in-out infinite alternate;
+}
+
+.molly[data-mood='idle'] .molly-bob {
+  animation: molly-idle 2.6s ease-in-out infinite alternate;
+}
+
+.molly[data-mood='idle'] .molly-sprout {
+  animation: molly-sprout 2.8s ease-in-out infinite alternate;
 }
 
 .molly[data-mood='focus'] .molly-bob {
   animation: molly-bob 1.4s ease-in-out infinite alternate;
 }
 
+.molly[data-mood='focus'] .molly-pencil {
+  transform-origin: center;
+  animation: molly-write 0.55s ease-in-out infinite alternate;
+}
+
 .molly[data-mood='rest'] .molly-bob {
   animation: molly-sway 3.2s ease-in-out infinite alternate;
+}
+
+.molly[data-mood='rest'] .molly-steam {
+  animation: molly-steam 2.2s ease-in-out infinite;
+}
+
+.molly[data-mood='paused'] .molly-bob {
+  animation: molly-tilt 3s ease-in-out infinite alternate;
 }
 
 .molly[data-mood='cheer'] .molly-bob {
   animation: molly-jump 0.7s var(--pop) 3;
 }
 
-.molly[data-mood='cheer'] .molly-sparkle {
+.molly[data-mood='cheer'] .molly-tail {
+  animation: molly-tail-fast 0.4s ease-in-out infinite alternate;
+}
+
+.molly[data-mood='cheer'] .molly-confetti {
   transform-origin: center;
-  animation: molly-twinkle 1.2s ease-in-out infinite;
+  animation: molly-twinkle 1.3s ease-in-out infinite;
+}
+
+.molly[data-mood='sleepy'] .molly-sleep-bubble {
+  transform-origin: 0% 50%;
+  animation: molly-bubble 2.6s ease-in-out infinite;
 }
 
 .molly-float {
@@ -287,14 +312,50 @@ h2 {
   95% { transform: scaleY(0.1); }
 }
 
+@keyframes molly-idle {
+  from { transform: translateY(0); }
+  to { transform: translateY(-2px); }
+}
+
+@keyframes molly-tail {
+  from { transform: rotate(-7deg); }
+  to { transform: rotate(9deg); }
+}
+
+@keyframes molly-tail-fast {
+  from { transform: rotate(-14deg); }
+  to { transform: rotate(16deg); }
+}
+
+@keyframes molly-sprout {
+  from { transform: rotate(-6deg); }
+  to { transform: rotate(7deg); }
+}
+
 @keyframes molly-bob {
   from { transform: translateY(0) scale(1, 1); }
-  to { transform: translateY(-3px) scale(1.02, 0.98); }
+  to { transform: translateY(-2.5px) scale(1.015, 0.985); }
+}
+
+@keyframes molly-write {
+  from { transform: translate(0, 0) rotate(-3deg); }
+  to { transform: translate(2px, -1.5px) rotate(4deg); }
 }
 
 @keyframes molly-sway {
+  from { transform: rotate(-2.5deg); }
+  to { transform: rotate(2.5deg); }
+}
+
+@keyframes molly-steam {
+  0% { opacity: 0.25; transform: translateY(2px); }
+  50% { opacity: 0.9; transform: translateY(-3px); }
+  100% { opacity: 0.15; transform: translateY(-6px); }
+}
+
+@keyframes molly-tilt {
   from { transform: rotate(-3deg); }
-  to { transform: rotate(3deg); }
+  to { transform: rotate(2deg); }
 }
 
 @keyframes molly-jump {
@@ -306,7 +367,12 @@ h2 {
 
 @keyframes molly-twinkle {
   0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.55; transform: scale(0.85); }
+  50% { opacity: 0.72; transform: translateY(-2px) scale(1.06); }
+}
+
+@keyframes molly-bubble {
+  0%, 100% { transform: scale(0.75); opacity: 0.65; }
+  50% { transform: scale(1.18); opacity: 0.95; }
 }
 
 @keyframes molly-float {

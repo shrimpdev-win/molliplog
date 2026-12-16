@@ -6,13 +6,15 @@ import { listen } from '@tauri-apps/api/event';
 import { invoke } from '../lib/native';
 import { registerCloseFlush } from '../lib/closeFlush';
 import { CharacterRepository } from '../lib/characterStore';
-import { createCharacterIconUpdater, renderCharacterIcon } from '../lib/characterIcon';
+import { createCharacterIconUpdater, renderBuiltinCharacterIcon, renderCharacterIcon } from '../lib/characterIcon';
 import { characterClock } from '../lib/characterClock';
 import { isDesktopApp } from '../lib/platform';
+import { BUILTIN_CHARACTER_KEY, readBuiltinCharacter, writeBuiltinCharacter, type BuiltinCharacterId } from './builtinCharacter';
 import { EMPTY_LIBRARY, validateCharacterPack, type CharacterImage, type CharacterLibrary, type CharacterPack } from './character';
 
 interface CharactersValue {
   library: CharacterLibrary;
+  builtinId: BuiltinCharacterId;
   loading: boolean;
   saving: boolean;
   error: string | null;
@@ -20,6 +22,7 @@ interface CharactersValue {
   usageBytes: number;
   savePack: (pack: CharacterPack, blobs: Map<string, Blob>, activate: boolean, expected?: CharacterPack) => Promise<boolean>;
   selectPack: (id: string | null) => Promise<boolean>;
+  selectBuiltin: (id: BuiltinCharacterId) => Promise<boolean>;
   deletePack: (id: string) => Promise<boolean>;
   readImage: (id: string) => Promise<Blob>;
   imageUrl: (image: CharacterImage) => Promise<string>;
@@ -45,6 +48,7 @@ export function useCharacters() {
 export function CharacterProvider({ children }: { children: ReactNode }) {
   useLocale();
   const [library, setLibrary] = useState<CharacterLibrary>(EMPTY_LIBRARY);
+  const [builtinId, setBuiltinId] = useState<BuiltinCharacterId>(readBuiltinCharacter);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -106,11 +110,20 @@ export function CharacterProvider({ children }: { children: ReactNode }) {
     generation.current += 1;
     const external = typeof BroadcastChannel === 'undefined' ? null : new BroadcastChannel('molliplog-characters');
     channel.current = external;
-    external?.addEventListener('message', () => { void reload(); });
+    const syncExternal = () => {
+      setBuiltinId(readBuiltinCharacter());
+      void reload();
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === null || event.key === BUILTIN_CHARACTER_KEY) setBuiltinId(readBuiltinCharacter());
+    };
+    external?.addEventListener('message', syncExternal);
+    window.addEventListener('storage', onStorage);
     // Startup, broadcasts and retries share one queue and one repository connection.
     void reload().finally(() => { if (!disposed) setLoading(false); });
     return () => {
       disposed = true; mounted.current = false; readable.current = false;
+      window.removeEventListener('storage', onStorage);
       external?.close();
       if (channel.current === external) channel.current = null;
       repository.current?.close();
@@ -119,8 +132,9 @@ export function CharacterProvider({ children }: { children: ReactNode }) {
     };
   }, [accept, releaseUrls, reload]);
 
+  const needsNativeClock = library.packs.length > 0 || builtinId === 'pixel';
   useEffect(() => {
-    if (!isDesktopApp || !library.packs.length) return;
+    if (!isDesktopApp || !needsNativeClock) return;
     let disposed = false;
     let refreshing = false;
     let queued = false;
@@ -155,7 +169,7 @@ export function CharacterProvider({ children }: { children: ReactNode }) {
       document.removeEventListener('visibilitychange', changed);
       characterClock.setNativeVisible(true);
     };
-  }, [library.packs.length > 0]);
+  }, [needsNativeClock]);
 
   const update = useCallback((makeNext: (current: CharacterLibrary) => CharacterLibrary, blobs = new Map<string, Blob>()) => {
     const operation = async () => {
@@ -186,6 +200,16 @@ export function CharacterProvider({ children }: { children: ReactNode }) {
       packs: found ? current.packs.map((item) => item.id === checked.id ? checked : item) : [...current.packs, checked] };
   }, blobs), [update]);
   const selectPack = useCallback((id: string | null) => update((current) => ({ ...current, activeId: id })), [update]);
+  const selectBuiltin = useCallback(async (id: BuiltinCharacterId) => {
+    if (libraryRef.current.activeId !== null) {
+      const ok = await selectPack(null);
+      if (!ok) return false;
+    }
+    writeBuiltinCharacter(id);
+    setBuiltinId(id);
+    channel.current?.postMessage('changed');
+    return true;
+  }, [selectPack]);
   const deletePack = useCallback((id: string) => update((current) => ({ ...current,
     activeId: current.activeId === id ? null : current.activeId, packs: current.packs.filter((pack) => pack.id !== id) })), [update]);
   const readImage = useCallback(async (id: string) => {
@@ -215,8 +239,8 @@ export function CharacterProvider({ children }: { children: ReactNode }) {
     if (!isDesktopApp || loading) return;
     setIconError(null);
     const pack = library.packs.find(pack => pack.id === library.activeId);
-    return updateIcon(() => renderCharacterIcon(pack, imageUrl), setIconError).cancel;
-  }, [library, loading, imageUrl, updateIcon]);
+    return updateIcon(() => pack ? renderCharacterIcon(pack, imageUrl) : renderBuiltinCharacterIcon(builtinId), setIconError).cancel;
+  }, [library, builtinId, loading, imageUrl, updateIcon]);
 
   // Warm only images used by an active mood, with bounded decoding concurrency.
   // Unused imported sheets remain on disk until explicitly requested.
@@ -235,9 +259,9 @@ export function CharacterProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => registerCloseFlush(() => queue.current.then(() => undefined, () => undefined)), []);
 
-  const value = useMemo<CharactersValue>(() => ({ library, loading, saving, error: error ?? iconError, storageError: error,
+  const value = useMemo<CharactersValue>(() => ({ library, builtinId, loading, saving, error: error ?? iconError, storageError: error,
     usageBytes: library.packs.reduce((sum, pack) => sum + pack.images.reduce((bytes, image) => bytes + image.bytes, 0), 0),
-    savePack, selectPack, deletePack, readImage, imageUrl, peekUrl, reload,
-  }), [library, loading, saving, error, iconError, savePack, selectPack, deletePack, readImage, imageUrl, peekUrl, reload]);
+    savePack, selectPack, selectBuiltin, deletePack, readImage, imageUrl, peekUrl, reload,
+  }), [library, builtinId, loading, saving, error, iconError, savePack, selectPack, selectBuiltin, deletePack, readImage, imageUrl, peekUrl, reload]);
   return <CharactersContext.Provider value={value}>{children}</CharactersContext.Provider>;
 }

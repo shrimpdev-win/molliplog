@@ -797,3 +797,49 @@ test('a failed character save keeps the previous selection and draft available f
   expect(saved.packs).toHaveLength(2);
   expect(saved.activeId).toBe(saved.packs.find((pack) => pack.name === '새 친구')!.id);
 });
+
+test('all three built-in Molly styles switch cleanly, persist across reload, animate pixel frames, and yield to custom packs', async ({ page }) => {
+  await page.goto('/#settings');
+  const defaultBtn = page.getByRole('button', { name: /몰리\(기본\)/ });
+  const tomatoBtn = page.getByRole('button', { name: /선화 몰리/ });
+  const pixelBtn = page.getByRole('button', { name: /도트 몰리/ });
+
+  await expect(defaultBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(tomatoBtn).toHaveAttribute('aria-pressed', 'false');
+  await expect(pixelBtn).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.tb-left svg.logo')).toHaveAttribute('data-builtin', 'cat');
+
+  await tomatoBtn.click();
+  await expect(tomatoBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(defaultBtn).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.tb-left svg.logo')).toHaveAttribute('data-builtin', 'tomato');
+
+  await pixelBtn.click();
+  await expect(pixelBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.tb-left svg.logo')).toHaveAttribute('data-builtin', 'pixel');
+  // Pixel Molly advances its 24x24 frames through characterClock.
+  await page.reload();
+  await expect(pixelBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.tb-left svg.logo')).toHaveAttribute('data-builtin', 'pixel');
+
+  await switchView(page, '타이머');
+  const ringMolly = page.locator('.ring-molly');
+  await expect(ringMolly).toHaveAttribute('data-builtin', 'pixel');
+  await expect(ringMolly).toHaveAttribute('data-mood', 'idle');
+  await page.waitForFunction(() => document.querySelector('.ring-molly')?.getAttribute('data-frame') !== '0', undefined, { timeout: 3000 });
+  await page.locator('.primary-btn').click();
+  await expect(ringMolly).toHaveAttribute('data-mood', 'focus');
+
+  // Selecting a custom pack deactivates all three built-in cards; picking a built-in restores activeId=null.
+  await startEditor(page);
+  await finish(page, '커스텀 친구');
+  await expect(pixelBtn).toHaveAttribute('aria-pressed', 'false');
+  await expect(defaultBtn).toHaveAttribute('aria-pressed', 'false');
+  await expect(tomatoBtn).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.tb-left .logo')).toHaveAttribute('data-character-id', (await library(page)).activeId!);
+
+  await defaultBtn.click();
+  await expect(defaultBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.tb-left svg.logo')).toHaveAttribute('data-builtin', 'cat');
+  expect((await library(page)).activeId).toBeNull();
+});

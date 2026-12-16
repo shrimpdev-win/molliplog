@@ -6,7 +6,7 @@
   <a href="https://shrimpdev.win/ko/programs/molliplog/"><img alt="shrimpdev.win 다운로드" src="https://img.shields.io/badge/Download-shrimpdev.win-0f6cbd"></a>
   <a href="https://github.com/shrimpdev-win/molliplog/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/shrimpdev-win/molliplog/actions/workflows/check.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="GPL-3.0-only" src="https://img.shields.io/badge/License-GPL--3.0-blue"></a>
-  <a href="https://shrimpdev.win/ko/programs/molliplog/"><img alt="Version v0.2.47" src="https://img.shields.io/badge/Version-v0.2.47-326d54"></a>
+  <a href="https://shrimpdev.win/ko/programs/molliplog/"><img alt="Version v0.2.49" src="https://img.shields.io/badge/Version-v0.2.49-326d54"></a>
   <img alt="Tauri 2 · Rust · React 19" src="https://img.shields.io/badge/Stack-Tauri%202%20%C2%B7%20Rust%20%C2%B7%20React%2019-43556c">
   <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4">
   <img alt="EN · KO · JA · ZH" src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20KO%20%C2%B7%20JA%20%C2%B7%20ZH-654e88">
@@ -39,7 +39,7 @@
 | 프로젝트별 독립 타이머 | 프로젝트마다 **뽀모도로**(목표 이후 이어서 재는 **초과 집중 Flow** 지원), **스톱워치**(랩 기록), **카운트다운**(`1~1440`분)을 선택하고 여러 타이머를 독립적으로 실행합니다. |
 | Windows 프로그램 감지 및 자리 비움 멈춤 | 프로젝트에 여러 데스크톱 실행 파일이나 UWP 앱을 등록해 해당 창이 맨 앞에 있을 때만 측정하고, 프로그램 실행 시 자동 시작과 `1~7200`초 무입력 자동 일시정지를 설정할 수 있습니다. |
 | 비례 조절 미니 모드 3종 | **캐릭터 카드 · 가로 카드 · 슬림 바** 중 원하는 디자인을 고르고 `50%~200%` 비율(현재 화면 크기에 맞춰 자동 제한)로 크기를 조절합니다. 항상 위에 고정할 수 있으며 빈 영역을 더블클릭하면 큰 창으로 바로 돌아옵니다. |
-| 커스텀 캐릭터 · 배경 · 사운드 · 타임 인증 | 정지 이미지·스프라이트 시트·GIF·APNG·움직이는 WebP·Aseprite/TexturePacker 아틀라스를 6가지 상태에 연결할 수 있습니다. 내 배경 갤러리(최대 `12`장 · 총 `40MB` + 기본 배경), 나만의 사운드팩(`20`팩 · `60MB`), 랩 시간을 포함할 수 있는 `1080×1080` **타임 인증 PNG** 저장을 지원합니다. |
+| 기본 3종·커스텀 캐릭터 · 배경 · 사운드 · 타임 인증 | 설정에서 **기본 몰리 · 선화 몰리 · 도트 몰리** 3종 기본 캐릭터를 바로 고르거나, 정지 이미지·스프라이트 시트·GIF·APNG·움직이는 WebP·Aseprite/TexturePacker 아틀라스를 6가지 상태에 연결할 수 있습니다. 내 배경 갤러리(최대 `12`장 · 총 `40MB` + 기본 배경), 나만의 사운드팩(`20`팩 · `60MB`), 랩 시간을 포함할 수 있는 `1080×1080` **타임 인증 PNG** 저장을 지원합니다. |
 | 로컬 우선 저장 및 선택적 Google Drive 동기화 | 원자적 로컬 파일 저장, 수동 JSON 백업·복원, 정밀 CSV 3종 내보내기를 제공합니다. 원할 때만 **Google Drive** 전용 `appDataFolder`로 동기화하며, 로그인 토큰은 Windows **DPAPI**로 암호화해 보관하고 오래된 원격 백업도 직접 정리할 수 있습니다. |
 | 4개 언어 오프라인 지원 | **한국어 · English · 日本語 · 简体中文** 인터페이스를 앱에 내장해 오프라인에서도 전환할 수 있습니다. 사용자가 입력한 프로젝트 이름과 기록은 번역하지 않고 원문 그대로 유지합니다. |
 
@@ -61,7 +61,7 @@
 - **English**: [**Download on shrimpdev.win**](https://shrimpdev.win/en/programs/molliplog/)
 - **日本語**: [shrimpdev.win でダウンロード](https://shrimpdev.win/ja/programs/molliplog/) · **简体中文**: [在 shrimpdev.win 下载](https://shrimpdev.win/zh/programs/molliplog/)
 
-`Molliplog_0.2.47_x64-setup.exe`를 실행하면 기존 기록·설정·캐릭터를 유지한 채 설치하거나 업데이트할 수 있습니다.
+`Molliplog_0.2.49_x64-setup.exe`를 실행하면 4개 언어 지원 **몰리 포켓 카드** 설치 마법사로 기존 기록·설정·캐릭터를 유지한 채 간편하게 설치하거나 업데이트할 수 있습니다.
 
 ## 소스 빌드 및 검증
 
@@ -81,6 +81,7 @@ npm run tauri dev  # 데스크톱 앱 실행 (Vite 개발 서버를 자동으로
 npm run check
 npm test
 cargo test --locked --manifest-path src-tauri/Cargo.toml
+cargo test --locked --manifest-path installer/Cargo.toml
 ```
 
 ## 문서

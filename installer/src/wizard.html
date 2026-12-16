@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>몰입로그 설치</title>
+<style>__CSS__</style>
+</head>
+<body>
+<main class="pocket" role="dialog" aria-labelledby="t-h1">
+  <header class="head" id="drag-head">
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="true">한</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日</button>
+      <button type="button" data-lang="zh" aria-pressed="false">中</button>
+    </div>
+    <div class="dots" aria-hidden="true"><span class="on" id="d1"></span><span id="d2"></span><span id="d3"></span></div>
+    <button type="button" class="xbtn" id="btn-x" aria-label="Close">✕</button>
+  </header>
+
+  <section class="molly-stage" id="drag-stage" aria-hidden="true">
+    <svg class="molly-svg" id="molly-svg" data-mood="idle" viewBox="0 0 120 120" fill="none">
+      <defs>
+        <clipPath id="molly-clip">
+          <path d="M60 27 C41 27, 27 38, 27 55 C27 64, 30 70, 31 75 C29 89, 37 99, 47 100 L47 103 C47 107, 55 107, 56 101 L64 101 C65 107, 73 107, 73 103 L73 100 C83 99, 91 89, 89 75 C90 70, 93 64, 93 55 C93 38, 79 27, 60 27 Z"/>
+        </clipPath>
+      </defs>
+      <ellipse cx="60" cy="109" rx="26" ry="4.5" fill="#3D2A26" opacity="0.14"/>
+      <g class="molly-bob">
+        <path d="M84 88 C99 86, 108 74, 103 63 C100 57, 92 60, 93 67 C94 73, 90 79, 83 80" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M33 43 C27 23, 35 16, 49 29" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M36 39 C33 27, 38 23, 46 30" fill="#F8C2BE"/>
+        <g class="mood-layer mood-idle mood-focus mood-cheer">
+          <path d="M87 43 C93 23, 85 16, 71 29" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M84 39 C87 27, 82 23, 74 30" fill="#F8C2BE"/>
+        </g>
+        <g class="mood-layer mood-paused">
+          <path d="M84 41 C95 29, 97 23, 86 24 C79 25, 74 28, 71 31" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.5" stroke-linejoin="round"/>
+        </g>
+        <g class="mood-layer mood-idle">
+          <path d="M31 79 C23 83, 24 92, 31 91" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M89 74 C99 69, 103 60, 97 56 C92 54, 88 60, 87 67" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g class="mood-layer mood-cheer">
+          <path d="M31 77 C17 70, 14 55, 22 51 C28 49, 32 58, 33 67" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M89 77 C103 70, 106 55, 98 51 C92 49, 88 58, 87 67" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g class="mood-layer mood-paused">
+          <path d="M89 79 C97 83, 96 92, 89 91" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round"/>
+        </g>
+        <path d="M60 27 C41 27, 27 38, 27 55 C27 64, 30 70, 31 75 C29 89, 37 99, 47 100 L47 103 C47 107, 55 107, 56 101 L64 101 C65 107, 73 107, 73 103 L73 100 C83 99, 91 89, 89 75 C90 70, 93 64, 93 55 C93 38, 79 27, 60 27 Z" fill="#FFFDF8"/>
+        <g clip-path="url(#molly-clip)">
+          <path d="M22 90 Q60 100 98 90 L98 112 L22 112 Z" fill="#EFE3D5"/>
+          <path d="M55 27 L55 34 M60 27 L60 36 M65 27 L65 34" stroke="#E5D3C2" stroke-width="2.6" stroke-linecap="round"/>
+        </g>
+        <path d="M60 27 C41 27, 27 38, 27 55 C27 64, 30 70, 31 75 C29 89, 37 99, 47 100 L47 103 C47 107, 55 107, 56 101 L64 101 C65 107, 73 107, 73 103 L73 100 C83 99, 91 89, 89 75 C90 70, 93 64, 93 55 C93 38, 79 27, 60 27 Z" fill="none" stroke="#3D2A26" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path class="mood-layer mood-idle mood-focus mood-paused" d="M71 78 L77 92 C78 94, 74 96, 71 95 L65 82 Z" fill="var(--accent)" stroke="#3D2A26" stroke-width="2.8" stroke-linejoin="round"/>
+        <path class="mood-layer mood-cheer" d="M73 79 C83 78, 92 72, 95 66 L98 73 C93 81, 84 86, 73 86 Z" fill="var(--accent)" stroke="#3D2A26" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M31 73 Q60 82 89 73 C91 77 90 81 86 82 Q60 90 34 82 C30 81 29 77 31 73 Z" fill="var(--accent)" stroke="#3D2A26" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M40 79 Q60 85 80 79" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.45" fill="none"/>
+        <circle cx="71" cy="80" r="4.6" fill="var(--accent-edge)" stroke="#3D2A26" stroke-width="2.6"/>
+        <g opacity="0.62">
+          <ellipse cx="38" cy="61" rx="6" ry="3.5" fill="#FF9CA3"/>
+          <ellipse cx="82" cy="61" rx="6" ry="3.5" fill="#FF9CA3"/>
+          <path d="M35.5 62.5l1.8-3M38.5 62.5l1.8-3M79.5 62.5l1.8-3M82.5 62.5l1.8-3" stroke="#D9626B" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+        <g stroke="#3D2A26" stroke-width="2" stroke-linecap="round" opacity="0.55">
+          <path d="M23 57 L30 58 M23 62 L30 61.5"/>
+          <path d="M97 57 L90 58 M97 62 L90 61.5"/>
+        </g>
+        <g class="mood-layer mood-idle">
+          <ellipse cx="46.5" cy="54.5" rx="3.8" ry="4.4" fill="#3D2A26"/>
+          <ellipse cx="73.5" cy="54.5" rx="3.8" ry="4.4" fill="#3D2A26"/>
+          <circle cx="47.7" cy="52.8" r="1.3" fill="#FFFFFF"/>
+          <circle cx="74.7" cy="52.8" r="1.3" fill="#FFFFFF"/>
+          <path d="M44 47.5 Q46.5 46.2 49 47.5 M71 47.5 Q73.5 46.2 76 47.5" stroke="#3D2A26" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+          <ellipse cx="60" cy="58.2" rx="2.1" ry="1.4" fill="#E89396"/>
+          <path d="M54.5 61 Q57.2 64.5 60 61.5 Q62.8 64.5 65.5 61" stroke="#3D2A26" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </g>
+        <g class="mood-layer mood-focus">
+          <ellipse cx="46.5" cy="55" rx="3.5" ry="4" fill="#3D2A26"/>
+          <ellipse cx="73.5" cy="55" rx="3.5" ry="4" fill="#3D2A26"/>
+          <circle cx="47.5" cy="53.6" r="1.1" fill="#FFFFFF"/>
+          <circle cx="74.5" cy="53.6" r="1.1" fill="#FFFFFF"/>
+          <circle cx="46.5" cy="55" r="8.8" fill="#FFFFFF" fill-opacity="0.24" stroke="#3D2A26" stroke-width="2.4"/>
+          <circle cx="73.5" cy="55" r="8.8" fill="#FFFFFF" fill-opacity="0.24" stroke="#3D2A26" stroke-width="2.4"/>
+          <path d="M55.3 55 H64.7" stroke="#3D2A26" stroke-width="2.4"/>
+          <path d="M56.5 63.5 Q60 62.5 63.5 63.5" stroke="#3D2A26" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <rect x="37" y="83" width="27" height="17" rx="3" transform="rotate(-5 50 91)" fill="var(--accent)" stroke="#3D2A26" stroke-width="2.6"/>
+          <rect x="41" y="85" width="20" height="13" rx="1.8" transform="rotate(-5 51 91)" fill="#FFFDF8" stroke="#3D2A26" stroke-width="1.8"/>
+          <path d="M45 90 h11 M45 94 h8" stroke="#BCA89D" stroke-width="1.8" stroke-linecap="round"/>
+          <g transform="translate(75 88) rotate(-32)">
+            <g class="molly-pencil">
+              <rect x="-13" y="-3.2" width="21" height="6.4" rx="1.5" fill="#F8C846" stroke="#3D2A26" stroke-width="2.2"/>
+              <polygon points="-13,-3.2 -19,0 -13,3.2" fill="#F6DFC2" stroke="#3D2A26" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="-18" cy="0" r="1.1" fill="#3D2A26"/>
+            </g>
+          </g>
+          <ellipse cx="36" cy="89" rx="5.6" ry="4.8" fill="#FFFDF8" stroke="#3D2A26" stroke-width="2.8"/>
+          <ellipse cx="77" cy="89" rx="5.6" ry="4.8" fill="#FFFDF8" stroke="#3D2A26" stroke-width="2.8"/>
+        </g>
+        <g class="mood-layer mood-cheer">
+          <path d="M41 55 Q46.5 48 52 55 M68 55 Q73.5 48 79 55" stroke="#3D2A26" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+          <path d="M54 60 Q60 69 66 60 Z" fill="#3D2A26"/>
+          <ellipse cx="60" cy="64" rx="3.4" ry="2" fill="#FF9595"/>
+        </g>
+        <g class="mood-layer mood-paused">
+          <ellipse cx="46.5" cy="54.5" rx="3.6" ry="4.2" fill="#3D2A26"/>
+          <ellipse cx="73.5" cy="54.5" rx="3.6" ry="4.2" fill="#3D2A26"/>
+          <circle cx="47.6" cy="52.6" r="1.2" fill="#FFFFFF"/>
+          <circle cx="74.6" cy="52.6" r="1.2" fill="#FFFFFF"/>
+          <path d="M43 47 Q46.5 45 50 47 M70 46 Q73.5 48 77 45" stroke="#3D2A26" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <circle cx="60" cy="62.5" r="2.8" fill="#3D2A26"/>
+          <path d="M32 82 C33 88, 42 86, 46 74 C48 69, 42 66, 38 71" fill="#FFFDF8" stroke="#3D2A26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <g class="mood-layer mood-cheer molly-confetti">
+        <path d="M16 32 c2-3 6-3 6 1 c0 3-6 6-6 6 s-6-3-6-6 c0-4 4-4 6-1z" fill="#FF8E96" stroke="#3D2A26" stroke-width="1.7"/>
+        <circle cx="104" cy="30" r="3.4" fill="#F8C846" stroke="#3D2A26" stroke-width="1.7"/>
+        <path d="M98 18 v10 m0-10 l7 -2 v8" fill="none" stroke="#3D2A26" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="96" cy="28" r="2.4" fill="var(--accent)"/>
+      </g>
+      <g class="mood-layer mood-paused molly-float">
+        <circle cx="95" cy="38" r="2.4" fill="#FFFDF8" stroke="#3D2A26" stroke-width="2"/>
+        <rect x="92" y="14" width="24" height="17" rx="8.5" fill="#FFFDF8" stroke="#3D2A26" stroke-width="2.3"/>
+        <circle cx="99" cy="22.5" r="1.6" fill="#3D2A26"/>
+        <circle cx="104" cy="22.5" r="1.6" fill="#3D2A26"/>
+        <circle cx="109" cy="22.5" r="1.6" fill="#3D2A26"/>
+      </g>
+    </svg>
+
+    <div class="stage-pill" id="stage-pill">
+      <small><i></i><span id="t-pill-tag"></span></small>
+      <strong id="t-pill-num">25:00</strong>
+      <span id="t-pill-sub"></span>
+    </div>
+  </section>
+
+  <!-- START -->
+  <section class="step active" id="s-start">
+    <span class="upgrade-tag" id="upgrade-tag"></span>
+    <h1 id="t-h1"></h1>
+    <p class="lead" id="t-lead"></p>
+    <div class="pills">
+      <button type="button" class="pill-opt" id="o-auto" aria-pressed="true">
+        <div><strong id="t-auto"></strong><small id="t-auto-s"></small></div>
+        <span class="chk" aria-hidden="true">✓</span>
+      </button>
+      <button type="button" class="pill-opt" id="o-desk" aria-pressed="false">
+        <div><strong id="t-desk"></strong><small id="t-desk-s"></small></div>
+        <span class="chk" aria-hidden="true">✓</span>
+      </button>
+    </div>
+    <button type="button" class="go-btn" id="btn-go"></button>
+    <div class="meta">
+      <code id="path-val"></code>
+      <button type="button" id="btn-lic">GPL-3.0</button>
+    </div>
+  </section>
+
+  <!-- BUSY -->
+  <section class="step" id="s-busy" role="status" aria-live="polite">
+    <h1 id="t-busy-h"></h1>
+    <p class="lead" id="t-busy-s"></p>
+    <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="track-bar"><div class="bar" id="bar"></div></div>
+    <p class="busy-note" id="t-busy-note"></p>
+  </section>
+
+  <!-- DONE -->
+  <section class="step" id="s-done" role="status" aria-live="polite">
+    <h1 id="t-done-h"></h1>
+    <p class="lead" id="t-done-s"></p>
+    <button type="button" class="go-btn" id="btn-launch"></button>
+    <button type="button" class="sub-btn" id="btn-done-close"></button>
+  </section>
+
+  <!-- ERROR -->
+  <section class="step" id="s-err" role="alert">
+    <h1 class="err-title" id="t-err-h"></h1>
+    <p class="lead" id="t-err-s"></p>
+    <button type="button" class="go-btn" id="btn-retry"></button>
+    <button type="button" class="sub-btn" id="btn-err-close"></button>
+  </section>
+
+  <!-- LICENSE -->
+  <section class="step" id="s-lic">
+    <h1 class="lic-title" id="t-lic-h">GPL-3.0</h1>
+    <div class="lic-box" id="t-lic-body" tabindex="0"></div>
+    <button type="button" class="go-btn" id="btn-lback"></button>
+  </section>
+</main>
+<script>__JS__</script>
+</body>
+</html>
