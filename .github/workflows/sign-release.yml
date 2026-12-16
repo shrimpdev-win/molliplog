@@ -1,0 +1,246 @@
+name: Windows Release Build & SignPath
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'Git branch or release tag to build (e.g. main or v0.2.49)'
+        required: true
+        default: 'main'
+        type: string
+      submit_to_signpath:
+        description: 'Submit built binaries to SignPath Foundation for Authenticode signing (requires SIGNPATH_ORGANIZATION_ID and SIGNPATH_API_TOKEN)'
+        required: true
+        default: false
+        type: boolean
+      sign_nsis_payload:
+        description: 'Also submit the embedded NSIS payload executable for SignPath signing (requires 1 extra manual approval)'
+        required: true
+        default: false
+        type: boolean
+      wait_for_final_signature:
+        description: 'Wait for manual SignPath approval of the final setup launcher in this workflow run'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: sign-release-${{ inputs.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-sign:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+
+      - name: Validate SignPath configuration when signing is enabled
+        if: ${{ inputs.submit_to_signpath }}
+        shell: pwsh
+        env:
+          SIGNPATH_ORG_ID: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          SIGNPATH_TOKEN_PRESENT: ${{ secrets.SIGNPATH_API_TOKEN != '' }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:SIGNPATH_ORG_ID) -or $env:SIGNPATH_TOKEN_PRESENT -ne 'true') {
+            Write-Error 'SignPath signing requires repository variable SIGNPATH_ORGANIZATION_ID and secret SIGNPATH_API_TOKEN. Configure them after SignPath Foundation approval, or run with submit_to_signpath=false for a dry-run verification build.'
+            exit 1
+          }
+
+      - name: Read project version
+        id: meta
+        shell: pwsh
+        run: |
+          $pkg = Get-Content -LiteralPath 'package.json' -Raw -Encoding utf8 | ConvertFrom-Json
+          $ver = [string]$pkg.version
+          "version=$ver" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+          "setup_name=Molliplog_${ver}_x64-setup.exe" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+          "payload_name=Molliplog_${ver}_x64-nsis-payload.exe" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Setup Rust stable toolchain
+        uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
+
+      - name: Cache Rust builds
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: |
+            src-tauri
+            installer
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Pre-build verification (TypeScript, unit & Rust tests)
+        shell: pwsh
+        run: |
+          npm run check
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo test --locked --manifest-path src-tauri/Cargo.toml
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo test --locked --manifest-path installer/Cargo.toml
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Stage 1 — Build main application executable (molliplog.exe)
+        shell: pwsh
+        run: .\scripts\build-windows-installer.ps1 -Stage App
+
+      - name: Upload unsigned molliplog.exe for SignPath origin verification
+        if: ${{ inputs.submit_to_signpath }}
+        id: upload_unsigned_app
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: src-tauri/target/release/molliplog.exe
+          archive: false
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: SignPath — Submit & wait for signed molliplog.exe
+        if: ${{ inputs.submit_to_signpath }}
+        id: sign_app
+        uses: signpath/github-action-submit-signing-request@a2c5b60d9c75f073142b653c354b632eedce097b # v3.2
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG || 'molliplog' }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG || 'release-signing' }}
+          artifact-configuration-slug: ${{ vars.SIGNPATH_ARTIFACT_CONFIG_SLUG || 'molliplog-pe' }}
+          github-artifact-id: ${{ steps.upload_unsigned_app.outputs.artifact-id }}
+          parameters: |
+            version: "${{ steps.meta.outputs.version }}"
+          wait-for-completion: true
+          wait-for-completion-timeout-in-seconds: '1800'
+          output-artifact-directory: signed-app
+          skip-decompress: true
+
+      - name: Stage 2 — Package NSIS payload (preserving signed molliplog.exe)
+        shell: pwsh
+        env:
+          SUBMIT_TO_SIGNPATH: ${{ inputs.submit_to_signpath }}
+        run: |
+          if ($env:SUBMIT_TO_SIGNPATH -eq 'true') {
+            $signedApp = Get-ChildItem -LiteralPath 'signed-app' -File -Filter '*.exe' | Select-Object -First 1 -ExpandProperty FullName
+            if (-not $signedApp) { throw 'Signed molliplog.exe not found in signed-app directory.' }
+            .\scripts\build-windows-installer.ps1 -Stage Nsis -SignedAppPath $signedApp -RequireSigned
+          } else {
+            .\scripts\build-windows-installer.ps1 -Stage Nsis
+          }
+
+      - name: Upload unsigned NSIS payload for SignPath (optional)
+        if: ${{ inputs.submit_to_signpath && inputs.sign_nsis_payload }}
+        id: upload_unsigned_payload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: installer/target/release/payload/${{ steps.meta.outputs.payload_name }}
+          archive: false
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: SignPath — Submit & wait for signed NSIS payload (optional)
+        if: ${{ inputs.submit_to_signpath && inputs.sign_nsis_payload }}
+        id: sign_payload
+        uses: signpath/github-action-submit-signing-request@a2c5b60d9c75f073142b653c354b632eedce097b # v3.2
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG || 'molliplog' }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG || 'release-signing' }}
+          artifact-configuration-slug: ${{ vars.SIGNPATH_ARTIFACT_CONFIG_SLUG || 'molliplog-pe' }}
+          github-artifact-id: ${{ steps.upload_unsigned_payload.outputs.artifact-id }}
+          parameters: |
+            version: "${{ steps.meta.outputs.version }}"
+          wait-for-completion: true
+          wait-for-completion-timeout-in-seconds: '1800'
+          output-artifact-directory: signed-payload
+          skip-decompress: true
+
+      - name: Stage 3 — Build Molly Pocket Card Windows setup launcher
+        shell: pwsh
+        env:
+          SUBMIT_TO_SIGNPATH: ${{ inputs.submit_to_signpath }}
+          SIGN_NSIS_PAYLOAD: ${{ inputs.sign_nsis_payload }}
+        run: |
+          if ($env:SUBMIT_TO_SIGNPATH -eq 'true' -and $env:SIGN_NSIS_PAYLOAD -eq 'true') {
+            $signedPayload = Get-ChildItem -LiteralPath 'signed-payload' -File -Filter '*.exe' | Select-Object -First 1 -ExpandProperty FullName
+            if (-not $signedPayload) { throw 'Signed NSIS payload not found in signed-payload directory.' }
+            .\scripts\build-windows-installer.ps1 -Stage Wrapper -SignedPayloadPath $signedPayload -RequireSigned
+          } else {
+            .\scripts\build-windows-installer.ps1 -Stage Wrapper
+          }
+
+      - name: Upload unsigned setup launcher for SignPath origin verification
+        if: ${{ inputs.submit_to_signpath }}
+        id: upload_unsigned_setup
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: src-tauri/target/release/bundle/nsis/${{ steps.meta.outputs.setup_name }}
+          archive: false
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: SignPath — Submit final Windows setup launcher for signing
+        if: ${{ inputs.submit_to_signpath }}
+        id: sign_setup
+        uses: signpath/github-action-submit-signing-request@a2c5b60d9c75f073142b653c354b632eedce097b # v3.2
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG || 'molliplog' }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG || 'release-signing' }}
+          artifact-configuration-slug: ${{ vars.SIGNPATH_ARTIFACT_CONFIG_SLUG || 'molliplog-pe' }}
+          github-artifact-id: ${{ steps.upload_unsigned_setup.outputs.artifact-id }}
+          parameters: |
+            version: "${{ steps.meta.outputs.version }}"
+          wait-for-completion: ${{ inputs.wait_for_final_signature }}
+          wait-for-completion-timeout-in-seconds: '1800'
+
+      - name: Write build & signing summary
+        shell: pwsh
+        env:
+          APP_VERSION: ${{ steps.meta.outputs.version }}
+          SETUP_NAME: ${{ steps.meta.outputs.setup_name }}
+          BUILD_REF: ${{ inputs.ref }}
+          SUBMIT_TO_SIGNPATH: ${{ inputs.submit_to_signpath }}
+          APP_SIGN_URL: ${{ steps.sign_app.outputs.signing-request-web-url }}
+          SETUP_SIGN_URL: ${{ steps.sign_setup.outputs.signing-request-web-url }}
+        run: |
+          $setup = Join-Path 'src-tauri/target/release/bundle/nsis' $env:SETUP_NAME
+          $sha = (Get-FileHash -LiteralPath $setup -Algorithm SHA256).Hash.ToLowerInvariant()
+          $size = (Get-Item -LiteralPath $setup).Length
+          $lines = @(
+            "## Molliplog v$($env:APP_VERSION) Windows Release Build Summary"
+            ''
+            ('- **Ref**: `{0}` (`{1}`)' -f $env:BUILD_REF, $env:GITHUB_SHA)
+            ('- **Setup Launcher**: `{0}` ({1} bytes)' -f $env:SETUP_NAME, $size)
+            ('- **Unsigned Setup SHA-256**: `{0}`' -f $sha)
+            ('- **SignPath Submission**: `{0}`' -f $env:SUBMIT_TO_SIGNPATH)
+          )
+          if ($env:SUBMIT_TO_SIGNPATH -eq 'true') {
+            $lines += @(
+              ('- **App Signing Request**: {0}' -f $env:APP_SIGN_URL)
+              ('- **Setup Signing Request**: {0}' -f $env:SETUP_SIGN_URL)
+              ''
+              'Download the approved signed installer from the SignPath dashboard and publish it via https://shrimpdev.win/en/programs/molliplog/ (GitHub Releases hosts source archives only).'
+            )
+          } else {
+            $lines += @(
+              ''
+              'Dry-run verification build completed. No binary artifact was published.'
+            )
+          }
+          $lines | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append -Encoding utf8

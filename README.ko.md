@@ -91,6 +91,14 @@ cargo test --locked --manifest-path installer/Cargo.toml
 | 버전별 변경 기록 | [변경 기록 (CHANGELOG.md)](CHANGELOG.md) |
 | 개발 및 기여 안내 | [기여 안내 (CONTRIBUTING.md)](CONTRIBUTING.md) |
 | 보안 모델 및 취약점 제보 | [보안 정책 (SECURITY.md)](SECURITY.md) |
+| Windows 코드 서명 및 개인정보 정책 | [코드 서명 정책 (CODE_SIGNING.md)](CODE_SIGNING.md) |
+
+## 코드 서명 정책 (Code signing policy)
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+- **커미터 · 리뷰어 · 승인자**: [`@shrimpdev-win`](https://github.com/shrimpdev-win) (GitHub 및 SignPath 접근 전원 다단계 인증(MFA) 적용)
+- **빌드 출처 및 개인정보 보호**: 이 공개 저장소의 GitHub-hosted 러너에서 빌드된 공식 Windows 릴리스 바이너리만 서명 요청 대상입니다. 몰입로그는 텔레메트리나 사용 통계를 수집하지 않으며, 서명 범위·업데이트 확인·선택적 Google Drive 동기화 개인정보 정책은 [CODE_SIGNING.md](CODE_SIGNING.md)에서 확인할 수 있습니다.
 
 ## 라이선스
 

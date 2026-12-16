@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SignPath Foundation Artifact Configuration for Molliplog (slug: molliplog-pe)
+  Paste into SignPath.io -> Project "molliplog" -> Artifact configurations.
+  Requires archive: false on actions/upload-artifact (single PE executable per signing request)
+  and enforces ProductName / ProductVersion / FileVersion metadata per SignPath Foundation Terms.
+-->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <pe-file
+      product-name="Molliplog"
+      product-version="${version}"
+      file-version="${version}">
+    <authenticode-sign />
+  </pe-file>
+</artifact-configuration>

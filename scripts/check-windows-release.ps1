@@ -30,16 +30,38 @@ if (-not (Test-Path -LiteralPath $releaseBundlePath -PathType Container)) { thro
 $releaseArtifactVersion = '_' + $releasePackage.version + '_'
 $releaseFiles = @(Get-ChildItem -LiteralPath $releaseBundlePath -File | Where-Object { $_.Extension -in @('.exe', '.msi') -and $_.Name.Contains($releaseArtifactVersion) })
 if ($releaseFiles.Count -eq 0) { throw 'No Windows installer for the current version was found.' }
+
+$expectedProductName = [string]$releaseConfig.productName
+$expectedVersion = [string]$releasePackage.version
+$metadataErrors = New-Object System.Collections.Generic.List[string]
+
 $releaseResults = @($releaseFiles | ForEach-Object {
   $releaseSignature = Get-AuthenticodeSignature -LiteralPath $_.FullName
+  $vi = $_.VersionInfo
+  $productName = if ($vi) { [string]$vi.ProductName } else { '' }
+  $productVersion = if ($vi) { [string]$vi.ProductVersion } else { '' }
+  $fileVersion = if ($vi) { [string]$vi.FileVersion } else { '' }
+  $metadataValid = ($productName -eq $expectedProductName) -and ($productVersion -eq $expectedVersion) -and ($fileVersion -eq $expectedVersion)
+  if (-not $metadataValid) {
+    $metadataErrors.Add("$($_.Name): expected ProductName='$expectedProductName', ProductVersion/FileVersion='$expectedVersion' (got ProductName='$productName', ProductVersion='$productVersion', FileVersion='$fileVersion')")
+  }
   [pscustomobject]@{
     file = $_.Name
     bytes = $_.Length
     sha256 = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+    productName = $productName
+    productVersion = $productVersion
+    fileVersion = $fileVersion
+    metadataValid = $metadataValid
     signatureStatus = [string]$releaseSignature.Status
+    signatureSubject = if ($releaseSignature.SignerCertificate) { [string]$releaseSignature.SignerCertificate.Subject } else { '' }
+    timestampValid = [bool]($releaseSignature.TimeStamperCertificate)
     signatureValid = $releaseSignature.Status -eq 'Valid'
   }
 })
+if ($metadataErrors.Count -gt 0) {
+  throw ("PE version metadata mismatch (required for SignPath artifact restrictions): " + ($metadataErrors -join '; '))
+}
 $releaseUnsigned = @($releaseResults | Where-Object { -not $_.signatureValid })
 $releaseReport = [pscustomobject]@{
   checkedAt = (Get-Date).ToUniversalTime().ToString('o')
@@ -47,6 +69,7 @@ $releaseReport = [pscustomobject]@{
   version = $releaseConfig.version
   bundleDirectory = $releaseBundlePath
   artifacts = $releaseResults
+  allMetadataValid = $metadataErrors.Count -eq 0
   allSignaturesValid = $releaseUnsigned.Count -eq 0
   installedOrLaunched = $false
   externalChecksStillRequired = @('fresh install and upgrade in a clean Windows profile', 'real Google account authorization and multi-device sync')

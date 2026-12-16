@@ -91,6 +91,14 @@ cargo test --locked --manifest-path installer/Cargo.toml
 | Release history | [Changelog](CHANGELOG.md) |
 | Contributing guidelines | [Contributing](CONTRIBUTING.md) |
 | Security model and vulnerability reporting | [Security policy](SECURITY.md) |
+| Windows code signing policy & privacy | [Code signing policy](CODE_SIGNING.md) |
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+- **Committers, reviewers, and approvers**: [`@shrimpdev-win`](https://github.com/shrimpdev-win) (all repository and SignPath access protected by MFA).
+- **Build & privacy policy**: Only official Windows release builds produced transparently on GitHub-hosted runners from this repository are submitted for signing. Molliplog collects no telemetry or analytics; see the full [Code signing policy](CODE_SIGNING.md) for scope, optional update checks, and opt-in Google Drive sync privacy details.
 
 ## License
 
