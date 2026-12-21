@@ -150,6 +150,8 @@ export interface Settings {
   closeToTray?: boolean;
   notifications?: boolean;
   globalShortcuts?: boolean;
+  globalShortcutToggle?: string;
+  globalShortcutMini?: string;
   focusSound?: 'off' | 'rain' | 'pink' | 'fire';
   focusVolume?: number;
   /** 앱을 새로 실행할 때 사용할 창 모드 */

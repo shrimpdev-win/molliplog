@@ -3099,6 +3099,66 @@
     "ja": "グローバルショートカット",
     "zh": "全局快捷键"
   },
+  "같은 전역 단축키는 중복으로 설정할 수 없어요.": {
+    "en": "Global shortcuts cannot use the same key combination.",
+    "ja": "同じグローバルショートカットは重複して設定できません。",
+    "zh": "不能为全局快捷键设置相同的按键组合。"
+  },
+  "지원하지 않는 전역 단축키 조합이에요: {0}": {
+    "en": "Unsupported global shortcut combination: {0}",
+    "ja": "対応していないグローバルショートカットの組み合わせです：{0}",
+    "zh": "不支持的全局快捷键组合：{0}"
+  },
+  "전역 단축키 · 시작·정지": {
+    "en": "Global shortcut · Start/stop",
+    "ja": "グローバルショートカット · 開始・停止",
+    "zh": "全局快捷键 · 开始/停止"
+  },
+  "전역 단축키 · 미니 모드": {
+    "en": "Global shortcut · Mini mode",
+    "ja": "グローバルショートカット · ミニモード",
+    "zh": "全局快捷键 · 迷你模式"
+  },
+  "시작·정지": {
+    "en": "Start/stop",
+    "ja": "開始・停止",
+    "zh": "开始/停止"
+  },
+  "기본값": {
+    "en": "Reset",
+    "ja": "初期値",
+    "zh": "默认值"
+  },
+  "키를 누르세요…": {
+    "en": "Press keys…",
+    "ja": "キーを押す…",
+    "zh": "请按键…"
+  },
+  "Ctrl 또는 Alt와 함께 키를 눌러 주세요.": {
+    "en": "Press a key with Ctrl or Alt.",
+    "ja": "Ctrl または Alt と一緒にキーを押してください。",
+    "zh": "请同时按下 Ctrl 或 Alt 和其他键。"
+  },
+  "시스템 예약 단축키는 사용할 수 없어요.": {
+    "en": "This shortcut is reserved by the system.",
+    "ja": "システム予約のショートカットは使えません。",
+    "zh": "无法使用系统保留的快捷键。"
+  },
+  "이 키는 전역 단축키로 사용할 수 없어요.": {
+    "en": "This key cannot be used for a global shortcut.",
+    "ja": "このキーはグローバルショートカットに使えません。",
+    "zh": "此键不能用于全局快捷键。"
+  },
+  "원하는 키 조합을 누르세요 · Esc 취소": {
+    "en": "Press a key combination · Esc to cancel",
+    "ja": "キーの組み合わせを押してください · Esc でキャンセル",
+    "zh": "请按下组合键 · Esc 取消"
+  },
+  "눌러서 원하는 키 조합으로 바꿀 수 있어요.": {
+    "en": "Select a shortcut to change it.",
+    "ja": "押すとキーの組み合わせを変更できます。",
+    "zh": "点击即可更改组合键。"
+  },
   "Ctrl+Alt+Space 시작·정지 · Ctrl+Alt+M 미니 모드": {
     "en": "Ctrl+Alt+Space Start/Stop Ctrl+Alt+M Mini Mode",
     "ja": "Ctrl+Alt+Space スタート・ストップ・Ctrl+Alt+M ミニモード",
@@ -7208,5 +7268,20 @@
     "en": "Could not read the saved sign-in credentials.",
     "ja": "保存されたログイン情報を読み込めませんでした。",
     "zh": "无法读取已保存的登录信息。"
+  },
+  "{0} 단축키는 다른 프로그램에서 이미 사용 중이에요.": {
+    "en": "The {0} shortcut is already in use by another app.",
+    "ja": "{0} ショートカットは他のアプリで使用中です。",
+    "zh": "{0} 快捷键已被其他应用占用。"
+  },
+  "{0} 전역 단축키를 등록하지 못했어요.": {
+    "en": "Failed to register the {0} global shortcut.",
+    "ja": "{0} グローバルショートカットを登録できませんでした。",
+    "zh": "无法注册 {0} 全局快捷键。"
+  },
+  "{0} 전역 단축키를 해제하지 못했어요.": {
+    "en": "Failed to disable the {0} global shortcut.",
+    "ja": "{0} グローバルショートカットを解除できませんでした。",
+    "zh": "无法停用 {0} 全局快捷键。"
   }
 }

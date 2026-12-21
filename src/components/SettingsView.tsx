@@ -1,5 +1,6 @@
 import { tr, localized } from '../i18n';
 import { useLocale } from '../i18n/react';
+import { GlobalShortcutSettings } from './GlobalShortcutSettings';
 import { useEffect, useId, useRef, useState, type ChangeEvent, type CSSProperties } from 'react';
 import { invoke } from '../lib/native';
 import { confirmDialog } from '../lib/confirm';
@@ -301,7 +302,8 @@ export function SettingsView() {
           {isDesktopApp && <>
             <ToggleRow label={tr("닫을 때 트레이로 보내기")} checked={s.closeToTray === true} onChange={(closeToTray) => set({ closeToTray })} />
             <ToggleRow label={tr("전역 단축키")} checked={s.globalShortcuts === true} onChange={(globalShortcuts) => set({ globalShortcuts })} />
-            <p className="muted">{tr("Ctrl+Alt+Space 시작·정지 · Ctrl+Alt+M 미니 모드")}</p>
+            <GlobalShortcutSettings enabled={s.globalShortcuts === true} toggle={s.globalShortcutToggle}
+              mini={s.globalShortcutMini} onChange={(patch) => set(patch)} />
           </>}
         </div>
 

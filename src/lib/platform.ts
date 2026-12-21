@@ -96,10 +96,23 @@ export async function installNativeActionHandler(handler: (action: NativeAction)
   });
 }
 
-export async function configureNativeShortcuts(enabled: boolean): Promise<string[]> {
+let shortcutQueue: Promise<unknown> = Promise.resolve();
+
+export async function configureNativeShortcuts(enabled: boolean, shortcuts?: { toggle?: string; mini?: string }): Promise<string[]> {
   if (!isDesktopApp) return [];
-  try { return await invoke<string[]>('configure_native_shortcuts', { enabled }); }
-  catch { return [tr("전역 단축키를 설정하지 못했어요. 앱을 다시 시작해 주세요.")]; }
+  const configure = async () => {
+    try {
+      return await invoke<string[]>('configure_native_shortcuts', {
+        enabled,
+        ...(shortcuts?.toggle ? { toggle: shortcuts.toggle } : {}),
+        ...(shortcuts?.mini ? { mini: shortcuts.mini } : {}),
+      });
+    }
+    catch { return [tr("전역 단축키를 설정하지 못했어요. 앱을 다시 시작해 주세요.")]; }
+  };
+  const result = shortcutQueue.then(configure, configure);
+  shortcutQueue = result;
+  return result;
 }
 
 type AppWindow = ReturnType<typeof getCurrentWindow>;

@@ -2,6 +2,16 @@
 
 All notable changes to **Molliplog** are documented in this file.
 
+## 0.2.50 - 2026-12-22
+
+Fixed Windows global shortcut registration conflicts and duplicate error notices, and added customizable global shortcuts in Settings.
+
+### Global Shortcuts
+
+- Serialize global shortcut updates across both the frontend IPC queue and Rust (`shortcut_lock`), replace `unregister_all()` with independent per-key registration/unregistration, skip already-registered shortcuts idempotently, and recover stale own-window registrations with a single retry.
+- Replace duplicated error prefixes and raw Rust `HotKey { ... }` debug output with concise, localized four-language notices distinguishing external app conflicts from registration/removal failures.
+- Allow customizing the Windows global **Start/Pause** (`Ctrl+Alt+Space` default) and **Mini mode** (`Ctrl+Alt+M` default) shortcuts directly in **Settings → Goal · Notifications**, with key-capture pause/resume, duplicate/reserved-key validation, one-click reset to defaults, and backward-compatible backup/sync support.
+
 ## 0.2.49 - 2026-12-16
 
 Introduced a redesigned standalone Windows custom installer (**Molly Pocket Card**) with live mascot feedback, four-language setup UI, system light/dark theme sync, and mixed-DPI window calibration.

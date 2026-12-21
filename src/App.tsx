@@ -49,7 +49,7 @@ export default function App() {
           e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey || e.repeat) return;
       const el = e.target as HTMLElement | null;
       // 입력 칸이나 펼친 목록 · 달력(data-layer) 안에서 누른 글자는 단축키가 아니다
-      if (el && (el.isContentEditable || el.closest('input, textarea, select, [data-layer]'))) return;
+      if (el && (el.isContentEditable || el.closest('input, textarea, select, [data-layer], [data-shortcut-capture="true"]'))) return;
       const timerVisible = view === 'timer' || mini;
       if (e.code === 'Space' && timerVisible && !el?.closest('button, a, summary, [role="button"], [role="switch"], [role="tab"], [role="separator"]')) {
         e.preventDefault();

@@ -1,7 +1,7 @@
 {
   "name": "molliplog",
   "private": true,
-  "version": "0.2.49",
+  "version": "0.2.50",
   "description": "Molliplog — Local-first Windows desktop focus timer and work log (Pomodoro, stopwatch, countdown)",
   "license": "GPL-3.0-only",
   "author": "shrimpdev <shrimpdev001@gmail.com>",

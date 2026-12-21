@@ -69,6 +69,45 @@ beforeEach(() => {
 });
 afterEach(() => { vi.clearAllTimers(); vi.useRealTimers(); vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 
+describe('configureNativeShortcuts', () => {
+  it('serializes rapid toggles until each IPC settles', async () => {
+    const { configureNativeShortcuts } = await import('../src/lib/platform');
+    let finishFirst!: (errors: string[]) => void;
+    let finishSecond!: (errors: string[]) => void;
+    native.invoke
+      .mockReturnValueOnce(new Promise<string[]>(resolve => { finishFirst = resolve; }))
+      .mockReturnValueOnce(new Promise<string[]>(resolve => { finishSecond = resolve; }))
+      .mockResolvedValueOnce([]);
+    const shortcuts = { toggle: 'Ctrl+Shift+Space', mini: 'Alt+F8' };
+    const calls = [configureNativeShortcuts(true), configureNativeShortcuts(false), configureNativeShortcuts(true, shortcuts)];
+    await Promise.resolve();
+    expect(native.invoke.mock.calls).toEqual([['configure_native_shortcuts', { enabled: true }]]);
+    finishFirst(['first']);
+    await calls[0];
+    expect(native.invoke).toHaveBeenCalledTimes(2);
+    expect(native.invoke).toHaveBeenLastCalledWith('configure_native_shortcuts', { enabled: false });
+    finishSecond(['second']);
+    expect(await Promise.all(calls)).toEqual([['first'], ['second'], []]);
+    expect(native.invoke).toHaveBeenCalledTimes(3);
+    expect(native.invoke).toHaveBeenLastCalledWith('configure_native_shortcuts', { enabled: true, ...shortcuts });
+  });
+
+  it('returns a fallback and continues after a rejected IPC', async () => {
+    const { configureNativeShortcuts } = await import('../src/lib/platform');
+    native.invoke.mockRejectedValueOnce(new Error('IPC')).mockResolvedValueOnce([]);
+    expect(await Promise.all([configureNativeShortcuts(false), configureNativeShortcuts(true)]))
+      .toEqual([['전역 단축키를 설정하지 못했어요. 앱을 다시 시작해 주세요.'], []]);
+    expect(native.invoke).toHaveBeenCalledTimes(2);
+  });
+
+  it('skips IPC in a browser', async () => {
+    vi.stubGlobal('window', {});
+    const { configureNativeShortcuts } = await import('../src/lib/platform');
+    expect(await configureNativeShortcuts(true)).toEqual([]);
+    expect(native.invoke).not.toHaveBeenCalled();
+  });
+});
+
 it('keeps the window title current and backs off when the OS tray times out', async () => {
   vi.useFakeTimers();
   native.invoke.mockRejectedValueOnce(new Error('OS tray timed out'));

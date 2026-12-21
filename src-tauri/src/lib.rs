@@ -10,6 +10,8 @@ mod pack_picker;
 mod program_tracking;
 mod record_archive;
 mod record_format;
+#[cfg(desktop)]
+mod shortcuts;
 mod sound_library;
 mod storage;
 mod time_proof;
@@ -20,7 +22,33 @@ mod windows_shell_icon;
 #[derive(Default)]
 struct NativeIntegrationState {
     startup_errors: Mutex<Vec<String>>,
+    shortcut_lock: Mutex<()>,
+    #[cfg(desktop)]
+    active_shortcuts: Mutex<Vec<shortcuts::Binding>>,
     errors: Mutex<Vec<String>>,
+}
+
+impl NativeIntegrationState {
+    fn apply_shortcuts(&self, configure: impl FnOnce() -> Vec<String>) -> Vec<String> {
+        // Lock order: shortcut_lock, active_shortcuts, errors.
+        let _guard = self.shortcut_lock.lock().unwrap_or_else(|e| e.into_inner());
+        let problems = configure();
+        *self.errors.lock().unwrap_or_else(|e| e.into_inner()) = problems.clone();
+        problems
+    }
+
+    #[cfg(desktop)]
+    fn shortcut_action(
+        &self,
+        shortcut: &tauri_plugin_global_shortcut::Shortcut,
+    ) -> Option<&'static str> {
+        self.active_shortcuts
+            .lock()
+            .unwrap_or_else(|e| e.into_inner())
+            .iter()
+            .find(|binding| &binding.shortcut == shortcut)
+            .map(|binding| binding.action)
+    }
 }
 
 #[tauri::command]
@@ -31,9 +59,8 @@ fn native_integration_status(app: tauri::AppHandle) -> Vec<String> {
         .lock()
         .map(|errors| errors.clone())
         .unwrap_or_default();
-    if let Ok(shortcut_errors) = state.errors.lock() {
-        combined.extend(shortcut_errors.iter().cloned());
-    }
+    let shortcut_errors = state.errors.lock().unwrap_or_else(|e| e.into_inner());
+    combined.extend(shortcut_errors.iter().cloned());
     combined
 }
 
@@ -52,29 +79,34 @@ fn update_tray_tooltip(app: tauri::AppHandle, title: String) -> Result<(), Strin
 }
 
 #[tauri::command]
-fn configure_native_shortcuts(app: tauri::AppHandle, enabled: bool) -> Vec<String> {
-    let mut problems = Vec::new();
-    #[cfg(desktop)]
-    {
-        use tauri_plugin_global_shortcut::{Code, GlobalShortcutExt, Modifiers, Shortcut};
-        if let Err(error) = app.global_shortcut().unregister_all() {
-            problems.push(format!("전역 단축키를 해제하지 못했어요: {error}"));
+fn configure_native_shortcuts(
+    app: tauri::AppHandle,
+    enabled: bool,
+    toggle: Option<String>,
+    mini: Option<String>,
+) -> Vec<String> {
+    let state = app.state::<NativeIntegrationState>();
+    state.apply_shortcuts(|| {
+        #[cfg(desktop)]
+        {
+            let mut active = state
+                .active_shortcuts
+                .lock()
+                .unwrap_or_else(|e| e.into_inner());
+            shortcuts::configure_shortcuts(
+                &mut shortcuts::TauriBackend(&app),
+                &mut active,
+                enabled,
+                toggle.as_deref(),
+                mini.as_deref(),
+            )
         }
-        if enabled {
-            for key in [Code::Space, Code::KeyM] {
-                let shortcut = Shortcut::new(Some(Modifiers::CONTROL | Modifiers::ALT), key);
-                if let Err(error) = app.global_shortcut().register(shortcut) {
-                    problems.push(format!("전역 단축키를 등록하지 못했어요: {error}"));
-                }
-            }
+        #[cfg(mobile)]
+        {
+            let _ = (enabled, toggle, mini);
+            Vec::new()
         }
-    }
-    #[cfg(mobile)]
-    let _ = enabled;
-    if let Ok(mut errors) = app.state::<NativeIntegrationState>().errors.lock() {
-        *errors = problems.clone();
-    }
-    problems
+    })
 }
 
 #[cfg(desktop)]
@@ -92,7 +124,7 @@ fn show_main(app: &tauri::AppHandle) {
 #[cfg(desktop)]
 fn setup_desktop(app: &tauri::AppHandle) -> tauri::Result<()> {
     use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent};
-    use tauri_plugin_global_shortcut::{Code, Modifiers, Shortcut, ShortcutState};
+    use tauri_plugin_global_shortcut::ShortcutState;
 
     let menu = language::tray_menu(app)?;
     let mut tray = TrayIconBuilder::with_id("main-tray")
@@ -129,19 +161,20 @@ fn setup_desktop(app: &tauri::AppHandle) -> tauri::Result<()> {
     }
     tray.build(app)?;
 
-    let toggle_shortcut = Shortcut::new(Some(Modifiers::CONTROL | Modifiers::ALT), Code::Space);
-    let mini_shortcut = Shortcut::new(Some(Modifiers::CONTROL | Modifiers::ALT), Code::KeyM);
     app.plugin(
         tauri_plugin_global_shortcut::Builder::new()
             .with_handler(move |app, shortcut, event| {
                 if event.state() != ShortcutState::Pressed {
                     return;
                 }
-                if shortcut == &toggle_shortcut {
-                    let _ = app.emit("native-action", "toggle");
-                } else if shortcut == &mini_shortcut {
-                    show_main(app);
-                    let _ = app.emit("native-action", "mini");
+                if let Some(action) = app
+                    .state::<NativeIntegrationState>()
+                    .shortcut_action(shortcut)
+                {
+                    if action == "mini" {
+                        show_main(app);
+                    }
+                    let _ = app.emit("native-action", action);
                 }
             })
             .build(),

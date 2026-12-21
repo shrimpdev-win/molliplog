@@ -18,6 +18,7 @@ const labels: Record<string, string> = localized({
   autoStartBreak: '휴식 자동 시작', autoStartFocus: '집중 자동 시작', dailyGoalMin: '하루 목표',
   sound: '끝날 때 소리', pinned: '항상 위', closeToTray: '닫을 때 트레이로 보내기',
   notifications: '시스템 알림', globalShortcuts: '전역 단축키',
+  globalShortcutToggle: '전역 단축키 · 시작·정지', globalShortcutMini: '전역 단축키 · 미니 모드',
   focusSound: '집중 배경 소리', focusVolume: '배경 소리 크기',
   startupMode: '시작 모드', miniLayout: '미니 모드 디자인', miniScale: '미니 모드 크기',
 });

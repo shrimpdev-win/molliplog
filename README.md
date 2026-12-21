@@ -6,7 +6,7 @@
   <a href="https://shrimpdev.win/en/programs/molliplog/"><img alt="Download on shrimpdev.win" src="https://img.shields.io/badge/Download-shrimpdev.win-0f6cbd"></a>
   <a href="https://github.com/shrimpdev-win/molliplog/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/shrimpdev-win/molliplog/actions/workflows/check.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="GPL-3.0-only" src="https://img.shields.io/badge/License-GPL--3.0-blue"></a>
-  <a href="https://shrimpdev.win/en/programs/molliplog/"><img alt="Version v0.2.49" src="https://img.shields.io/badge/Version-v0.2.49-326d54"></a>
+  <a href="https://shrimpdev.win/en/programs/molliplog/"><img alt="Version v0.2.50" src="https://img.shields.io/badge/Version-v0.2.50-326d54"></a>
   <img alt="Tauri 2 · Rust · React 19" src="https://img.shields.io/badge/Stack-Tauri%202%20%C2%B7%20Rust%20%C2%B7%20React%2019-43556c">
   <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4">
   <img alt="EN · KO · JA · ZH" src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20KO%20%C2%B7%20JA%20%C2%B7%20ZH-654e88">
@@ -50,8 +50,8 @@ Molliplog keeps each study or work project on its own timer and records real foc
 | `Space` | In app | Start or pause the active timer |
 | `L` | In app | Record a stopwatch lap |
 | `M` | In app | Toggle mini mode |
-| `Ctrl+Alt+Space` | Global (optional, Windows) | Start or pause from any app |
-| `Ctrl+Alt+M` | Global (optional, Windows) | Toggle mini mode from any app |
+| `Ctrl+Alt+Space` *(customizable)* | Global (optional, Windows) | Start or pause from any app |
+| `Ctrl+Alt+M` *(customizable)* | Global (optional, Windows) | Toggle mini mode from any app |
 
 ## Download and install
 
@@ -61,7 +61,7 @@ Download the official Windows x64 installer from the Molliplog website:
 - **한국어**: [**개발새우(shrimpdev.win)에서 내려받기**](https://shrimpdev.win/ko/programs/molliplog/)
 - **日本語**: [shrimpdev.win でダウンロード](https://shrimpdev.win/ja/programs/molliplog/) · **简体中文**: [在 shrimpdev.win 下载](https://shrimpdev.win/zh/programs/molliplog/)
 
-Run `Molliplog_0.2.49_x64-setup.exe` to install or upgrade in place with the four-language **Molly Pocket Card** installer while keeping your existing records, settings, and characters.
+Run `Molliplog_0.2.50_x64-setup.exe` to install or upgrade in place with the four-language **Molly Pocket Card** installer while keeping your existing records, settings, and characters.
 
 ## Build from source
 

@@ -1,4 +1,5 @@
 import { tr, LANGUAGES, type Language } from '../i18n';
+import { DEFAULT_GLOBAL_SHORTCUTS, parseGlobalShortcut } from './shortcuts';
 import { DEFAULT_PROJECTS, DEFAULT_SETTINGS, initialData } from '../state/defaults';
 import type { Data, HistoryChange, HistoryCollection, HistoryEntry, ItemVersion, Kind, Phase, Project, Routine, Session, SessionKind, Settings, Task, ThemeMode, Timer } from '../state/types';
 import { MIN, toDateInput } from './time';
@@ -105,6 +106,21 @@ function checkSegments(value: unknown, total: number, start?: number, end?: numb
     previous = segment.end;
   }
   assert(Math.abs(sum - total) < 1);
+}
+
+function shortcutFields(st: Record<string, unknown>, strict: boolean) {
+  const toggle = parseGlobalShortcut(str(st.globalShortcutToggle, ''));
+  const mini = parseGlobalShortcut(str(st.globalShortcutMini, ''));
+  const distinct = (toggle ?? DEFAULT_GLOBAL_SHORTCUTS.toggle) !== (mini ?? DEFAULT_GLOBAL_SHORTCUTS.mini);
+  if (strict) {
+    assert(st.globalShortcutToggle === undefined || toggle !== null);
+    assert(st.globalShortcutMini === undefined || mini !== null);
+    assert(distinct);
+  }
+  return distinct ? {
+    ...(toggle && { globalShortcutToggle: toggle }),
+    ...(mini && { globalShortcutMini: mini }),
+  } : {};
 }
 
 /** 복원 경계에서는 보정으로 데이터를 버리지 않고, 형식 전체를 먼저 검증한다. */
@@ -226,6 +242,7 @@ export function assertBackup(input: unknown): asserts input is Data {
   assert(st.textColor === undefined || st.textColor === '' || color(st.textColor));
   for (const k of ['autoStartBreak', 'autoStartFocus', 'sound', 'pinned']) assert(typeof st[k] === 'boolean');
   for (const k of ['closeToTray', 'captureStopwatchLaps', 'notifications', 'globalShortcuts']) assert(st[k] === undefined || typeof st[k] === 'boolean');
+  shortcutFields(st, true);
   assert(st.focusSound === undefined || ['off', 'rain', 'pink', 'fire'].includes(String(st.focusSound)));
   assert(st.miniLayout === undefined || ['classic', 'balanced', 'companion'].includes(String(st.miniLayout)));
   assert(st.miniScale === undefined || (finite(st.miniScale) && Number.isInteger(st.miniScale) && st.miniScale >= MINI_SCALE_MIN && st.miniScale <= MINI_SCALE_MAX));
@@ -471,6 +488,7 @@ function normalize(input: unknown, preserveText: boolean, cloneHistory: boolean)
     ...(typeof st.closeToTray === 'boolean' ? { closeToTray: st.closeToTray } : {}),
     ...(typeof st.notifications === 'boolean' ? { notifications: st.notifications } : {}),
     ...(typeof st.globalShortcuts === 'boolean' ? { globalShortcuts: st.globalShortcuts } : {}),
+    ...shortcutFields(st, false),
     ...(typeof st.focusSound === 'string' && ['off', 'rain', 'pink', 'fire'].includes(st.focusSound) ? { focusSound: st.focusSound as Settings['focusSound'] } : {}),
     ...(finite(st.focusVolume) ? { focusVolume: Math.min(1, Math.max(0, st.focusVolume)) } : {}),
     ...(st.startupMode === 'normal' || st.startupMode === 'mini' ? { startupMode: st.startupMode } : {}),

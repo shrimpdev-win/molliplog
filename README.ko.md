@@ -6,7 +6,7 @@
   <a href="https://shrimpdev.win/ko/programs/molliplog/"><img alt="shrimpdev.win 다운로드" src="https://img.shields.io/badge/Download-shrimpdev.win-0f6cbd"></a>
   <a href="https://github.com/shrimpdev-win/molliplog/actions/workflows/check.yml"><img alt="Checks" src="https://github.com/shrimpdev-win/molliplog/actions/workflows/check.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="GPL-3.0-only" src="https://img.shields.io/badge/License-GPL--3.0-blue"></a>
-  <a href="https://shrimpdev.win/ko/programs/molliplog/"><img alt="Version v0.2.49" src="https://img.shields.io/badge/Version-v0.2.49-326d54"></a>
+  <a href="https://shrimpdev.win/ko/programs/molliplog/"><img alt="Version v0.2.50" src="https://img.shields.io/badge/Version-v0.2.50-326d54"></a>
   <img alt="Tauri 2 · Rust · React 19" src="https://img.shields.io/badge/Stack-Tauri%202%20%C2%B7%20Rust%20%C2%B7%20React%2019-43556c">
   <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4">
   <img alt="EN · KO · JA · ZH" src="https://img.shields.io/badge/Languages-EN%20%C2%B7%20KO%20%C2%B7%20JA%20%C2%B7%20ZH-654e88">
@@ -50,8 +50,8 @@
 | `Space` | 앱 내부 | 현재 타이머 시작 · 일시정지 |
 | `L` | 앱 내부 | 스톱워치 랩 기록 |
 | `M` | 앱 내부 | 미니 모드 전환 |
-| `Ctrl+Alt+Space` | 전역 (선택, Windows) | 다른 앱 사용 중 타이머 시작 · 일시정지 |
-| `Ctrl+Alt+M` | 전역 (선택, Windows) | 다른 앱 사용 중 미니 모드 전환 |
+| `Ctrl+Alt+Space` *(변경 가능)* | 전역 (선택, Windows) | 다른 앱 사용 중 타이머 시작 · 일시정지 |
+| `Ctrl+Alt+M` *(변경 가능)* | 전역 (선택, Windows) | 다른 앱 사용 중 미니 모드 전환 |
 
 ## 다운로드 및 설치
 
@@ -61,7 +61,7 @@
 - **English**: [**Download on shrimpdev.win**](https://shrimpdev.win/en/programs/molliplog/)
 - **日本語**: [shrimpdev.win でダウンロード](https://shrimpdev.win/ja/programs/molliplog/) · **简体中文**: [在 shrimpdev.win 下载](https://shrimpdev.win/zh/programs/molliplog/)
 
-`Molliplog_0.2.49_x64-setup.exe`를 실행하면 4개 언어 지원 **몰리 포켓 카드** 설치 마법사로 기존 기록·설정·캐릭터를 유지한 채 간편하게 설치하거나 업데이트할 수 있습니다.
+`Molliplog_0.2.50_x64-setup.exe`를 실행하면 4개 언어 지원 **몰리 포켓 카드** 설치 마법사로 기존 기록·설정·캐릭터를 유지한 채 간편하게 설치하거나 업데이트할 수 있습니다.
 
 ## 소스 빌드 및 검증
 

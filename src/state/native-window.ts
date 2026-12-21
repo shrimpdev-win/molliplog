@@ -1,10 +1,40 @@
-import { tr } from '../i18n';
-import { useCallback, useEffect, useRef, useState, type Dispatch } from 'react';
+import { tr, translateError } from '../i18n';
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type Dispatch } from 'react';
+import { resolveGlobalShortcuts, type GlobalShortcutBindings } from '../lib/shortcuts';
 import { configureNativeShortcuts, enterMiniWindow, exitMiniWindow, getInitialMiniMode, installCloseHandler, installNativeActionHandler, requestAppClose, watchMiniWindow, winSetPinned } from '../lib/platform';
 import { toggleTimer } from './clock';
 import type { Action } from './reducer';
 import type { State } from './types';
 import type { ShowToast } from './toasts';
+
+export function formatShortcutNotice(errors: readonly string[]): string | null {
+  const messages = errors.map(item => translateError(item).trim()).filter(Boolean);
+  return [...new Set(messages)].join(' ') || null;
+}
+
+let captureActive = false;
+const captureListeners = new Set<(active: boolean) => void>();
+export function isGlobalShortcutCaptureActive() { return captureActive; }
+export function setGlobalShortcutCaptureActive(active: boolean) {
+  if (active === captureActive) return;
+  captureActive = active;
+  captureListeners.forEach(listener => listener(active));
+}
+export function subscribeGlobalShortcutCapture(listener: (active: boolean) => void) {
+  captureListeners.add(listener);
+  return () => { captureListeners.delete(listener); };
+}
+
+export function applyShortcutPreference(enabled: boolean, toast: ShowToast, shortcuts?: GlobalShortcutBindings) {
+  let disposed = false;
+  const pending = captureActive ? configureNativeShortcuts(false) : configureNativeShortcuts(enabled, shortcuts);
+  void pending.then((errors) => {
+    if (disposed) return;
+    const notice = formatShortcutNotice(errors);
+    if (notice) toast(notice);
+  });
+  return () => { disposed = true; };
+}
 
 /** Native window lifecycle consumes saved state through a read-only accessor. */
 export function useNativeWindow({ getState, settings, dispatch, flushData, finishClose, storageError, toast }: {
@@ -24,11 +54,10 @@ export function useNativeWindow({ getState, settings, dispatch, flushData, finis
     return () => { disposed = true; remove?.(); };
   }, [flushData, getState, finishClose]);
 
-  useEffect(() => {
-    void configureNativeShortcuts(Boolean(settings.globalShortcuts)).then((errors) => {
-      if (errors.length) toast(tr("전역 단축키를 등록하지 못했어요: {0}", errors.join(', ')));
-    });
-  }, [settings.globalShortcuts, toast]);
+  const capturing = useSyncExternalStore(subscribeGlobalShortcutCapture, isGlobalShortcutCaptureActive);
+  const { toggle, mini: miniShortcut } = resolveGlobalShortcuts(settings);
+  useEffect(() => applyShortcutPreference(Boolean(settings.globalShortcuts), toast, { toggle, mini: miniShortcut }),
+    [settings.globalShortcuts, toggle, miniShortcut, capturing, toast]);
 
   useEffect(() => {
     if (!mini) void winSetPinned(settings.pinned);
@@ -107,6 +136,7 @@ export function useNativeWindow({ getState, settings, dispatch, flushData, finis
     let disposed = false;
     let remove: (() => void) | undefined;
     void installNativeActionHandler((action) => {
+      if (captureActive && action !== 'quit') return;
       if (action === 'mini') setMini(!miniRef.current);
       else if (action === 'quit') void requestAppClose(true);
       else {
